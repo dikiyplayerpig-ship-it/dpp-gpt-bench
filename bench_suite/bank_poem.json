@@ -1,0 +1,422 @@
+[
+ {
+  "id": "poem0",
+  "bench": "poem",
+  "lang": "en",
+  "think": false,
+  "prompt": "Could you write a short poem about the first snowfall, with four lines that rhyme?"
+ },
+ {
+  "id": "poem1",
+  "bench": "poem",
+  "lang": "en",
+  "think": true,
+  "prompt": "Can you craft a gentle haiku for a child about a sleepy kitten?"
+ },
+ {
+  "id": "poem2",
+  "bench": "poem",
+  "lang": "en",
+  "think": false,
+  "prompt": "I'd love a funny verse about a clumsy dog chasing its own tail."
+ },
+ {
+  "id": "poem3",
+  "bench": "poem",
+  "lang": "en",
+  "think": true,
+  "prompt": "Please compose a poem about the quiet friendship between two old trees."
+ },
+ {
+  "id": "poem4",
+  "bench": "poem",
+  "lang": "en",
+  "think": false,
+  "prompt": "Would you write a heartfelt piece for my friend Sarah, celebrating her kindness?"
+ },
+ {
+  "id": "poem5",
+  "bench": "poem",
+  "lang": "en",
+  "think": true,
+  "prompt": "Can you make a rhyming poem about the chaos of a busy city morning?"
+ },
+ {
+  "id": "poem6",
+  "bench": "poem",
+  "lang": "en",
+  "think": false,
+  "prompt": "I need a playful poem about pizza that makes me smile—any length works."
+ },
+ {
+  "id": "poem7",
+  "bench": "poem",
+  "lang": "en",
+  "think": true,
+  "prompt": "Could you pen a melancholic poem about autumn leaves drifting away?"
+ },
+ {
+  "id": "poem8",
+  "bench": "poem",
+  "lang": "en",
+  "think": false,
+  "prompt": "Please write a short space-themed poem, three lines, about a lonely star."
+ },
+ {
+  "id": "poem9",
+  "bench": "poem",
+  "lang": "en",
+  "think": true,
+  "prompt": "Can you create a cheerful poem about the feeling of finally coming home after a long trip?"
+ },
+ {
+  "id": "poem10",
+  "bench": "poem",
+  "lang": "en",
+  "think": false,
+  "prompt": "Could you write me a short nature poem about the way morning mist clings to the valley?"
+ },
+ {
+  "id": "poem11",
+  "bench": "poem",
+  "lang": "en",
+  "think": true,
+  "prompt": "Would you compose four lines about autumn leaves, with a simple rhyme scheme?"
+ },
+ {
+  "id": "poem12",
+  "bench": "poem",
+  "lang": "en",
+  "think": false,
+  "prompt": "Can you make a haiku about a stray cat on a rainy city street?"
+ },
+ {
+  "id": "poem13",
+  "bench": "poem",
+  "lang": "en",
+  "think": true,
+  "prompt": "I'd love a funny poem for a child about a dinosaur who hates brushing its teeth."
+ },
+ {
+  "id": "poem14",
+  "bench": "poem",
+  "lang": "en",
+  "think": false,
+  "prompt": "Please write a poem about the feeling of missing a friend who lives far away."
+ },
+ {
+  "id": "poem15",
+  "bench": "poem",
+  "lang": "en",
+  "think": true,
+  "prompt": "Could you craft a love poem that mentions starlight and a shared umbrella?"
+ },
+ {
+  "id": "poem16",
+  "bench": "poem",
+  "lang": "en",
+  "think": false,
+  "prompt": "Can you do a rhyming poem about the chaos of a school cafeteria at lunchtime?"
+ },
+ {
+  "id": "poem17",
+  "bench": "poem",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a space poem that describes drifting through the rings of Saturn alone."
+ },
+ {
+  "id": "poem18",
+  "bench": "poem",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши, пожалуйста, стихотворение о том, как осенью падают листья и пахнет дождём, всего четыре строки."
+ },
+ {
+  "id": "poem19",
+  "bench": "poem",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сочини весёлое четверостишие про то, как кот объелся сметаны и уснул на подоконнике."
+ },
+ {
+  "id": "poem20",
+  "bench": "poem",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Можешь придумать небольшое стихотворение про дружбу, чтобы было тепло и без грусти?"
+ },
+ {
+  "id": "poem21",
+  "bench": "poem",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Хочется стих про ночной город, с фонарями и пустыми улицами, в рифму."
+ },
+ {
+  "id": "poem22",
+  "bench": "poem",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши детское стихотворение про плюшевого мишку, который потерялся и нашёлся."
+ },
+ {
+  "id": "poem23",
+  "bench": "poem",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Придумай хайку о космосе — про звёзды, темноту и тишину."
+ },
+ {
+  "id": "poem24",
+  "bench": "poem",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сложи стихотворение про школьный звонок и перемену, с лёгкой иронией."
+ },
+ {
+  "id": "poem25",
+  "bench": "poem",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши лиричное стихотворение о первой любви, не слишком длинное, строк на восемь."
+ },
+ {
+  "id": "poem26",
+  "bench": "poem",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сочини стих про вкусный борщ или пирог, чтобы сразу захотелось есть, с юмором."
+ },
+ {
+  "id": "poem27",
+  "bench": "poem",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Пожалуйста, напиши стихотворение про Анну, её улыбку и весенний ветер, в четырёх строчках."
+ },
+ {
+  "id": "poem28",
+  "bench": "poem",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Peux-tu m'écrire un poème sur la mer, avec des rimes et quatre vers ?"
+ },
+ {
+  "id": "poem29",
+  "bench": "poem",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Invente un haïku pour décrire l'automne qui tombe sur les trottoirs."
+ },
+ {
+  "id": "poem30",
+  "bench": "poem",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Fais-moi un poème drôle pour mon chat qui dort tout le jour."
+ },
+ {
+  "id": "poem31",
+  "bench": "poem",
+  "lang": "fr",
+  "think": true,
+  "prompt": "J'aimerais un texte poétique sur la ville la nuit, sans contrainte de longueur."
+ },
+ {
+  "id": "poem32",
+  "bench": "poem",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un court poème d'amour pour ma meilleure amie, en huit vers."
+ },
+ {
+  "id": "poem33",
+  "bench": "poem",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Pour l'école, compose un poème sur les fourmis qui apprennent à compter."
+ },
+ {
+  "id": "poem34",
+  "bench": "poem",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Donne-moi un poème sur l'espace, avec une rime en « étoile » et « voile »."
+ },
+ {
+  "id": "poem35",
+  "bench": "poem",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Un poème tout doux pour un enfant, sur le goût du pain chaud, s'il te plaît."
+ },
+ {
+  "id": "poem36",
+  "bench": "poem",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Imagine un poème sur la colère, en deux strophes, avec des métaphores."
+ },
+ {
+  "id": "poem37",
+  "bench": "poem",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Peux-tu faire un poème de saison, sur le printemps, en cinq vers, pour ma mère ?"
+ },
+ {
+  "id": "poem38",
+  "bench": "poem",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Pourrais-tu m'écrire un poème sur la lumière qui traverse les feuilles en automne ?"
+ },
+ {
+  "id": "poem39",
+  "bench": "poem",
+  "lang": "fr",
+  "think": true,
+  "prompt": "J'aimerais un haïku tout en douceur sur le silence d'un matin d'hiver."
+ },
+ {
+  "id": "poem40",
+  "bench": "poem",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Fais-moi un poème de quatre lignes qui rime, sur un chat qui vole un poisson au marché."
+ },
+ {
+  "id": "poem41",
+  "bench": "poem",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris-moi quelques vers pleins de tendresse pour mon amie Léa, qui fête ses trente ans."
+ },
+ {
+  "id": "poem42",
+  "bench": "poem",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Peux-tu composer un poème drôle sur les embouteillages de la ville, avec une chute inattendue ?"
+ },
+ {
+  "id": "poem43",
+  "bench": "poem",
+  "lang": "fr",
+  "think": true,
+  "prompt": "J'aimerais un poème pour un enfant de cinq ans, avec des mots simples et des images de l'école."
+ },
+ {
+  "id": "poem44",
+  "bench": "poem",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Donne-moi un poème sur l'amour qui parle de la pluie qui lave les souvenirs."
+ },
+ {
+  "id": "poem45",
+  "bench": "poem",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Pourrais-tu écrire un texte poétique sur les étoiles, comme si elles étaient des miettes de pain ?"
+ },
+ {
+  "id": "poem46",
+  "bench": "poem",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши, пожалуйста, стихотворение про осенний лес, чтобы было грустно и красиво, строк восемь."
+ },
+ {
+  "id": "poem47",
+  "bench": "poem",
+  "lang": "ru",
+  "think": true,
+  "prompt": "А можешь сочинить четверостишие про кота, который мечтает о космосе, с рифмой?"
+ },
+ {
+  "id": "poem48",
+  "bench": "poem",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Нужно детское стихотворение про зиму, весёлое и короткое, для ребёнка пяти лет."
+ },
+ {
+  "id": "poem49",
+  "bench": "poem",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Придумай хайку про море и вечернее небо, без лишних слов."
+ },
+ {
+  "id": "poem50",
+  "bench": "poem",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сочини стих про школьный звонок и первую любовь, чтоб было смешно и немного неловко."
+ },
+ {
+  "id": "poem51",
+  "bench": "poem",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши рифмованное поздравление в стихах про дружбу, для моего друга Саши, с упоминанием его улыбки."
+ },
+ {
+  "id": "poem52",
+  "bench": "poem",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сделай стихотворение о городском дожде, где фонари и асфальт — главные герои, в стиле верлибра."
+ },
+ {
+  "id": "poem53",
+  "bench": "poem",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Придумай смешной стих про пиццу и её путешествие из печи на стол, обязательно с рифмой."
+ },
+ {
+  "id": "poem54",
+  "bench": "poem",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши грустное стихотворение про чувство одиночества, но чтобы в конце была надежда, размер свободный."
+ },
+ {
+  "id": "poem55",
+  "bench": "poem",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сочини стих про бабушку и её пироги, тёплый и уютный, в четыре строки с перекрёстной рифмой."
+ },
+ {
+  "id": "poem56",
+  "bench": "poem",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши, пожалуйста, короткое стихотворение про осенний дождь и жёлтые листья, всего четыре строки."
+ },
+ {
+  "id": "poem57",
+  "bench": "poem",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Можешь сочинить весёлое четверостишие про кота, который украл колбасу со стола?"
+ },
+ {
+  "id": "poem58",
+  "bench": "poem",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Нужно стихотворение для ребёнка про то, как мы запускаем воздушного змея в парке."
+ },
+ {
+  "id": "poem59",
+  "bench": "poem",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Придумай грустный, но красивый стих про первую любовь, с рифмой и размером, как у Есенина."
+ }
+]

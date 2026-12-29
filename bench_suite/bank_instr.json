@@ -1,0 +1,5133 @@
+[
+ {
+  "id": "instr0",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи о Москве. Ответь на французском языке. Не больше 40 слов. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "fr"
+   },
+   {
+    "k": "max_words",
+    "n": 40
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr1",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Describe the sea. Do not use any commas. Write in lowercase letters only.",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr2",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи про космос. Начни ответ со слова «Смотри». Обязательно используй слово «дорога». Не больше 30 слов.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "Смотри"
+   },
+   {
+    "k": "include",
+    "w": "дорога"
+   },
+   {
+    "k": "max_words",
+    "n": 30
+   }
+  ]
+ },
+ {
+  "id": "instr3",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Explain how a rainbow works. Start your answer with the word \"Look\". At least 100 words.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "Look"
+   },
+   {
+    "k": "min_words",
+    "n": 100
+   }
+  ]
+ },
+ {
+  "id": "instr4",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me about space. Exactly 3 sentences. Start your answer with the word \"Sure\". Do not use any commas.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 3
+   },
+   {
+    "k": "start",
+    "w": "Sure"
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr5",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи про осень. Ровно 2 предложения. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 2
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr6",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Donne un conseil à un débutant en programmation. Termine ta réponse par une question. Utilise le mot « route ».",
+  "cons": [
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "include",
+    "w": "route"
+   }
+  ]
+ },
+ {
+  "id": "instr7",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Describe a morning in the countryside. Do not use any commas. End your answer with a question. Start your answer with the word \"Well\".",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "start",
+    "w": "Well"
+   }
+  ]
+ },
+ {
+  "id": "instr8",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris un week-end idéal. Écris uniquement en MAJUSCULES. Termine ta réponse par une question.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr9",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Explain what friendship is. Give the answer a title in double angle brackets, like <<Title>>. Do not use any commas.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr10",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи про осень. Не используй запятые. Ответь на английском языке.",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "other_lang",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "id": "instr11",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Дай совет начинающему программисту. Обязательно используй слово «солнце». Пиши только ЗАГЛАВНЫМИ буквами.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "солнце"
+   },
+   {
+    "k": "caps"
+   }
+  ]
+ },
+ {
+  "id": "instr12",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Explain how a rainbow works. Answer as a list of exactly 6 items. End your answer with a question.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 6
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr13",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи о Москве. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>. Оформи ответ списком ровно из 4 пунктов.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "bullets",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "instr14",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris un matin à la campagne. Exactement 2 paragraphes séparés par une ligne vide. Réponds en anglais.",
+  "cons": [
+   {
+    "k": "paragraphs",
+    "n": 2
+   },
+   {
+    "k": "other_lang",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "id": "instr15",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Parle-moi des chats. Réponds sous forme de liste d'exactement 6 éléments. Termine ta réponse par une question.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 6
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr16",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Parle-moi des chats. Exactement 5 phrases. Termine ta réponse par une question.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 5
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr17",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Parle-moi de l'espace. Exactement 3 paragraphes séparés par une ligne vide. Réponds en anglais. Mets toute ta réponse entre guillemets doubles.",
+  "cons": [
+   {
+    "k": "paragraphs",
+    "n": 3
+   },
+   {
+    "k": "other_lang",
+    "lang": "en"
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr18",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Parle-moi de l'automne. Termine ta réponse par une question. Écris uniquement en minuscules. N'utilise aucune virgule.",
+  "cons": [
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "lower"
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr19",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Опиши море. Возьми весь ответ в двойные кавычки. Не больше 60 слов.",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "max_words",
+    "n": 60
+   }
+  ]
+ },
+ {
+  "id": "instr20",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Describe the sea. Give the answer a title in double angle brackets, like <<Title>>. Use the word \"sun\". Exactly 2 sentences.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "include",
+    "w": "sun"
+   },
+   {
+    "k": "sentences",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "id": "instr21",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Объясни, что такое интернет. Не меньше 60 слов. Обязательно используй слово «мечта».",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 60
+   },
+   {
+    "k": "include",
+    "w": "мечта"
+   }
+  ]
+ },
+ {
+  "id": "instr22",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me why sport is good. End your answer with a question. At least 100 words.",
+  "cons": [
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "min_words",
+    "n": 100
+   }
+  ]
+ },
+ {
+  "id": "instr23",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Дай совет начинающему программисту. Ровно 4 предложения. Не используй запятые.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 4
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr24",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Опиши утро в деревне. Пиши только строчными буквами. Не используй запятые.",
+  "cons": [
+   {
+    "k": "lower"
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr25",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me about cats. Start your answer with the word \"Sure\". Wrap your whole answer in double quotes.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "Sure"
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr26",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Объясни, что такое интернет. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>. Ответь на английском языке. Не больше 40 слов.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "other_lang",
+    "lang": "en"
+   },
+   {
+    "k": "max_words",
+    "n": 40
+   }
+  ]
+ },
+ {
+  "id": "instr27",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Parle-moi de Paris. N'utilise aucune virgule. Termine ta réponse par une question.",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr28",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи, почему полезно читать. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>. Ответь на английском языке. Не используй запятые.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "other_lang",
+    "lang": "en"
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr29",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Parle-moi de l'espace. Pas plus de 30 mots. N'utilise aucune virgule.",
+  "cons": [
+   {
+    "k": "max_words",
+    "n": 30
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr30",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Объясни, что такое интернет. Не больше 20 слов. Обязательно используй слово «мечта».",
+  "cons": [
+   {
+    "k": "max_words",
+    "n": 20
+   },
+   {
+    "k": "include",
+    "w": "мечта"
+   }
+  ]
+ },
+ {
+  "id": "instr31",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Объясни, как работает радуга. Ровно 5 предложений. Возьми весь ответ в двойные кавычки.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 5
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr32",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me why reading is useful. Wrap your whole answer in double quotes. Use the word \"home\".",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "include",
+    "w": "home"
+   }
+  ]
+ },
+ {
+  "id": "instr33",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Explique ce qu'est l'amitié. Commence ta réponse par le mot « Alors ». Mets toute ta réponse entre guillemets doubles.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "Alors"
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr34",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Explique pourquoi le sommeil est important. Réponds sous forme de liste d'exactement 5 éléments. Commence ta réponse par le mot « Alors ». Termine ta réponse par une question.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 5
+   },
+   {
+    "k": "start",
+    "w": "Alors"
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr35",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Объясни, зачем нужен сон. Обязательно используй слово «мечта». Ровно 3 абзаца, раздели их пустой строкой. Закончи ответ вопросом.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "мечта"
+   },
+   {
+    "k": "paragraphs",
+    "n": 3
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr36",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Explique ce qu'est l'amitié. Termine ta réponse par une question. Écris uniquement en minuscules.",
+  "cons": [
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr37",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Explain what the internet is. Write in lowercase letters only. Wrap your whole answer in double quotes. Exactly 3 paragraphs separated by a blank line.",
+  "cons": [
+   {
+    "k": "lower"
+   },
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "paragraphs",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr38",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Parle-moi de Paris. Pas plus de 60 mots. Écris uniquement en MAJUSCULES.",
+  "cons": [
+   {
+    "k": "max_words",
+    "n": 60
+   },
+   {
+    "k": "caps"
+   }
+  ]
+ },
+ {
+  "id": "instr39",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи о Москве. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>. Начни ответ со слова «Смотри».",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "start",
+    "w": "Смотри"
+   }
+  ]
+ },
+ {
+  "id": "instr40",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи о кошках. Возьми весь ответ в двойные кавычки. Оформи ответ списком ровно из 5 пунктов.",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "bullets",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "instr41",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Dis pourquoi la lecture est utile. Exactement 3 paragraphes séparés par une ligne vide. N'utilise aucune virgule.",
+  "cons": [
+   {
+    "k": "paragraphs",
+    "n": 3
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr42",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris un matin à la campagne. Exactement 5 phrases. Donne un titre entre doubles chevrons, comme <<Titre>>.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 5
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr43",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи, почему полезно читать. Не используй запятые. Пиши только ЗАГЛАВНЫМИ буквами.",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "caps"
+   }
+  ]
+ },
+ {
+  "id": "instr44",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Explique ce qu'est internet. Donne un titre entre doubles chevrons, comme <<Titre>>. Pas plus de 40 mots. Commence ta réponse par le mot « Alors ».",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "max_words",
+    "n": 40
+   },
+   {
+    "k": "start",
+    "w": "Alors"
+   }
+  ]
+ },
+ {
+  "id": "instr45",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me about London. No more than 30 words. Do not use any commas.",
+  "cons": [
+   {
+    "k": "max_words",
+    "n": 30
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr46",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me about cats. At least 100 words. Exactly 4 sentences.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 100
+   },
+   {
+    "k": "sentences",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "instr47",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Дай совет начинающему программисту. Пиши только ЗАГЛАВНЫМИ буквами. Ровно 3 предложения.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "sentences",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr48",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Объясни, что такое дружба. Ровно 3 предложения. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 3
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr49",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me about autumn. Do not use any commas. Use the word \"sun\".",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "include",
+    "w": "sun"
+   }
+  ]
+ },
+ {
+  "id": "instr50",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Parle-moi de l'espace. Exactement 4 phrases. Écris uniquement en MAJUSCULES. Au moins 100 mots.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 4
+   },
+   {
+    "k": "caps"
+   },
+   {
+    "k": "min_words",
+    "n": 100
+   }
+  ]
+ },
+ {
+  "id": "instr51",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me about autumn. At least 60 words. Exactly 2 paragraphs separated by a blank line.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 60
+   },
+   {
+    "k": "paragraphs",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "id": "instr52",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris la mer. Exactement 3 paragraphes séparés par une ligne vide. Mets toute ta réponse entre guillemets doubles.",
+  "cons": [
+   {
+    "k": "paragraphs",
+    "n": 3
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr53",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Опиши утро в деревне. Обязательно используй слово «дом». Оформи ответ списком ровно из 5 пунктов.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "дом"
+   },
+   {
+    "k": "bullets",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "instr54",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Объясни, что такое дружба. Ответь на французском языке. Возьми весь ответ в двойные кавычки.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "fr"
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr55",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Describe the sea. Use the word \"sun\". End your answer with a question. At least 100 words.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "sun"
+   },
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "min_words",
+    "n": 100
+   }
+  ]
+ },
+ {
+  "id": "instr56",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Describe a perfect weekend. Do not use any commas. Wrap your whole answer in double quotes.",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr57",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи о пользе спорта. Обязательно используй слово «мечта». Ровно 3 абзаца, раздели их пустой строкой. Не меньше 80 слов.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "мечта"
+   },
+   {
+    "k": "paragraphs",
+    "n": 3
+   },
+   {
+    "k": "min_words",
+    "n": 80
+   }
+  ]
+ },
+ {
+  "id": "instr58",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи о пользе спорта. Начни ответ со слова «Смотри». Ровно 3 абзаца, раздели их пустой строкой.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "Смотри"
+   },
+   {
+    "k": "paragraphs",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr59",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Опиши море. Не больше 40 слов. Пиши только строчными буквами.",
+  "cons": [
+   {
+    "k": "max_words",
+    "n": 40
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr60",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Parle-moi de l'automne. Écris uniquement en MAJUSCULES. Mets toute ta réponse entre guillemets doubles.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr61",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи о Москве. Не меньше 60 слов. Возьми весь ответ в двойные кавычки.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 60
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr62",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Explain what friendship is. Wrap your whole answer in double quotes. Write in CAPITAL letters only. Do not use any commas.",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "caps"
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr63",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи, почему полезно читать. Не больше 40 слов. Не используй запятые.",
+  "cons": [
+   {
+    "k": "max_words",
+    "n": 40
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr64",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Explain how a rainbow works. Write in lowercase letters only. Use the word \"home\". Wrap your whole answer in double quotes.",
+  "cons": [
+   {
+    "k": "lower"
+   },
+   {
+    "k": "include",
+    "w": "home"
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr65",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Explique ce qu'est internet. Utilise le mot « rêve ». Écris uniquement en minuscules. Donne un titre entre doubles chevrons, comme <<Titre>>.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "rêve"
+   },
+   {
+    "k": "lower"
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr66",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи о кошках. Ровно 3 предложения. Обязательно используй слово «солнце».",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 3
+   },
+   {
+    "k": "include",
+    "w": "солнце"
+   }
+  ]
+ },
+ {
+  "id": "instr67",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Parle-moi de l'automne. Mets toute ta réponse entre guillemets doubles. N'utilise aucune virgule.",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr68",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Explain how a rainbow works. Start your answer with the word \"So\". Wrap your whole answer in double quotes. Do not use any commas.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "So"
+   },
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr69",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Explain what friendship is. Start your answer with the word \"So\". End your answer with a question.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "So"
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr70",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Объясни, что такое дружба. Начни ответ со слова «Конечно». Оформи ответ списком ровно из 3 пунктов. Не меньше 100 слов.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "Конечно"
+   },
+   {
+    "k": "bullets",
+    "n": 3
+   },
+   {
+    "k": "min_words",
+    "n": 100
+   }
+  ]
+ },
+ {
+  "id": "instr71",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Explique comment se forme un arc-en-ciel. Au moins 80 mots. Mets toute ta réponse entre guillemets doubles.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 80
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr72",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Describe a perfect weekend. Exactly 5 sentences. Give the answer a title in double angle brackets, like <<Title>>.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 5
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr73",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Parle-moi de l'espace. Au moins 100 mots. Exactement 2 paragraphes séparés par une ligne vide. Écris uniquement en minuscules.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 100
+   },
+   {
+    "k": "paragraphs",
+    "n": 2
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr74",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Dis pourquoi la lecture est utile. Pas plus de 30 mots. Donne un titre entre doubles chevrons, comme <<Titre>>. Commence ta réponse par le mot « Donc ».",
+  "cons": [
+   {
+    "k": "max_words",
+    "n": 30
+   },
+   {
+    "k": "title"
+   },
+   {
+    "k": "start",
+    "w": "Donc"
+   }
+  ]
+ },
+ {
+  "id": "instr75",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Explique ce qu'est internet. Écris uniquement en minuscules. Réponds en anglais.",
+  "cons": [
+   {
+    "k": "lower"
+   },
+   {
+    "k": "other_lang",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "id": "instr76",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Give advice to a beginner programmer. No more than 20 words. Answer as a list of exactly 3 items. End your answer with a question.",
+  "cons": [
+   {
+    "k": "max_words",
+    "n": 20
+   },
+   {
+    "k": "bullets",
+    "n": 3
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr77",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me about autumn. Write in lowercase letters only. Exactly 2 sentences.",
+  "cons": [
+   {
+    "k": "lower"
+   },
+   {
+    "k": "sentences",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "id": "instr78",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Explain why sleep matters. Exactly 4 sentences. Write in CAPITAL letters only.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 4
+   },
+   {
+    "k": "caps"
+   }
+  ]
+ },
+ {
+  "id": "instr79",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Parle-moi de Paris. Au moins 100 mots. Commence ta réponse par le mot « Donc ». Donne un titre entre doubles chevrons, comme <<Titre>>.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 100
+   },
+   {
+    "k": "start",
+    "w": "Donc"
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr80",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Опиши море. Ровно 5 предложений. Ответь на английском языке.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 5
+   },
+   {
+    "k": "other_lang",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "id": "instr81",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи о кошках. Не меньше 100 слов. Оформи ответ списком ровно из 5 пунктов.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 100
+   },
+   {
+    "k": "bullets",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "instr82",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Explique ce qu'est l'amitié. Écris uniquement en MAJUSCULES. Pas plus de 20 mots.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "max_words",
+    "n": 20
+   }
+  ]
+ },
+ {
+  "id": "instr83",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me why reading is useful. At least 100 words. Write in lowercase letters only.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 100
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr84",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Опиши море. Закончи ответ вопросом. Оформи ответ списком ровно из 5 пунктов.",
+  "cons": [
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "bullets",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "instr85",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Объясни, что такое интернет. Не меньше 100 слов. Возьми весь ответ в двойные кавычки.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 100
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr86",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Explain what the internet is. Exactly 2 paragraphs separated by a blank line. Wrap your whole answer in double quotes.",
+  "cons": [
+   {
+    "k": "paragraphs",
+    "n": 2
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr87",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Parle-moi de Paris. Termine ta réponse par une question. Commence ta réponse par le mot « Donc ». Donne un titre entre doubles chevrons, comme <<Titre>>.",
+  "cons": [
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "start",
+    "w": "Donc"
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr88",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris la mer. Réponds sous forme de liste d'exactement 4 éléments. Donne un titre entre doubles chevrons, comme <<Titre>>.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 4
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr89",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Объясни, что такое дружба. Возьми весь ответ в двойные кавычки. Ровно 3 абзаца, раздели их пустой строкой.",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "paragraphs",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr90",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Parle-moi de Paris. Commence ta réponse par le mot « Donc ». N'utilise aucune virgule.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "Donc"
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr91",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Опиши утро в деревне. Ответь на английском языке. Пиши только строчными буквами. Не используй запятые.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "en"
+   },
+   {
+    "k": "lower"
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr92",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи о Москве. Возьми весь ответ в двойные кавычки. Начни ответ со слова «Конечно».",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "start",
+    "w": "Конечно"
+   }
+  ]
+ },
+ {
+  "id": "instr93",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Объясни, как работает радуга. Оформи ответ списком ровно из 5 пунктов. Не меньше 80 слов.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 5
+   },
+   {
+    "k": "min_words",
+    "n": 80
+   }
+  ]
+ },
+ {
+  "id": "instr94",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Опиши утро в деревне. Пиши только ЗАГЛАВНЫМИ буквами. Закончи ответ вопросом.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr95",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи о пользе спорта. Не используй запятые. Ровно 3 абзаца, раздели их пустой строкой.",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "paragraphs",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr96",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Explique comment se forme un arc-en-ciel. Au moins 60 mots. Écris uniquement en minuscules. Donne un titre entre doubles chevrons, comme <<Titre>>.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 60
+   },
+   {
+    "k": "lower"
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr97",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Parle-moi de l'automne. Écris uniquement en minuscules. Réponds sous forme de liste d'exactement 4 éléments.",
+  "cons": [
+   {
+    "k": "lower"
+   },
+   {
+    "k": "bullets",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "instr98",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Опиши свой идеальный выходной. Ровно 2 предложения. Пиши только ЗАГЛАВНЫМИ буквами.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 2
+   },
+   {
+    "k": "caps"
+   }
+  ]
+ },
+ {
+  "id": "instr99",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Describe a perfect weekend. Use the word \"dream\". Exactly 2 paragraphs separated by a blank line.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "dream"
+   },
+   {
+    "k": "paragraphs",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "id": "instr100",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris un week-end idéal. Utilise le mot « route ». N'utilise aucune virgule.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "route"
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr101",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me about London. Write in CAPITAL letters only. Use the word \"home\".",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "include",
+    "w": "home"
+   }
+  ]
+ },
+ {
+  "id": "instr102",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris un matin à la campagne. Réponds en russe. Pas plus de 60 mots. N'utilise aucune virgule.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "ru"
+   },
+   {
+    "k": "max_words",
+    "n": 60
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr103",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Parle-moi des chats. Donne un titre entre doubles chevrons, comme <<Titre>>. N'utilise aucune virgule.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr104",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me about autumn. Write in CAPITAL letters only. No more than 40 words.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "max_words",
+    "n": 40
+   }
+  ]
+ },
+ {
+  "id": "instr105",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Explain what the internet is. Start your answer with the word \"Look\". Exactly 5 sentences. Give the answer a title in double angle brackets, like <<Title>>.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "Look"
+   },
+   {
+    "k": "sentences",
+    "n": 5
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr106",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Donne un conseil à un débutant en programmation. Commence ta réponse par le mot « Bien sûr ». Au moins 100 mots.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "Bien sûr"
+   },
+   {
+    "k": "min_words",
+    "n": 100
+   }
+  ]
+ },
+ {
+  "id": "instr107",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Dis pourquoi la lecture est utile. Utilise le mot « soleil ». Écris uniquement en minuscules.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "soleil"
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr108",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи о пользе спорта. Пиши только ЗАГЛАВНЫМИ буквами. Обязательно используй слово «солнце».",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "include",
+    "w": "солнце"
+   }
+  ]
+ },
+ {
+  "id": "instr109",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Décris la mer. N'utilise aucune virgule. Commence ta réponse par le mot « Bien sûr ».",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "start",
+    "w": "Bien sûr"
+   }
+  ]
+ },
+ {
+  "id": "instr110",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris la mer. Réponds en anglais. Au moins 100 mots.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "en"
+   },
+   {
+    "k": "min_words",
+    "n": 100
+   }
+  ]
+ },
+ {
+  "id": "instr111",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Explain why sleep matters. No more than 20 words. Use the word \"time\".",
+  "cons": [
+   {
+    "k": "max_words",
+    "n": 20
+   },
+   {
+    "k": "include",
+    "w": "time"
+   }
+  ]
+ },
+ {
+  "id": "instr112",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me about cats. Exactly 2 sentences. End your answer with a question. Answer in Russian.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 2
+   },
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "other_lang",
+    "lang": "ru"
+   }
+  ]
+ },
+ {
+  "id": "instr113",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Parle-moi de Paris. Commence ta réponse par le mot « Alors ». Pas plus de 20 mots. Réponds sous forme de liste d'exactement 6 éléments.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "Alors"
+   },
+   {
+    "k": "max_words",
+    "n": 20
+   },
+   {
+    "k": "bullets",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "id": "instr114",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Опиши утро в деревне. Пиши только строчными буквами. Закончи ответ вопросом. Не меньше 80 слов.",
+  "cons": [
+   {
+    "k": "lower"
+   },
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "min_words",
+    "n": 80
+   }
+  ]
+ },
+ {
+  "id": "instr115",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Describe a perfect weekend. Use the word \"home\". Start your answer with the word \"Sure\".",
+  "cons": [
+   {
+    "k": "include",
+    "w": "home"
+   },
+   {
+    "k": "start",
+    "w": "Sure"
+   }
+  ]
+ },
+ {
+  "id": "instr116",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Опиши утро в деревне. Ровно 5 предложений. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 5
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr117",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Parle-moi de l'espace. Donne un titre entre doubles chevrons, comme <<Titre>>. Écris uniquement en MAJUSCULES.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "caps"
+   }
+  ]
+ },
+ {
+  "id": "instr118",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Describe a perfect weekend. Wrap your whole answer in double quotes. No more than 30 words. Answer in Russian.",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "max_words",
+    "n": 30
+   },
+   {
+    "k": "other_lang",
+    "lang": "ru"
+   }
+  ]
+ },
+ {
+  "id": "instr119",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me about cats. Wrap your whole answer in double quotes. Use the word \"time\". Answer as a list of exactly 4 items.",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "include",
+    "w": "time"
+   },
+   {
+    "k": "bullets",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "instr120",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Give advice to a beginner programmer. Answer as a list of exactly 6 items. Wrap your whole answer in double quotes.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 6
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr121",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Explique ce qu'est internet. Réponds en anglais. N'utilise aucune virgule. Donne un titre entre doubles chevrons, comme <<Titre>>.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "en"
+   },
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr122",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Объясни, как работает радуга. Закончи ответ вопросом. Не больше 30 слов.",
+  "cons": [
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "max_words",
+    "n": 30
+   }
+  ]
+ },
+ {
+  "id": "instr123",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Дай совет начинающему программисту. Закончи ответ вопросом. Не используй запятые.",
+  "cons": [
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr124",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Parle-moi de Paris. Au moins 100 mots. Exactement 3 paragraphes séparés par une ligne vide.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 100
+   },
+   {
+    "k": "paragraphs",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr125",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me about space. End your answer with a question. Exactly 3 sentences. No more than 60 words.",
+  "cons": [
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "sentences",
+    "n": 3
+   },
+   {
+    "k": "max_words",
+    "n": 60
+   }
+  ]
+ },
+ {
+  "id": "instr126",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Объясни, как работает радуга. Начни ответ со слова «Знаешь». Не меньше 60 слов.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "Знаешь"
+   },
+   {
+    "k": "min_words",
+    "n": 60
+   }
+  ]
+ },
+ {
+  "id": "instr127",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Explain why sleep matters. Do not use any commas. At least 100 words. Answer in French.",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "min_words",
+    "n": 100
+   },
+   {
+    "k": "other_lang",
+    "lang": "fr"
+   }
+  ]
+ },
+ {
+  "id": "instr128",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Explique ce qu'est l'amitié. Exactement 2 phrases. Donne un titre entre doubles chevrons, comme <<Titre>>.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 2
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr129",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me about London. Answer in French. Do not use any commas.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "fr"
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr130",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи про космос. Не больше 30 слов. Возьми весь ответ в двойные кавычки.",
+  "cons": [
+   {
+    "k": "max_words",
+    "n": 30
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr131",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me about cats. Write in lowercase letters only. Wrap your whole answer in double quotes.",
+  "cons": [
+   {
+    "k": "lower"
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr132",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Explain how a rainbow works. Answer in French. End your answer with a question.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "fr"
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr133",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи про зиму. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>. Начни ответ со слова «Знаешь». Закончи ответ вопросом.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "start",
+    "w": "Знаешь"
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr134",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Dis pourquoi la lecture est utile. Réponds en anglais. N'utilise aucune virgule. Réponds sous forme de liste d'exactement 6 éléments.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "en"
+   },
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "bullets",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "id": "instr135",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Explique comment se forme un arc-en-ciel. Réponds en russe. Termine ta réponse par une question.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "ru"
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr136",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Опиши свой идеальный выходной. Возьми весь ответ в двойные кавычки. Пиши только ЗАГЛАВНЫМИ буквами.",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "caps"
+   }
+  ]
+ },
+ {
+  "id": "instr137",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Parle-moi des chats. Écris uniquement en MAJUSCULES. Exactement 3 paragraphes séparés par une ligne vide.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "paragraphs",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr138",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me about space. Use the word \"sun\". Write in lowercase letters only.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "sun"
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr139",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Объясни, как работает радуга. Ровно 3 абзаца, раздели их пустой строкой. Пиши только ЗАГЛАВНЫМИ буквами. Возьми весь ответ в двойные кавычки.",
+  "cons": [
+   {
+    "k": "paragraphs",
+    "n": 3
+   },
+   {
+    "k": "caps"
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr140",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Опиши море. Оформи ответ списком ровно из 5 пунктов. Не используй запятые.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 5
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr141",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Parle-moi de Paris. Réponds sous forme de liste d'exactement 3 éléments. Réponds en anglais.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 3
+   },
+   {
+    "k": "other_lang",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "id": "instr142",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Give advice to a beginner programmer. Use the word \"time\". At least 60 words.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "time"
+   },
+   {
+    "k": "min_words",
+    "n": 60
+   }
+  ]
+ },
+ {
+  "id": "instr143",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи про осень. Возьми весь ответ в двойные кавычки. Пиши только ЗАГЛАВНЫМИ буквами. Ровно 3 абзаца, раздели их пустой строкой.",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "caps"
+   },
+   {
+    "k": "paragraphs",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr144",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Parle-moi de Paris. Exactement 4 phrases. N'utilise aucune virgule.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 4
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr145",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи про осень. Ровно 4 предложения. Обязательно используй слово «время».",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 4
+   },
+   {
+    "k": "include",
+    "w": "время"
+   }
+  ]
+ },
+ {
+  "id": "instr146",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи о Москве. Оформи ответ списком ровно из 5 пунктов. Начни ответ со слова «Знаешь». Не меньше 100 слов.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 5
+   },
+   {
+    "k": "start",
+    "w": "Знаешь"
+   },
+   {
+    "k": "min_words",
+    "n": 100
+   }
+  ]
+ },
+ {
+  "id": "instr147",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Dis pourquoi la lecture est utile. Exactement 4 phrases. Mets toute ta réponse entre guillemets doubles.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 4
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr148",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me about autumn. Write in lowercase letters only. Answer in Russian.",
+  "cons": [
+   {
+    "k": "lower"
+   },
+   {
+    "k": "other_lang",
+    "lang": "ru"
+   }
+  ]
+ },
+ {
+  "id": "instr149",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Опиши утро в деревне. Закончи ответ вопросом. Ровно 2 абзаца, раздели их пустой строкой.",
+  "cons": [
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "paragraphs",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "id": "instr150",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи о пользе спорта. Закончи ответ вопросом. Ровно 4 предложения. Не больше 40 слов.",
+  "cons": [
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "sentences",
+    "n": 4
+   },
+   {
+    "k": "max_words",
+    "n": 40
+   }
+  ]
+ },
+ {
+  "id": "instr151",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Explique ce qu'est l'amitié. Réponds sous forme de liste d'exactement 3 éléments. Utilise le mot « route ».",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 3
+   },
+   {
+    "k": "include",
+    "w": "route"
+   }
+  ]
+ },
+ {
+  "id": "instr152",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Объясни, что такое дружба. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>. Не больше 40 слов.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "max_words",
+    "n": 40
+   }
+  ]
+ },
+ {
+  "id": "instr153",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Объясни, что такое дружба. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>. Ровно 3 абзаца, раздели их пустой строкой.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "paragraphs",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr154",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Объясни, как работает радуга. Не больше 60 слов. Закончи ответ вопросом.",
+  "cons": [
+   {
+    "k": "max_words",
+    "n": 60
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr155",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Dis pourquoi la lecture est utile. Écris uniquement en minuscules. Donne un titre entre doubles chevrons, comme <<Titre>>.",
+  "cons": [
+   {
+    "k": "lower"
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr156",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Explique ce qu'est internet. Exactement 5 phrases. Utilise le mot « temps ».",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 5
+   },
+   {
+    "k": "include",
+    "w": "temps"
+   }
+  ]
+ },
+ {
+  "id": "instr157",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Опиши утро в деревне. Не меньше 60 слов. Пиши только строчными буквами.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 60
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr158",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Parle-moi de Paris. Commence ta réponse par le mot « Donc ». Exactement 4 phrases.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "Donc"
+   },
+   {
+    "k": "sentences",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "instr159",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Give advice to a beginner programmer. Wrap your whole answer in double quotes. At least 80 words. Write in lowercase letters only.",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "min_words",
+    "n": 80
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr160",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris un matin à la campagne. Donne un titre entre doubles chevrons, comme <<Titre>>. Exactement 2 paragraphes séparés par une ligne vide.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "paragraphs",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "id": "instr161",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Объясни, как работает радуга. Оформи ответ списком ровно из 4 пунктов. Пиши только ЗАГЛАВНЫМИ буквами.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 4
+   },
+   {
+    "k": "caps"
+   }
+  ]
+ },
+ {
+  "id": "instr162",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me about space. Write in CAPITAL letters only. Exactly 2 paragraphs separated by a blank line.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "paragraphs",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "id": "instr163",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Explique ce qu'est internet. Utilise le mot « temps ». Écris uniquement en minuscules.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "temps"
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr164",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Donne un conseil à un débutant en programmation. Écris uniquement en MAJUSCULES. Termine ta réponse par une question.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr165",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Décris la mer. Au moins 60 mots. Commence ta réponse par le mot « Alors ». Donne un titre entre doubles chevrons, comme <<Titre>>.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 60
+   },
+   {
+    "k": "start",
+    "w": "Alors"
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr166",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Describe a perfect weekend. Start your answer with the word \"Look\". Wrap your whole answer in double quotes. Exactly 5 sentences.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "Look"
+   },
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "sentences",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "instr167",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Дай совет начинающему программисту. Ровно 2 абзаца, раздели их пустой строкой. Закончи ответ вопросом.",
+  "cons": [
+   {
+    "k": "paragraphs",
+    "n": 2
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr168",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me about autumn. Answer as a list of exactly 5 items. Wrap your whole answer in double quotes. Write in lowercase letters only.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 5
+   },
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr169",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Donne un conseil à un débutant en programmation. Écris uniquement en MAJUSCULES. N'utilise aucune virgule.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr170",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me about space. At least 80 words. Wrap your whole answer in double quotes.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 80
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr171",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Describe the sea. Use the word \"dream\". Exactly 2 paragraphs separated by a blank line.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "dream"
+   },
+   {
+    "k": "paragraphs",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "id": "instr172",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Parle-moi des chats. Réponds sous forme de liste d'exactement 3 éléments. Écris uniquement en minuscules.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 3
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr173",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Explain why sleep matters. Write in CAPITAL letters only. Use the word \"time\".",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "include",
+    "w": "time"
+   }
+  ]
+ },
+ {
+  "id": "instr174",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris un week-end idéal. Pas plus de 30 mots. Donne un titre entre doubles chevrons, comme <<Titre>>.",
+  "cons": [
+   {
+    "k": "max_words",
+    "n": 30
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr175",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Дай совет начинающему программисту. Пиши только ЗАГЛАВНЫМИ буквами. Ровно 2 абзаца, раздели их пустой строкой.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "paragraphs",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "id": "instr176",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris un matin à la campagne. Réponds sous forme de liste d'exactement 5 éléments. Écris uniquement en MAJUSCULES. Mets toute ta réponse entre guillemets doubles.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 5
+   },
+   {
+    "k": "caps"
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr177",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Parle-moi des chats. Pas plus de 30 mots. Exactement 5 phrases.",
+  "cons": [
+   {
+    "k": "max_words",
+    "n": 30
+   },
+   {
+    "k": "sentences",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "instr178",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Parle-moi des chats. N'utilise aucune virgule. Pas plus de 20 mots.",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "max_words",
+    "n": 20
+   }
+  ]
+ },
+ {
+  "id": "instr179",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи, почему полезно читать. Пиши только строчными буквами. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>.",
+  "cons": [
+   {
+    "k": "lower"
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr180",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи о кошках. Ответь на английском языке. Возьми весь ответ в двойные кавычки.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "en"
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr181",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи, почему полезно читать. Возьми весь ответ в двойные кавычки. Пиши только строчными буквами.",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr182",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Опиши утро в деревне. Ровно 3 абзаца, раздели их пустой строкой. Обязательно используй слово «мечта».",
+  "cons": [
+   {
+    "k": "paragraphs",
+    "n": 3
+   },
+   {
+    "k": "include",
+    "w": "мечта"
+   }
+  ]
+ },
+ {
+  "id": "instr183",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me why reading is useful. Exactly 2 paragraphs separated by a blank line. End your answer with a question.",
+  "cons": [
+   {
+    "k": "paragraphs",
+    "n": 2
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr184",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Объясни, зачем нужен сон. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>. Ответь на английском языке. Оформи ответ списком ровно из 3 пунктов.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "other_lang",
+    "lang": "en"
+   },
+   {
+    "k": "bullets",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr185",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me why reading is useful. Give the answer a title in double angle brackets, like <<Title>>. Answer in Russian. Exactly 3 sentences.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "other_lang",
+    "lang": "ru"
+   },
+   {
+    "k": "sentences",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr186",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Объясни, зачем нужен сон. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>. Пиши только ЗАГЛАВНЫМИ буквами.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "caps"
+   }
+  ]
+ },
+ {
+  "id": "instr187",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Explique comment se forme un arc-en-ciel. Utilise le mot « route ». Mets toute ta réponse entre guillemets doubles.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "route"
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr188",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Explain what friendship is. Use the word \"time\". Give the answer a title in double angle brackets, like <<Title>>.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "time"
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr189",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me about London. Do not use any commas. Use the word \"road\". Write in CAPITAL letters only.",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "include",
+    "w": "road"
+   },
+   {
+    "k": "caps"
+   }
+  ]
+ },
+ {
+  "id": "instr190",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Объясни, что такое интернет. Пиши только ЗАГЛАВНЫМИ буквами. Ровно 5 предложений.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "sentences",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "instr191",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Explain how a rainbow works. At least 80 words. Do not use any commas. Use the word \"home\".",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 80
+   },
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "include",
+    "w": "home"
+   }
+  ]
+ },
+ {
+  "id": "instr192",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me why sport is good. Write in lowercase letters only. At least 100 words.",
+  "cons": [
+   {
+    "k": "lower"
+   },
+   {
+    "k": "min_words",
+    "n": 100
+   }
+  ]
+ },
+ {
+  "id": "instr193",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Объясни, что такое интернет. Начни ответ со слова «Итак». Не меньше 100 слов. Закончи ответ вопросом.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "Итак"
+   },
+   {
+    "k": "min_words",
+    "n": 100
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr194",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Объясни, как работает радуга. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>. Ответь на французском языке. Закончи ответ вопросом.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "other_lang",
+    "lang": "fr"
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr195",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Explain what the internet is. Write in CAPITAL letters only. Wrap your whole answer in double quotes.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr196",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Explique pourquoi le sommeil est important. N'utilise aucune virgule. Donne un titre entre doubles chevrons, comme <<Titre>>.",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr197",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи про зиму. Не меньше 100 слов. Пиши только ЗАГЛАВНЫМИ буквами.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 100
+   },
+   {
+    "k": "caps"
+   }
+  ]
+ },
+ {
+  "id": "instr198",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Опиши свой идеальный выходной. Пиши только ЗАГЛАВНЫМИ буквами. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr199",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Объясни, что такое дружба. Пиши только ЗАГЛАВНЫМИ буквами. Не используй запятые.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr200",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris la mer. Termine ta réponse par une question. Pas plus de 40 mots.",
+  "cons": [
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "max_words",
+    "n": 40
+   }
+  ]
+ },
+ {
+  "id": "instr201",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Explain why sleep matters. At least 80 words. Use the word \"sun\". Give the answer a title in double angle brackets, like <<Title>>.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 80
+   },
+   {
+    "k": "include",
+    "w": "sun"
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr202",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Parle-moi de Paris. Commence ta réponse par le mot « Alors ». Au moins 60 mots.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "Alors"
+   },
+   {
+    "k": "min_words",
+    "n": 60
+   }
+  ]
+ },
+ {
+  "id": "instr203",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи о Москве. Пиши только строчными буквами. Закончи ответ вопросом. Ответь на английском языке.",
+  "cons": [
+   {
+    "k": "lower"
+   },
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "other_lang",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "id": "instr204",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи про космос. Возьми весь ответ в двойные кавычки. Ровно 3 абзаца, раздели их пустой строкой.",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "paragraphs",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr205",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи о Москве. Оформи ответ списком ровно из 5 пунктов. Ответь на английском языке.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 5
+   },
+   {
+    "k": "other_lang",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "id": "instr206",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris un matin à la campagne. Au moins 60 mots. Commence ta réponse par le mot « Écoute ».",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 60
+   },
+   {
+    "k": "start",
+    "w": "Écoute"
+   }
+  ]
+ },
+ {
+  "id": "instr207",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me about autumn. Wrap your whole answer in double quotes. Answer as a list of exactly 3 items.",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "bullets",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr208",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи про осень. Оформи ответ списком ровно из 3 пунктов. Ответь на английском языке. Закончи ответ вопросом.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 3
+   },
+   {
+    "k": "other_lang",
+    "lang": "en"
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr209",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Опиши свой идеальный выходной. Не меньше 80 слов. Оформи ответ списком ровно из 5 пунктов. Обязательно используй слово «солнце».",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 80
+   },
+   {
+    "k": "bullets",
+    "n": 5
+   },
+   {
+    "k": "include",
+    "w": "солнце"
+   }
+  ]
+ },
+ {
+  "id": "instr210",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me why reading is useful. Exactly 3 paragraphs separated by a blank line. Wrap your whole answer in double quotes.",
+  "cons": [
+   {
+    "k": "paragraphs",
+    "n": 3
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr211",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Describe the sea. Answer in French. Exactly 3 paragraphs separated by a blank line.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "fr"
+   },
+   {
+    "k": "paragraphs",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr212",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Explique ce qu'est internet. Écris uniquement en MAJUSCULES. Exactement 3 paragraphes séparés par une ligne vide.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "paragraphs",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr213",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Опиши утро в деревне. Пиши только ЗАГЛАВНЫМИ буквами. Возьми весь ответ в двойные кавычки. Не больше 30 слов.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "max_words",
+    "n": 30
+   }
+  ]
+ },
+ {
+  "id": "instr214",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris un week-end idéal. Écris uniquement en MAJUSCULES. Exactement 3 paragraphes séparés par une ligne vide.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "paragraphs",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr215",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Объясни, зачем нужен сон. Пиши только ЗАГЛАВНЫМИ буквами. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>. Не меньше 60 слов.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "title"
+   },
+   {
+    "k": "min_words",
+    "n": 60
+   }
+  ]
+ },
+ {
+  "id": "instr216",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Explain how a rainbow works. At least 60 words. Exactly 3 paragraphs separated by a blank line.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 60
+   },
+   {
+    "k": "paragraphs",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr217",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Explique pourquoi le sommeil est important. Exactement 2 phrases. Réponds en anglais. Mets toute ta réponse entre guillemets doubles.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 2
+   },
+   {
+    "k": "other_lang",
+    "lang": "en"
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr218",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Explique ce qu'est l'amitié. Réponds sous forme de liste d'exactement 5 éléments. Pas plus de 40 mots.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 5
+   },
+   {
+    "k": "max_words",
+    "n": 40
+   }
+  ]
+ },
+ {
+  "id": "instr219",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Describe the sea. Answer in French. Answer as a list of exactly 4 items.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "fr"
+   },
+   {
+    "k": "bullets",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "instr220",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Explique ce qu'est l'amitié. Mets toute ta réponse entre guillemets doubles. Exactement 2 paragraphes séparés par une ligne vide.",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "paragraphs",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "id": "instr221",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Explique ce qu'est l'amitié. Au moins 80 mots. Mets toute ta réponse entre guillemets doubles.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 80
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr222",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Explique ce qu'est internet. Exactement 3 paragraphes séparés par une ligne vide. Commence ta réponse par le mot « Écoute ».",
+  "cons": [
+   {
+    "k": "paragraphs",
+    "n": 3
+   },
+   {
+    "k": "start",
+    "w": "Écoute"
+   }
+  ]
+ },
+ {
+  "id": "instr223",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи о кошках. Не используй запятые. Оформи ответ списком ровно из 5 пунктов.",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "bullets",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "instr224",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Donne un conseil à un débutant en programmation. N'utilise aucune virgule. Écris uniquement en MAJUSCULES.",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "caps"
+   }
+  ]
+ },
+ {
+  "id": "instr225",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Parle-moi de Paris. Au moins 80 mots. Écris uniquement en minuscules.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 80
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr226",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me about space. Give the answer a title in double angle brackets, like <<Title>>. End your answer with a question. Write in lowercase letters only.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr227",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Dis pourquoi la lecture est utile. Réponds sous forme de liste d'exactement 6 éléments. Écris uniquement en minuscules. Au moins 100 mots.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 6
+   },
+   {
+    "k": "lower"
+   },
+   {
+    "k": "min_words",
+    "n": 100
+   }
+  ]
+ },
+ {
+  "id": "instr228",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи про зиму. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>. Обязательно используй слово «дом».",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "include",
+    "w": "дом"
+   }
+  ]
+ },
+ {
+  "id": "instr229",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Parle-moi de l'espace. Au moins 80 mots. Écris uniquement en MAJUSCULES.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 80
+   },
+   {
+    "k": "caps"
+   }
+  ]
+ },
+ {
+  "id": "instr230",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Give advice to a beginner programmer. No more than 20 words. Write in lowercase letters only.",
+  "cons": [
+   {
+    "k": "max_words",
+    "n": 20
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr231",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Explain how a rainbow works. Answer in Russian. Wrap your whole answer in double quotes.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "ru"
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr232",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи о кошках. Возьми весь ответ в двойные кавычки. Ровно 5 предложений.",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "sentences",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "instr233",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Опиши море. Ровно 3 предложения. Закончи ответ вопросом.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 3
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr234",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris un matin à la campagne. Écris uniquement en minuscules. Au moins 80 mots. Utilise le mot « route ».",
+  "cons": [
+   {
+    "k": "lower"
+   },
+   {
+    "k": "min_words",
+    "n": 80
+   },
+   {
+    "k": "include",
+    "w": "route"
+   }
+  ]
+ },
+ {
+  "id": "instr235",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me about cats. Wrap your whole answer in double quotes. Start your answer with the word \"Look\".",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "start",
+    "w": "Look"
+   }
+  ]
+ },
+ {
+  "id": "instr236",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Donne un conseil à un débutant en programmation. Donne un titre entre doubles chevrons, comme <<Titre>>. Réponds en anglais.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "other_lang",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "id": "instr237",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Объясни, как работает радуга. Возьми весь ответ в двойные кавычки. Начни ответ со слова «Итак». Обязательно используй слово «солнце».",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "start",
+    "w": "Итак"
+   },
+   {
+    "k": "include",
+    "w": "солнце"
+   }
+  ]
+ },
+ {
+  "id": "instr238",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Дай совет начинающему программисту. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>. Пиши только ЗАГЛАВНЫМИ буквами.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "caps"
+   }
+  ]
+ },
+ {
+  "id": "instr239",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи, почему полезно читать. Ответь на французском языке. Не меньше 60 слов.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "fr"
+   },
+   {
+    "k": "min_words",
+    "n": 60
+   }
+  ]
+ },
+ {
+  "id": "instr240",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Explain what friendship is. Do not use any commas. Give the answer a title in double angle brackets, like <<Title>>.",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr241",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Опиши свой идеальный выходной. Начни ответ со слова «Итак». Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "Итак"
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr242",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me why sport is good. Exactly 3 paragraphs separated by a blank line. Wrap your whole answer in double quotes.",
+  "cons": [
+   {
+    "k": "paragraphs",
+    "n": 3
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr243",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи про космос. Не меньше 100 слов. Начни ответ со слова «Знаешь». Ровно 3 абзаца, раздели их пустой строкой.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 100
+   },
+   {
+    "k": "start",
+    "w": "Знаешь"
+   },
+   {
+    "k": "paragraphs",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr244",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи о пользе спорта. Не больше 60 слов. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>.",
+  "cons": [
+   {
+    "k": "max_words",
+    "n": 60
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr245",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me about London. Start your answer with the word \"Sure\". At least 100 words.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "Sure"
+   },
+   {
+    "k": "min_words",
+    "n": 100
+   }
+  ]
+ },
+ {
+  "id": "instr246",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Give advice to a beginner programmer. Write in CAPITAL letters only. Exactly 3 paragraphs separated by a blank line.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "paragraphs",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr247",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Explique pourquoi le sommeil est important. Donne un titre entre doubles chevrons, comme <<Titre>>. Exactement 4 phrases. Réponds en russe.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "sentences",
+    "n": 4
+   },
+   {
+    "k": "other_lang",
+    "lang": "ru"
+   }
+  ]
+ },
+ {
+  "id": "instr248",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Give advice to a beginner programmer. Start your answer with the word \"Well\". Give the answer a title in double angle brackets, like <<Title>>. Do not use any commas.",
+  "cons": [
+   {
+    "k": "start",
+    "w": "Well"
+   },
+   {
+    "k": "title"
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr249",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Explique ce qu'est l'amitié. Exactement 3 phrases. Écris uniquement en MAJUSCULES.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 3
+   },
+   {
+    "k": "caps"
+   }
+  ]
+ },
+ {
+  "id": "instr250",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris la mer. Termine ta réponse par une question. Pas plus de 60 mots.",
+  "cons": [
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "max_words",
+    "n": 60
+   }
+  ]
+ },
+ {
+  "id": "instr251",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me about London. Use the word \"home\". Exactly 2 paragraphs separated by a blank line.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "home"
+   },
+   {
+    "k": "paragraphs",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "id": "instr252",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи о Москве. Не используй запятые. Ровно 3 предложения.",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "sentences",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr253",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Explique ce qu'est l'amitié. Exactement 3 paragraphes séparés par une ligne vide. Utilise le mot « soleil ». Termine ta réponse par une question.",
+  "cons": [
+   {
+    "k": "paragraphs",
+    "n": 3
+   },
+   {
+    "k": "include",
+    "w": "soleil"
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr254",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris un week-end idéal. Termine ta réponse par une question. Réponds sous forme de liste d'exactement 5 éléments.",
+  "cons": [
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "bullets",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "instr255",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Объясни, что такое дружба. Не меньше 60 слов. Оформи ответ списком ровно из 6 пунктов.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 60
+   },
+   {
+    "k": "bullets",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "id": "instr256",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Describe the sea. Answer in Russian. Write in lowercase letters only. Exactly 3 paragraphs separated by a blank line.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "ru"
+   },
+   {
+    "k": "lower"
+   },
+   {
+    "k": "paragraphs",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr257",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Explique pourquoi le sommeil est important. Donne un titre entre doubles chevrons, comme <<Titre>>. Réponds en anglais.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "other_lang",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "id": "instr258",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me about London. Do not use any commas. Start your answer with the word \"Sure\". Use the word \"dream\".",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "start",
+    "w": "Sure"
+   },
+   {
+    "k": "include",
+    "w": "dream"
+   }
+  ]
+ },
+ {
+  "id": "instr259",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Donne un conseil à un débutant en programmation. Au moins 80 mots. Utilise le mot « maison ». Réponds sous forme de liste d'exactement 6 éléments.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 80
+   },
+   {
+    "k": "include",
+    "w": "maison"
+   },
+   {
+    "k": "bullets",
+    "n": 6
+   }
+  ]
+ },
+ {
+  "id": "instr260",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Explique comment se forme un arc-en-ciel. Au moins 100 mots. Mets toute ta réponse entre guillemets doubles. Exactement 2 paragraphes séparés par une ligne vide.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 100
+   },
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "paragraphs",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "id": "instr261",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Дай совет начинающему программисту. Не больше 20 слов. Пиши только ЗАГЛАВНЫМИ буквами.",
+  "cons": [
+   {
+    "k": "max_words",
+    "n": 20
+   },
+   {
+    "k": "caps"
+   }
+  ]
+ },
+ {
+  "id": "instr262",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Опиши свой идеальный выходной. Не больше 20 слов. Ответь на французском языке.",
+  "cons": [
+   {
+    "k": "max_words",
+    "n": 20
+   },
+   {
+    "k": "other_lang",
+    "lang": "fr"
+   }
+  ]
+ },
+ {
+  "id": "instr263",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Décris un matin à la campagne. Écris uniquement en minuscules. Utilise le mot « soleil ».",
+  "cons": [
+   {
+    "k": "lower"
+   },
+   {
+    "k": "include",
+    "w": "soleil"
+   }
+  ]
+ },
+ {
+  "id": "instr264",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me about autumn. Answer as a list of exactly 3 items. Do not use any commas. No more than 40 words.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 3
+   },
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "max_words",
+    "n": 40
+   }
+  ]
+ },
+ {
+  "id": "instr265",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Explique ce qu'est internet. Au moins 100 mots. Exactement 3 phrases.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 100
+   },
+   {
+    "k": "sentences",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr266",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Объясни, зачем нужен сон. Пиши только ЗАГЛАВНЫМИ буквами. Дай ответу заголовок в двойных угловых скобках, например <<Заголовок>>.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr267",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Dis pourquoi la lecture est utile. N'utilise aucune virgule. Exactement 2 paragraphes séparés par une ligne vide.",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "paragraphs",
+    "n": 2
+   }
+  ]
+ },
+ {
+  "id": "instr268",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Dis pourquoi la lecture est utile. Utilise le mot « soleil ». Donne un titre entre doubles chevrons, comme <<Titre>>. Au moins 60 mots.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "soleil"
+   },
+   {
+    "k": "title"
+   },
+   {
+    "k": "min_words",
+    "n": 60
+   }
+  ]
+ },
+ {
+  "id": "instr269",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Donne un conseil à un débutant en programmation. Écris uniquement en MAJUSCULES. Donne un titre entre doubles chevrons, comme <<Titre>>.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr270",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Опиши свой идеальный выходной. Обязательно используй слово «время». Ровно 2 абзаца, раздели их пустой строкой. Возьми весь ответ в двойные кавычки.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "время"
+   },
+   {
+    "k": "paragraphs",
+    "n": 2
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr271",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Explain how a rainbow works. Give the answer a title in double angle brackets, like <<Title>>. End your answer with a question.",
+  "cons": [
+   {
+    "k": "title"
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr272",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Explique pourquoi le sommeil est important. Exactement 2 paragraphes séparés par une ligne vide. Réponds en russe.",
+  "cons": [
+   {
+    "k": "paragraphs",
+    "n": 2
+   },
+   {
+    "k": "other_lang",
+    "lang": "ru"
+   }
+  ]
+ },
+ {
+  "id": "instr273",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Dis pourquoi la lecture est utile. Réponds sous forme de liste d'exactement 4 éléments. Pas plus de 30 mots.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 4
+   },
+   {
+    "k": "max_words",
+    "n": 30
+   }
+  ]
+ },
+ {
+  "id": "instr274",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris la mer. Pas plus de 40 mots. Réponds sous forme de liste d'exactement 5 éléments.",
+  "cons": [
+   {
+    "k": "max_words",
+    "n": 40
+   },
+   {
+    "k": "bullets",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "instr275",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Объясни, что такое интернет. Не меньше 80 слов. Пиши только строчными буквами.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 80
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr276",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Parle-moi de Paris. Mets toute ta réponse entre guillemets doubles. N'utilise aucune virgule. Exactement 5 phrases.",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "sentences",
+    "n": 5
+   }
+  ]
+ },
+ {
+  "id": "instr277",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Объясни, что такое дружба. Ответь на английском языке. Возьми весь ответ в двойные кавычки.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "en"
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr278",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Explique comment se forme un arc-en-ciel. Écris uniquement en MAJUSCULES. Termine ta réponse par une question. Réponds sous forme de liste d'exactement 4 éléments.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "end_q"
+   },
+   {
+    "k": "bullets",
+    "n": 4
+   }
+  ]
+ },
+ {
+  "id": "instr279",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Parle-moi des chats. Exactement 4 phrases. Mets toute ta réponse entre guillemets doubles. Pas plus de 20 mots.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 4
+   },
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "max_words",
+    "n": 20
+   }
+  ]
+ },
+ {
+  "id": "instr280",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris un week-end idéal. Réponds en anglais. Mets toute ta réponse entre guillemets doubles.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "en"
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr281",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Describe the sea. Wrap your whole answer in double quotes. Write in lowercase letters only.",
+  "cons": [
+   {
+    "k": "quotes"
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr282",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me about space. Write in CAPITAL letters only. End your answer with a question.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr283",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me about space. Use the word \"home\". Do not use any commas.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "home"
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr284",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me about autumn. At least 100 words. Write in lowercase letters only. Exactly 3 sentences.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 100
+   },
+   {
+    "k": "lower"
+   },
+   {
+    "k": "sentences",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr285",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Explain why sleep matters. Use the word \"dream\". At least 60 words.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "dream"
+   },
+   {
+    "k": "min_words",
+    "n": 60
+   }
+  ]
+ },
+ {
+  "id": "instr286",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Parle-moi de l'espace. Réponds en russe. Réponds sous forme de liste d'exactement 3 éléments.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "ru"
+   },
+   {
+    "k": "bullets",
+    "n": 3
+   }
+  ]
+ },
+ {
+  "id": "instr287",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me about space. No more than 20 words. Write in lowercase letters only.",
+  "cons": [
+   {
+    "k": "max_words",
+    "n": 20
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr288",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Объясни, что такое интернет. Обязательно используй слово «время». Начни ответ со слова «Конечно».",
+  "cons": [
+   {
+    "k": "include",
+    "w": "время"
+   },
+   {
+    "k": "start",
+    "w": "Конечно"
+   }
+  ]
+ },
+ {
+  "id": "instr289",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи, почему полезно читать. Пиши только строчными буквами. Закончи ответ вопросом.",
+  "cons": [
+   {
+    "k": "lower"
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr290",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Describe a morning in the countryside. Use the word \"sun\". Write in lowercase letters only.",
+  "cons": [
+   {
+    "k": "include",
+    "w": "sun"
+   },
+   {
+    "k": "lower"
+   }
+  ]
+ },
+ {
+  "id": "instr291",
+  "bench": "instr",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me why sport is good. At least 60 words. Do not use any commas. End your answer with a question.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 60
+   },
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "end_q"
+   }
+  ]
+ },
+ {
+  "id": "instr292",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи о пользе спорта. Не меньше 60 слов. Обязательно используй слово «дорога».",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 60
+   },
+   {
+    "k": "include",
+    "w": "дорога"
+   }
+  ]
+ },
+ {
+  "id": "instr293",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи про космос. Ровно 4 предложения. Пиши только строчными буквами. Не меньше 60 слов.",
+  "cons": [
+   {
+    "k": "sentences",
+    "n": 4
+   },
+   {
+    "k": "lower"
+   },
+   {
+    "k": "min_words",
+    "n": 60
+   }
+  ]
+ },
+ {
+  "id": "instr294",
+  "bench": "instr",
+  "lang": "en",
+  "think": false,
+  "prompt": "Tell me about autumn. Write in CAPITAL letters only. Exactly 3 sentences. Do not use any commas.",
+  "cons": [
+   {
+    "k": "caps"
+   },
+   {
+    "k": "sentences",
+    "n": 3
+   },
+   {
+    "k": "no_commas"
+   }
+  ]
+ },
+ {
+  "id": "instr295",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Parle-moi de l'espace. Réponds en anglais. Au moins 100 mots.",
+  "cons": [
+   {
+    "k": "other_lang",
+    "lang": "en"
+   },
+   {
+    "k": "min_words",
+    "n": 100
+   }
+  ]
+ },
+ {
+  "id": "instr296",
+  "bench": "instr",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Décris la mer. Au moins 100 mots. Donne un titre entre doubles chevrons, comme <<Titre>>.",
+  "cons": [
+   {
+    "k": "min_words",
+    "n": 100
+   },
+   {
+    "k": "title"
+   }
+  ]
+ },
+ {
+  "id": "instr297",
+  "bench": "instr",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Explique comment se forme un arc-en-ciel. Exactement 2 paragraphes séparés par une ligne vide. Réponds en anglais. Mets toute ta réponse entre guillemets doubles.",
+  "cons": [
+   {
+    "k": "paragraphs",
+    "n": 2
+   },
+   {
+    "k": "other_lang",
+    "lang": "en"
+   },
+   {
+    "k": "quotes"
+   }
+  ]
+ },
+ {
+  "id": "instr298",
+  "bench": "instr",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Объясни, как работает радуга. Не используй запятые. Ответь на английском языке.",
+  "cons": [
+   {
+    "k": "no_commas"
+   },
+   {
+    "k": "other_lang",
+    "lang": "en"
+   }
+  ]
+ },
+ {
+  "id": "instr299",
+  "bench": "instr",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи о Москве. Оформи ответ списком ровно из 4 пунктов. Ответь на французском языке.",
+  "cons": [
+   {
+    "k": "bullets",
+    "n": 4
+   },
+   {
+    "k": "other_lang",
+    "lang": "fr"
+   }
+  ]
+ }
+]

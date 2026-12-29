@@ -1,0 +1,6002 @@
+[
+ {
+  "id": "mcq0",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Combien font 7 + 5 ?\na) 12\nb) 13\nc) 10\nd) 11\nRéponds par une lettre.",
+  "answer": "a",
+  "options": [
+   "12",
+   "13",
+   "10",
+   "11"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq1",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Si un triangle a 3 côtés, combien de côtés a un carré ?\na) 3\nb) 5\nc) 6\nd) 4",
+  "answer": "d",
+  "options": [
+   "3",
+   "5",
+   "6",
+   "4"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq2",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quelle est la moitié de 20 ?\na) 8\nb) 10\nc) 15\nd) 5",
+  "answer": "b",
+  "options": [
+   "8",
+   "10",
+   "15",
+   "5"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq3",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Un kilogramme équivaut à combien de grammes ?\na) 100\nb) 10\nc) 1000\nd) 10000\nChoisis la bonne réponse.",
+  "answer": "c",
+  "options": [
+   "100",
+   "10",
+   "1000",
+   "10000"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq4",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Combien font 9 × 3 ?\na) 24\nb) 27\nc) 21\nd) 26\nChoisis la bonne réponse.",
+  "answer": "b",
+  "options": [
+   "24",
+   "27",
+   "21",
+   "26"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq5",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Dans un litre, combien y a-t-il de centilitres ?\na) 1000\nb) 100\nc) 50\nd) 10\nRéponds par une lettre.",
+  "answer": "b",
+  "options": [
+   "1000",
+   "100",
+   "50",
+   "10"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq6",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel est le résultat de 15 − 8 ?\na) 7\nb) 9\nc) 8\nd) 6\nRéponds par une lettre.",
+  "answer": "a",
+  "options": [
+   "7",
+   "9",
+   "8",
+   "6"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq7",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Un mètre équivaut à combien de centimètres ?\na) 1000\nb) 10\nc) 100\nd) 50\nChoisis la bonne réponse.",
+  "answer": "c",
+  "options": [
+   "1000",
+   "10",
+   "100",
+   "50"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq8",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Combien font 6 × 4 ?\na) 28\nb) 24\nc) 26\nd) 22",
+  "answer": "b",
+  "options": [
+   "28",
+   "24",
+   "26",
+   "22"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq9",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Si une heure a 60 minutes, combien de minutes dans 3 heures ?\na) 120\nb) 180\nc) 150\nd) 200",
+  "answer": "b",
+  "options": [
+   "120",
+   "180",
+   "150",
+   "200"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq10",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel organe pompe le sang dans tout le corps ?\na) Le foie\nb) Le cœur\nc) Le rein\nd) Le poumon\nChoisis la bonne réponse.",
+  "answer": "b",
+  "options": [
+   "Le foie",
+   "Le cœur",
+   "Le rein",
+   "Le poumon"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq11",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Combien d'os possède un adulte en moyenne ?\na) 100\nb) 206\nc) 300\nd) 150\nRéponds par une lettre.",
+  "answer": "b",
+  "options": [
+   "100",
+   "206",
+   "300",
+   "150"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq12",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel nutriment est la principale source d'énergie rapide ?\na) Les glucides\nb) Les protéines\nc) Les vitamines\nd) Les lipides",
+  "answer": "a",
+  "options": [
+   "Les glucides",
+   "Les protéines",
+   "Les vitamines",
+   "Les lipides"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq13",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel organe filtre le sang et produit l'urine ?\na) Le foie\nb) Le rein\nc) L'estomac\nd) La rate\nChoisis la bonne réponse.",
+  "answer": "b",
+  "options": [
+   "Le foie",
+   "Le rein",
+   "L'estomac",
+   "La rate"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq14",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel est le rôle des globules rouges ?\na) Transporter l'oxygène\nb) Produire des hormones\nc) Digérer les aliments\nd) Combattre les infections\nRéponds par une lettre.",
+  "answer": "a",
+  "options": [
+   "Transporter l'oxygène",
+   "Produire des hormones",
+   "Digérer les aliments",
+   "Combattre les infections"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq15",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quelle maladie est causée par un virus ?\na) L'asthme\nb) Le diabète\nc) La grippe\nd) L'hypertension\nRéponds par une lettre.",
+  "answer": "c",
+  "options": [
+   "L'asthme",
+   "Le diabète",
+   "La grippe",
+   "L'hypertension"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq16",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel groupe sanguin est donneur universel ?\na) AB positif\nb) A positif\nc) B négatif\nd) O négatif\nChoisis la bonne réponse.",
+  "answer": "d",
+  "options": [
+   "AB positif",
+   "A positif",
+   "B négatif",
+   "O négatif"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq17",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel est le principal muscle de la respiration ?\na) Le diaphragme\nb) Le biceps\nc) Le quadriceps\nd) Le deltoïde\nChoisis la bonne réponse.",
+  "answer": "a",
+  "options": [
+   "Le diaphragme",
+   "Le biceps",
+   "Le quadriceps",
+   "Le deltoïde"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq18",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quelle vitamine est synthétisée par la peau au soleil ?\na) La vitamine B12\nb) La vitamine C\nc) La vitamine D\nd) La vitamine A\nRéponds par une lettre.",
+  "answer": "c",
+  "options": [
+   "La vitamine B12",
+   "La vitamine C",
+   "La vitamine D",
+   "La vitamine A"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq19",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Comment se transmet principalement le VIH ?\na) Par les piqûres de moustique\nb) Par contact sanguin ou sexuel\nc) Par la toux\nd) Par la poignée de main\nChoisis la bonne réponse.",
+  "answer": "b",
+  "options": [
+   "Par les piqûres de moustique",
+   "Par contact sanguin ou sexuel",
+   "Par la toux",
+   "Par la poignée de main"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq20",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой газ выделяется при взаимодействии цинка с соляной кислотой?\na) Азот\nb) Водород\nc) Кислород\nd) Хлор\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "Азот",
+   "Водород",
+   "Кислород",
+   "Хлор"
+  ],
+  "subj": "chemistry"
+ },
+ {
+  "id": "mcq21",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой химический элемент имеет символ 'Fe'?\na) Франций\nb) Фосфор\nc) Железо\nd) Фтор",
+  "answer": "c",
+  "options": [
+   "Франций",
+   "Фосфор",
+   "Железо",
+   "Фтор"
+  ],
+  "subj": "chemistry"
+ },
+ {
+  "id": "mcq22",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какая формула соответствует оксиду углерода(IV)?\na) C₂O\nb) CO₂\nc) CO₃\nd) CO\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "C₂O",
+   "CO₂",
+   "CO₃",
+   "CO"
+  ],
+  "subj": "chemistry"
+ },
+ {
+  "id": "mcq23",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какое вещество является щелочью?\na) H₂SO₄\nb) NaOH\nc) HCl\nd) NaCl\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "H₂SO₄",
+   "NaOH",
+   "HCl",
+   "NaCl"
+  ],
+  "subj": "chemistry"
+ },
+ {
+  "id": "mcq24",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сколько протонов в ядре атома кислорода?\na) 16\nb) 6\nc) 10\nd) 8",
+  "answer": "d",
+  "options": [
+   "16",
+   "6",
+   "10",
+   "8"
+  ],
+  "subj": "chemistry"
+ },
+ {
+  "id": "mcq25",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой тип химической связи в молекуле NaCl?\na) Металлическая\nb) Ковалентная полярная\nc) Ионная\nd) Ковалентная неполярная\nВыбери правильный вариант.",
+  "answer": "c",
+  "options": [
+   "Металлическая",
+   "Ковалентная полярная",
+   "Ионная",
+   "Ковалентная неполярная"
+  ],
+  "subj": "chemistry"
+ },
+ {
+  "id": "mcq26",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какое из следующих веществ является кислотой?\na) CaO\nb) HNO₃\nc) CH₄\nd) KOH\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "CaO",
+   "HNO₃",
+   "CH₄",
+   "KOH"
+  ],
+  "subj": "chemistry"
+ },
+ {
+  "id": "mcq27",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой металл является самым легким?\na) Литий\nb) Натрий\nc) Магний\nd) Алюминий\nВыбери правильный вариант.",
+  "answer": "a",
+  "options": [
+   "Литий",
+   "Натрий",
+   "Магний",
+   "Алюминий"
+  ],
+  "subj": "chemistry"
+ },
+ {
+  "id": "mcq28",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что показывает порядковый номер элемента в периодической таблице?\na) Атомную массу\nb) Число протонов\nc) Число электронов на внешнем уровне\nd) Число нейтронов\nВыбери правильный вариант.",
+  "answer": "b",
+  "options": [
+   "Атомную массу",
+   "Число протонов",
+   "Число электронов на внешнем уровне",
+   "Число нейтронов"
+  ],
+  "subj": "chemistry"
+ },
+ {
+  "id": "mcq29",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой цвет имеет лакмус в кислой среде?\na) Фиолетовый\nb) Красный\nc) Зеленый\nd) Синий\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "Фиолетовый",
+   "Красный",
+   "Зеленый",
+   "Синий"
+  ],
+  "subj": "chemistry"
+ },
+ {
+  "id": "mcq30",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "If all cats are mammals and some mammals are pets, which statement is necessarily true?\na) All pets are mammals.\nb) All cats are mammals.\nc) Some cats are pets.\nd) All cats are pets.\nChoose the correct option.",
+  "answer": "b",
+  "options": [
+   "All pets are mammals.",
+   "All cats are mammals.",
+   "Some cats are pets.",
+   "All cats are pets."
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq31",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "A student is late for school only if the bus is late. The bus is on time. What can you conclude?\na) The student is not late for school.\nb) The student is late for school.\nc) The student is definitely on time.\nd) The bus might be late.",
+  "answer": "a",
+  "options": [
+   "The student is not late for school.",
+   "The student is late for school.",
+   "The student is definitely on time.",
+   "The bus might be late."
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq32",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "If it rains, the ground gets wet. The ground is wet. Which of the following is the most logical conclusion?\na) It might have rained.\nb) The ground is always wet.\nc) It definitely rained.\nd) It did not rain.\nAnswer with a letter.",
+  "answer": "a",
+  "options": [
+   "It might have rained.",
+   "The ground is always wet.",
+   "It definitely rained.",
+   "It did not rain."
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq33",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "All squares are rectangles. All rectangles have four sides. Therefore, all squares have:\na) Only two sides.\nb) Four sides.\nc) No sides.\nd) Four equal sides.\nAnswer with a letter.",
+  "answer": "b",
+  "options": [
+   "Only two sides.",
+   "Four sides.",
+   "No sides.",
+   "Four equal sides."
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq34",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "If a number is even, it is divisible by 2. The number 7 is not divisible by 2. What can you infer?\na) 7 is divisible by 2.\nb) 7 is even.\nc) All odd numbers are divisible by 2.\nd) 7 is not even.",
+  "answer": "d",
+  "options": [
+   "7 is divisible by 2.",
+   "7 is even.",
+   "All odd numbers are divisible by 2.",
+   "7 is not even."
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq35",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Every teacher at this school has a degree. Mr. Smith is a teacher. Which statement is necessarily true?\na) Mr. Smith has no degree.\nb) All degree holders are teachers.\nc) Mr. Smith has a degree.\nd) Mr. Smith is the principal.",
+  "answer": "c",
+  "options": [
+   "Mr. Smith has no degree.",
+   "All degree holders are teachers.",
+   "Mr. Smith has a degree.",
+   "Mr. Smith is the principal."
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq36",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "If a shape is a triangle, it has three sides. A shape has four sides. What can you conclude?\na) The shape is not a triangle.\nb) The shape might be a triangle.\nc) All four-sided shapes are squares.\nd) The shape is a triangle.\nAnswer with a letter.",
+  "answer": "a",
+  "options": [
+   "The shape is not a triangle.",
+   "The shape might be a triangle.",
+   "All four-sided shapes are squares.",
+   "The shape is a triangle."
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq37",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "To pass the exam, you must study. John passed the exam. What can you conclude?\na) Studying guarantees passing.\nb) John might have failed.\nc) John did not study.\nd) John studied.\nAnswer with a letter.",
+  "answer": "d",
+  "options": [
+   "Studying guarantees passing.",
+   "John might have failed.",
+   "John did not study.",
+   "John studied."
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq38",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "If it is a weekend, then the library is closed. Today is Tuesday. Which statement is true?\na) The library is closed.\nb) The library is open.\nc) The library may be open or closed.\nd) Tuesday is a weekend.\nAnswer with a letter.",
+  "answer": "c",
+  "options": [
+   "The library is closed.",
+   "The library is open.",
+   "The library may be open or closed.",
+   "Tuesday is a weekend."
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq39",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "All apples are fruits. Some fruits are red. Which statement is necessarily false?\na) All apples are fruits.\nb) Some apples are red.\nc) Some fruits are red.\nd) No apple is a fruit.\nChoose the correct option.",
+  "answer": "d",
+  "options": [
+   "All apples are fruits.",
+   "Some apples are red.",
+   "Some fruits are red.",
+   "No apple is a fruit."
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq40",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Если все кошки любят молоко, а Мурка — кошка, то что верно?\na) Мурка не любит молоко\nb) Мурка любит молоко\nc) Мурка — собака\nd) Молоко любит Мурку\nВыбери правильный вариант.",
+  "answer": "b",
+  "options": [
+   "Мурка не любит молоко",
+   "Мурка любит молоко",
+   "Мурка — собака",
+   "Молоко любит Мурку"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq41",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "У Пети в корзине 5 яблок. Он отдал 2. Сколько яблок осталось?\na) 7\nb) 2\nc) 3\nd) 5\nВыбери правильный вариант.",
+  "answer": "c",
+  "options": [
+   "7",
+   "2",
+   "3",
+   "5"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq42",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Все птицы летают. Пингвин — птица. Что следует из этого?\na) Пингвин не птица\nb) Птицы не летают\nc) Ничего, это ложное утверждение\nd) Пингвин летает",
+  "answer": "c",
+  "options": [
+   "Пингвин не птица",
+   "Птицы не летают",
+   "Ничего, это ложное утверждение",
+   "Пингвин летает"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq43",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Если сегодня вторник, то завтра — среда. Сегодня вторник. Какой день завтра?\na) Среда\nb) Вторник\nc) Понедельник\nd) Четверг",
+  "answer": "a",
+  "options": [
+   "Среда",
+   "Вторник",
+   "Понедельник",
+   "Четверг"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq44",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "У Маши 3 конфеты, у Саши — 2. Сколько конфет у них вместе?\na) 5\nb) 6\nc) 4\nd) 1\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "5",
+   "6",
+   "4",
+   "1"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq45",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Если число делится на 2 и на 3, то оно делится на...\na) 8\nb) 4\nc) 6\nd) 5\nОтветь буквой.",
+  "answer": "c",
+  "options": [
+   "8",
+   "4",
+   "6",
+   "5"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq46",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Вася выше Пети, а Петя выше Коли. Кто самый высокий?\na) Вася\nb) Петя\nc) Все одинаковые\nd) Коля\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "Вася",
+   "Петя",
+   "Все одинаковые",
+   "Коля"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq47",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "У прямоугольника 4 угла. Если отрезать один угол, сколько углов останется?\na) 4\nb) 3\nc) 5\nd) 0",
+  "answer": "c",
+  "options": [
+   "4",
+   "3",
+   "5",
+   "0"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq48",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Если в комнате горит свет, то...\na) Лампа сломана\nb) В комнате светло\nc) Свет выключен\nd) В комнате темно\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "Лампа сломана",
+   "В комнате светло",
+   "Свет выключен",
+   "В комнате темно"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq49",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Все рыбы живут в воде. Акула — рыба. Где живёт акула?\na) На суше\nb) В воде\nc) В воздухе\nd) Под землёй",
+  "answer": "b",
+  "options": [
+   "На суше",
+   "В воде",
+   "В воздухе",
+   "Под землёй"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq50",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What does 'benevolent' mean?\na) Loud and noisy\nb) Quick and agile\nc) Kind and generous\nd) Cruel and harsh\nChoose the correct option.",
+  "answer": "c",
+  "options": [
+   "Loud and noisy",
+   "Quick and agile",
+   "Kind and generous",
+   "Cruel and harsh"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq51",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the meaning of 'ancient'?\na) Very large\nb) Very old\nc) Very fast\nd) Very new\nChoose the correct option.",
+  "answer": "b",
+  "options": [
+   "Very large",
+   "Very old",
+   "Very fast",
+   "Very new"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq52",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What does 'fragile' mean?\na) Easily broken\nb) Very heavy\nc) Very hot\nd) Very strong",
+  "answer": "a",
+  "options": [
+   "Easily broken",
+   "Very heavy",
+   "Very hot",
+   "Very strong"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq53",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the meaning of 'grateful'?\na) Feeling thankful\nb) Feeling tired\nc) Feeling angry\nd) Feeling bored\nChoose the correct option.",
+  "answer": "a",
+  "options": [
+   "Feeling thankful",
+   "Feeling tired",
+   "Feeling angry",
+   "Feeling bored"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq54",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What does 'enormous' mean?\na) Extremely fast\nb) Extremely quiet\nc) Extremely small\nd) Extremely large\nChoose the correct option.",
+  "answer": "d",
+  "options": [
+   "Extremely fast",
+   "Extremely quiet",
+   "Extremely small",
+   "Extremely large"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq55",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the meaning of 'courageous'?\na) Brave\nb) Selfish\nc) Fearful\nd) Lazy\nChoose the correct option.",
+  "answer": "a",
+  "options": [
+   "Brave",
+   "Selfish",
+   "Fearful",
+   "Lazy"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq56",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What does 'frequent' mean?\na) Happening rarely\nb) Happening never\nc) Happening once\nd) Happening often\nChoose the correct option.",
+  "answer": "d",
+  "options": [
+   "Happening rarely",
+   "Happening never",
+   "Happening once",
+   "Happening often"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq57",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the meaning of 'abundant'?\na) Existing in large amounts\nb) Existing in no amounts\nc) Existing in equal amounts\nd) Existing in small amounts\nChoose the correct option.",
+  "answer": "a",
+  "options": [
+   "Existing in large amounts",
+   "Existing in no amounts",
+   "Existing in equal amounts",
+   "Existing in small amounts"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq58",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What does 'hesitate' mean?\na) To pause before acting\nb) To act quickly\nc) To act secretly\nd) To act rudely\nChoose the correct option.",
+  "answer": "a",
+  "options": [
+   "To pause before acting",
+   "To act quickly",
+   "To act secretly",
+   "To act rudely"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq59",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the meaning of 'essential'?\na) Harmful\nb) Absolutely necessary\nc) Optional\nd) Not needed",
+  "answer": "b",
+  "options": [
+   "Harmful",
+   "Absolutely necessary",
+   "Optional",
+   "Not needed"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq60",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какая цивилизация построила пирамиды в Гизе?\na) Шумер\nb) Древний Египет\nc) Древняя Греция\nd) Древний Рим\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "Шумер",
+   "Древний Египет",
+   "Древняя Греция",
+   "Древний Рим"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq61",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто был первым императором Рима?\na) Константин\nb) Юлий Цезарь\nc) Нерон\nd) Октавиан Август\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "Константин",
+   "Юлий Цезарь",
+   "Нерон",
+   "Октавиан Август"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq62",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "В каком году началась Первая мировая война?\na) 1918\nb) 1939\nc) 1914\nd) 1910\nВыбери правильный вариант.",
+  "answer": "c",
+  "options": [
+   "1918",
+   "1939",
+   "1914",
+   "1910"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq63",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какое государство возглавлял Чингисхан?\na) Османская империя\nb) Монгольская империя\nc) Золотая Орда\nd) Арабский халифат\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "Османская империя",
+   "Монгольская империя",
+   "Золотая Орда",
+   "Арабский халифат"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq64",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто написал «Декларацию независимости» США?\na) Авраам Линкольн\nb) Джордж Вашингтон\nc) Томас Джефферсон\nd) Бенджамин Франклин\nВыбери правильный вариант.",
+  "answer": "c",
+  "options": [
+   "Авраам Линкольн",
+   "Джордж Вашингтон",
+   "Томас Джефферсон",
+   "Бенджамин Франклин"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq65",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какая империя существовала на территории современного Ирана?\na) Византийская империя\nb) Римская империя\nc) Македонская империя\nd) Персидская империя\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "Византийская империя",
+   "Римская империя",
+   "Македонская империя",
+   "Персидская империя"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq66",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что стало причиной начала Великой французской революции?\na) Эпидемия чумы\nb) Война с Англией\nc) Землетрясение в Париже\nd) Социальное неравенство и кризис",
+  "answer": "d",
+  "options": [
+   "Эпидемия чумы",
+   "Война с Англией",
+   "Землетрясение в Париже",
+   "Социальное неравенство и кризис"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq67",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто открыл морской путь в Индию вокруг Африки?\na) Васко да Гама\nb) Джеймс Кук\nc) Христофор Колумб\nd) Фернан Магеллан\nВыбери правильный вариант.",
+  "answer": "a",
+  "options": [
+   "Васко да Гама",
+   "Джеймс Кук",
+   "Христофор Колумб",
+   "Фернан Магеллан"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq68",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "В каком веке пала Западная Римская империя?\na) X век\nb) VII век\nc) III век\nd) V век\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "X век",
+   "VII век",
+   "III век",
+   "V век"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq69",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какое событие произошло в 1789 году?\na) Подписание Декларации независимости США\nb) Открытие Америки\nc) Конец Второй мировой войны\nd) Начало Французской революции\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "Подписание Декларации независимости США",
+   "Открытие Америки",
+   "Конец Второй мировой войны",
+   "Начало Французской революции"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq70",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто написал оперу «Евгений Онегин»?\na) Пётр Чайковский\nb) Сергей Прокофьев\nc) Дмитрий Шостакович\nd) Михаил Глинка\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "Пётр Чайковский",
+   "Сергей Прокофьев",
+   "Дмитрий Шостакович",
+   "Михаил Глинка"
+  ],
+  "subj": "general culture (music, art)"
+ },
+ {
+  "id": "mcq71",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой художник написал картину «Чёрный квадрат»?\na) Пабло Пикассо\nb) Василий Кандинский\nc) Марк Шагал\nd) Казимир Малевич\nОтветь буквой.",
+  "answer": "d",
+  "options": [
+   "Пабло Пикассо",
+   "Василий Кандинский",
+   "Марк Шагал",
+   "Казимир Малевич"
+  ],
+  "subj": "general culture (music, art)"
+ },
+ {
+  "id": "mcq72",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой инструмент считается «королём оркестра»?\na) Труба\nb) Флейта\nc) Контрабас\nd) Скрипка",
+  "answer": "d",
+  "options": [
+   "Труба",
+   "Флейта",
+   "Контрабас",
+   "Скрипка"
+  ],
+  "subj": "general culture (music, art)"
+ },
+ {
+  "id": "mcq73",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто автор балета «Лебединое озеро»?\na) Пётр Чайковский\nb) Модест Мусоргский\nc) Сергей Рахманинов\nd) Игорь Стравинский\nВыбери правильный вариант.",
+  "answer": "a",
+  "options": [
+   "Пётр Чайковский",
+   "Модест Мусоргский",
+   "Сергей Рахманинов",
+   "Игорь Стравинский"
+  ],
+  "subj": "general culture (music, art)"
+ },
+ {
+  "id": "mcq74",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называется жанр изобразительного искусства, где изображаются неодушевлённые предметы (цветы, фрукты)?\na) Портрет\nb) Пейзаж\nc) Натюрморт\nd) Батальный жанр\nОтветь буквой.",
+  "answer": "c",
+  "options": [
+   "Портрет",
+   "Пейзаж",
+   "Натюрморт",
+   "Батальный жанр"
+  ],
+  "subj": "general culture (music, art)"
+ },
+ {
+  "id": "mcq75",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто написал симфонию № 5, начинающуюся с «мотива судьбы» (та-та-та-там)?\na) Людвиг ван Бетховен\nb) Вольфганг Амадей Моцарт\nc) Франц Шуберт\nd) Иоганн Себастьян Бах\nВыбери правильный вариант.",
+  "answer": "a",
+  "options": [
+   "Людвиг ван Бетховен",
+   "Вольфганг Амадей Моцарт",
+   "Франц Шуберт",
+   "Иоганн Себастьян Бах"
+  ],
+  "subj": "general culture (music, art)"
+ },
+ {
+  "id": "mcq76",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой русский художник известен картиной «Утро в сосновом лесу» (с медведями)?\na) Илья Репин\nb) Исаак Левитан\nc) Виктор Васнецов\nd) Иван Шишкин\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "Илья Репин",
+   "Исаак Левитан",
+   "Виктор Васнецов",
+   "Иван Шишкин"
+  ],
+  "subj": "general culture (music, art)"
+ },
+ {
+  "id": "mcq77",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как называется высокий мужской певческий голос?\na) Сопрано\nb) Баритон\nc) Тенор\nd) Бас\nОтветь буквой.",
+  "answer": "c",
+  "options": [
+   "Сопрано",
+   "Баритон",
+   "Тенор",
+   "Бас"
+  ],
+  "subj": "general culture (music, art)"
+ },
+ {
+  "id": "mcq78",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой композитор написал цикл «Времена года» для фортепиано?\na) Никколо Паганини\nb) Пётр Чайковский\nc) Фредерик Шопен\nd) Антонио Вивальди\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "Никколо Паганини",
+   "Пётр Чайковский",
+   "Фредерик Шопен",
+   "Антонио Вивальди"
+  ],
+  "subj": "general culture (music, art)"
+ },
+ {
+  "id": "mcq79",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой стиль живописи принадлежит Сальвадору Дали?\na) Сюрреализм\nb) Импрессионизм\nc) Кубизм\nd) Реализм",
+  "answer": "a",
+  "options": [
+   "Сюрреализм",
+   "Импрессионизм",
+   "Кубизм",
+   "Реализм"
+  ],
+  "subj": "general culture (music, art)"
+ },
+ {
+  "id": "mcq80",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What does the word 'ancient' mean?\na) very fast\nb) very old\nc) very new\nd) very large\nAnswer with a letter.",
+  "answer": "b",
+  "options": [
+   "very fast",
+   "very old",
+   "very new",
+   "very large"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq81",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "What does the word 'brave' mean?\na) acting silly\nb) showing courage\nc) being lazy\nd) feeling scared",
+  "answer": "b",
+  "options": [
+   "acting silly",
+   "showing courage",
+   "being lazy",
+   "feeling scared"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq82",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What does the word 'enormous' mean?\na) extremely big\nb) extremely quiet\nc) extremely small\nd) extremely bright\nAnswer with a letter.",
+  "answer": "a",
+  "options": [
+   "extremely big",
+   "extremely quiet",
+   "extremely small",
+   "extremely bright"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq83",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "What does the word 'fragile' mean?\na) easily broken\nb) very soft\nc) very strong\nd) very heavy\nAnswer with a letter.",
+  "answer": "a",
+  "options": [
+   "easily broken",
+   "very soft",
+   "very strong",
+   "very heavy"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq84",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What does the word 'grateful' mean?\na) feeling angry\nb) feeling tired\nc) feeling thankful\nd) feeling bored\nAnswer with a letter.",
+  "answer": "c",
+  "options": [
+   "feeling angry",
+   "feeling tired",
+   "feeling thankful",
+   "feeling bored"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq85",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "What does the word 'hazard' mean?\na) a danger\nb) a prize\nc) a helper\nd) a gift\nAnswer with a letter.",
+  "answer": "a",
+  "options": [
+   "a danger",
+   "a prize",
+   "a helper",
+   "a gift"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq86",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What does the word 'immense' mean?\na) dull\nb) tiny\nc) huge\nd) thin\nAnswer with a letter.",
+  "answer": "c",
+  "options": [
+   "dull",
+   "tiny",
+   "huge",
+   "thin"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq87",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "What does the word 'journey' mean?\na) a game\nb) a book\nc) a meal\nd) a trip\nChoose the correct option.",
+  "answer": "d",
+  "options": [
+   "a game",
+   "a book",
+   "a meal",
+   "a trip"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq88",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What does the word 'luminous' mean?\na) giving off light\nb) making noise\nc) holding water\nd) moving fast\nAnswer with a letter.",
+  "answer": "a",
+  "options": [
+   "giving off light",
+   "making noise",
+   "holding water",
+   "moving fast"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq89",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "What does the word 'mysterious' mean?\na) easy to see\nb) nice to touch\nc) hard to explain\nd) funny to hear\nAnswer with a letter.",
+  "answer": "c",
+  "options": [
+   "easy to see",
+   "nice to touch",
+   "hard to explain",
+   "funny to hear"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq90",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Qui a inventé l'imprimerie à caractères mobiles en Europe vers 1440 ?\na) Léonard de Vinci\nb) Galilée\nc) Isaac Newton\nd) Johannes Gutenberg\nRéponds par une lettre.",
+  "answer": "d",
+  "options": [
+   "Léonard de Vinci",
+   "Galilée",
+   "Isaac Newton",
+   "Johannes Gutenberg"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq91",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "En quelle année le premier vol motorisé des frères Wright a-t-il eu lieu ?\na) 1898\nb) 1903\nc) 1912\nd) 1920\nChoisis la bonne réponse.",
+  "answer": "b",
+  "options": [
+   "1898",
+   "1903",
+   "1912",
+   "1920"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq92",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel inventeur est associé à l'invention du téléphone en 1876 ?\na) Alexander Graham Bell\nb) Nikola Tesla\nc) Guglielmo Marconi\nd) Thomas Edison\nChoisis la bonne réponse.",
+  "answer": "a",
+  "options": [
+   "Alexander Graham Bell",
+   "Nikola Tesla",
+   "Guglielmo Marconi",
+   "Thomas Edison"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq93",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel était le nom du premier ordinateur électronique programmable, construit dans les années 1940 ?\na) IBM PC\nb) Apple I\nc) UNIVAC\nd) ENIAC\nRéponds par une lettre.",
+  "answer": "d",
+  "options": [
+   "IBM PC",
+   "Apple I",
+   "UNIVAC",
+   "ENIAC"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq94",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Qui a développé la théorie de la relativité restreinte en 1905 ?\na) Erwin Schrödinger\nb) Niels Bohr\nc) Albert Einstein\nd) Max Planck\nRéponds par une lettre.",
+  "answer": "c",
+  "options": [
+   "Erwin Schrödinger",
+   "Niels Bohr",
+   "Albert Einstein",
+   "Max Planck"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq95",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel appareil a été inventé par Thomas Edison en 1877 ?\na) Le phonographe\nb) La radio\nc) La lampe à incandescence\nd) Le télégraphe\nRéponds par une lettre.",
+  "answer": "a",
+  "options": [
+   "Le phonographe",
+   "La radio",
+   "La lampe à incandescence",
+   "Le télégraphe"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq96",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Qui a inventé le premier moteur à explosion à quatre temps ?\na) Rudolf Diesel\nb) Karl Benz\nc) Étienne Lenoir\nd) Nikolaus Otto\nChoisis la bonne réponse.",
+  "answer": "d",
+  "options": [
+   "Rudolf Diesel",
+   "Karl Benz",
+   "Étienne Lenoir",
+   "Nikolaus Otto"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq97",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel scientifique a découvert la pénicilline en 1928 ?\na) Alexander Fleming\nb) Louis Pasteur\nc) Robert Koch\nd) Marie Curie\nRéponds par une lettre.",
+  "answer": "a",
+  "options": [
+   "Alexander Fleming",
+   "Louis Pasteur",
+   "Robert Koch",
+   "Marie Curie"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq98",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel était le nom du premier satellite artificiel lancé par l'URSS en 1957 ?\na) Explorer 1\nb) Apollo 11\nc) Spoutnik 1\nd) Vostok 1",
+  "answer": "c",
+  "options": [
+   "Explorer 1",
+   "Apollo 11",
+   "Spoutnik 1",
+   "Vostok 1"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq99",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Qui a inventé le premier microscope composé au XVIIe siècle ?\na) Antonie van Leeuwenhoek\nb) Robert Hooke\nc) Zacharias Janssen\nd) Galilée\nRéponds par une lettre.",
+  "answer": "c",
+  "options": [
+   "Antonie van Leeuwenhoek",
+   "Robert Hooke",
+   "Zacharias Janssen",
+   "Galilée"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq100",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "If all A are B, and all B are C, then which must be true?\na) All A are C\nb) All C are A\nc) Some C are not A\nd) No A are C\nChoose the correct option.",
+  "answer": "a",
+  "options": [
+   "All A are C",
+   "All C are A",
+   "Some C are not A",
+   "No A are C"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq101",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "A clock shows 3:15. What is the angle between the hour and minute hands?\na) 30 degrees\nb) 0 degrees\nc) 7.5 degrees\nd) 15 degrees\nAnswer with a letter.",
+  "answer": "c",
+  "options": [
+   "30 degrees",
+   "0 degrees",
+   "7.5 degrees",
+   "15 degrees"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq102",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "If today is Tuesday, what day will it be 100 days from now?\na) Monday\nb) Thursday\nc) Friday\nd) Wednesday",
+  "answer": "b",
+  "options": [
+   "Monday",
+   "Thursday",
+   "Friday",
+   "Wednesday"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq103",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which statement is logically equivalent to 'If it rains, the ground is wet'?\na) If it does not rain, the ground is dry\nb) If it rains, the ground is dry\nc) If the ground is wet, it rained\nd) If the ground is not wet, it did not rain\nChoose the correct option.",
+  "answer": "d",
+  "options": [
+   "If it does not rain, the ground is dry",
+   "If it rains, the ground is dry",
+   "If the ground is wet, it rained",
+   "If the ground is not wet, it did not rain"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq104",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "A bag has 3 red and 2 blue balls. What is the probability of drawing a red ball?\na) 2/5\nb) 3/5\nc) 1/2\nd) 3/2",
+  "answer": "b",
+  "options": [
+   "2/5",
+   "3/5",
+   "1/2",
+   "3/2"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq105",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which number comes next in the sequence: 2, 6, 12, 20, ...?\na) 30\nb) 28\nc) 24\nd) 36\nChoose the correct option.",
+  "answer": "a",
+  "options": [
+   "30",
+   "28",
+   "24",
+   "36"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq106",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "All dogs are animals. Some animals are pets. Which conclusion is valid?\na) No dogs are pets\nb) All pets are dogs\nc) All dogs are pets\nd) Some dogs may be pets\nAnswer with a letter.",
+  "answer": "d",
+  "options": [
+   "No dogs are pets",
+   "All pets are dogs",
+   "All dogs are pets",
+   "Some dogs may be pets"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq107",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "If you flip a fair coin twice, what is the probability of getting at least one head?\na) 2/3\nb) 1/4\nc) 3/4\nd) 1/2",
+  "answer": "c",
+  "options": [
+   "2/3",
+   "1/4",
+   "3/4",
+   "1/2"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq108",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "A person is older than his brother, and his brother is older than his sister. Who is the youngest?\na) The sister\nb) Cannot be determined\nc) The brother\nd) The person",
+  "answer": "a",
+  "options": [
+   "The sister",
+   "Cannot be determined",
+   "The brother",
+   "The person"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq109",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which of these statements is a contradiction?\na) It is raining and it is not raining\nb) It is not raining and it is sunny\nc) If it rains, it is wet\nd) It is raining or it is not raining\nChoose the correct option.",
+  "answer": "a",
+  "options": [
+   "It is raining and it is not raining",
+   "It is not raining and it is sunny",
+   "If it rains, it is wet",
+   "It is raining or it is not raining"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq110",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто написал оперу «Евгений Онегин»?\na) Модест Мусоргский\nb) Николай Римский-Корсаков\nc) Сергей Прокофьев\nd) Пётр Чайковский\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "Модест Мусоргский",
+   "Николай Римский-Корсаков",
+   "Сергей Прокофьев",
+   "Пётр Чайковский"
+  ],
+  "subj": "general culture (music, art)"
+ },
+ {
+  "id": "mcq111",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой инструмент относится к струнно-смычковой группе?\na) Виолончель\nb) Труба\nc) Балалайка\nd) Флейта\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "Виолончель",
+   "Труба",
+   "Балалайка",
+   "Флейта"
+  ],
+  "subj": "general culture (music, art)"
+ },
+ {
+  "id": "mcq112",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто является автором балета «Лебединое озеро»?\na) Сергей Рахманинов\nb) Пётр Чайковский\nc) Дмитрий Шостакович\nd) Игорь Стравинский\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "Сергей Рахманинов",
+   "Пётр Чайковский",
+   "Дмитрий Шостакович",
+   "Игорь Стравинский"
+  ],
+  "subj": "general culture (music, art)"
+ },
+ {
+  "id": "mcq113",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "В каком жанре работал художник Иван Айвазовский?\na) Портрет\nb) Марина (морской пейзаж)\nc) Историческая живопись\nd) Натюрморт\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "Портрет",
+   "Марина (морской пейзаж)",
+   "Историческая живопись",
+   "Натюрморт"
+  ],
+  "subj": "general culture (music, art)"
+ },
+ {
+  "id": "mcq114",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто из композиторов известен как «король вальса»?\na) Людвиг ван Бетховен\nb) Вольфганг Амадей Моцарт\nc) Иоганн Штраус (сын)\nd) Фредерик Шопен\nВыбери правильный вариант.",
+  "answer": "c",
+  "options": [
+   "Людвиг ван Бетховен",
+   "Вольфганг Амадей Моцарт",
+   "Иоганн Штраус (сын)",
+   "Фредерик Шопен"
+  ],
+  "subj": "general culture (music, art)"
+ },
+ {
+  "id": "mcq115",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой музыкальный термин означает «очень громко»?\na) Фортиссимо\nb) Меццо-форте\nc) Пианиссимо\nd) Крещендо\nВыбери правильный вариант.",
+  "answer": "a",
+  "options": [
+   "Фортиссимо",
+   "Меццо-форте",
+   "Пианиссимо",
+   "Крещендо"
+  ],
+  "subj": "general culture (music, art)"
+ },
+ {
+  "id": "mcq116",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто написал скульптуру «Давид» (мрамор, начало XVI века)?\na) Микеланджело\nb) Рафаэль\nc) Леонардо да Винчи\nd) Донателло",
+  "answer": "a",
+  "options": [
+   "Микеланджело",
+   "Рафаэль",
+   "Леонардо да Винчи",
+   "Донателло"
+  ],
+  "subj": "general culture (music, art)"
+ },
+ {
+  "id": "mcq117",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой русский композитор написал симфоническую сказку «Петя и волк»?\na) Дмитрий Кабалевский\nb) Арам Хачатурян\nc) Александр Скрябин\nd) Сергей Прокофьев",
+  "answer": "d",
+  "options": [
+   "Дмитрий Кабалевский",
+   "Арам Хачатурян",
+   "Александр Скрябин",
+   "Сергей Прокофьев"
+  ],
+  "subj": "general culture (music, art)"
+ },
+ {
+  "id": "mcq118",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какое направление в живописи представлял Сальвадор Дали?\na) Экспрессионизм\nb) Кубизм\nc) Импрессионизм\nd) Сюрреализм\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "Экспрессионизм",
+   "Кубизм",
+   "Импрессионизм",
+   "Сюрреализм"
+  ],
+  "subj": "general culture (music, art)"
+ },
+ {
+  "id": "mcq119",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какая река является самой длинной в России?\na) Енисей\nb) Обь\nc) Лена\nd) Волга\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "Енисей",
+   "Обь",
+   "Лена",
+   "Волга"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq120",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой город является столицей Республики Татарстан?\na) Нижний Новгород\nb) Казань\nc) Самара\nd) Уфа",
+  "answer": "b",
+  "options": [
+   "Нижний Новгород",
+   "Казань",
+   "Самара",
+   "Уфа"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq121",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какое озеро является самым глубоким в мире?\na) Ладожское\nb) Байкал\nc) Каспийское море\nd) Онежское\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "Ладожское",
+   "Байкал",
+   "Каспийское море",
+   "Онежское"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq122",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какая из этих стран не имеет общей сухопутной границы с Россией?\na) Монголия\nb) Финляндия\nc) Турция\nd) Казахстан\nОтветь буквой.",
+  "answer": "c",
+  "options": [
+   "Монголия",
+   "Финляндия",
+   "Турция",
+   "Казахстан"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq123",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой полуостров находится на северо-востоке России?\na) Камчатка\nb) Крым\nc) Таймыр\nd) Чукотка",
+  "answer": "d",
+  "options": [
+   "Камчатка",
+   "Крым",
+   "Таймыр",
+   "Чукотка"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq124",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какая горная система отделяет Европейскую часть России от Азиатской?\na) Уральские горы\nb) Алтай\nc) Саяны\nd) Кавказ\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "Уральские горы",
+   "Алтай",
+   "Саяны",
+   "Кавказ"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq125",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой пролив отделяет Россию от США (Аляски)?\na) Керченский\nb) Берингов\nc) Татарский\nd) Лаперуза\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "Керченский",
+   "Берингов",
+   "Татарский",
+   "Лаперуза"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq126",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какое море омывает южное побережье Краснодарского края?\na) Балтийское\nb) Каспийское\nc) Чёрное\nd) Азовское",
+  "answer": "c",
+  "options": [
+   "Балтийское",
+   "Каспийское",
+   "Чёрное",
+   "Азовское"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq127",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой из этих городов находится в Сибири?\na) Мурманск\nb) Архангельск\nc) Владивосток\nd) Новосибирск\nОтветь буквой.",
+  "answer": "d",
+  "options": [
+   "Мурманск",
+   "Архангельск",
+   "Владивосток",
+   "Новосибирск"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq128",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какая низменность расположена между Уралом и Енисеем?\na) Восточно-Европейская\nb) Прикаспийская\nc) Туранская\nd) Западно-Сибирская\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "Восточно-Европейская",
+   "Прикаспийская",
+   "Туранская",
+   "Западно-Сибирская"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq129",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which organ pumps blood through the human body?\na) Liver\nb) Heart\nc) Brain\nd) Lungs\nChoose the correct option.",
+  "answer": "b",
+  "options": [
+   "Liver",
+   "Heart",
+   "Brain",
+   "Lungs"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq130",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the main function of red blood cells?\na) Produce hormones\nb) Clot blood\nc) Fight infection\nd) Carry oxygen",
+  "answer": "d",
+  "options": [
+   "Produce hormones",
+   "Clot blood",
+   "Fight infection",
+   "Carry oxygen"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq131",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which vitamin is mainly produced by the skin when exposed to sunlight?\na) Vitamin A\nb) Vitamin D\nc) Vitamin C\nd) Vitamin B12",
+  "answer": "b",
+  "options": [
+   "Vitamin A",
+   "Vitamin D",
+   "Vitamin C",
+   "Vitamin B12"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq132",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the largest organ of the human body?\na) Brain\nb) Skin\nc) Liver\nd) Lungs",
+  "answer": "b",
+  "options": [
+   "Brain",
+   "Skin",
+   "Liver",
+   "Lungs"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq133",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which system is responsible for breathing?\na) Respiratory system\nb) Circulatory system\nc) Nervous system\nd) Digestive system\nAnswer with a letter.",
+  "answer": "a",
+  "options": [
+   "Respiratory system",
+   "Circulatory system",
+   "Nervous system",
+   "Digestive system"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq134",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the normal resting heart rate for an adult?\na) 60–100 beats per minute\nb) 0–10 beats per minute\nc) 20–40 beats per minute\nd) 150–200 beats per minute\nChoose the correct option.",
+  "answer": "a",
+  "options": [
+   "60–100 beats per minute",
+   "0–10 beats per minute",
+   "20–40 beats per minute",
+   "150–200 beats per minute"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq135",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which part of the body produces insulin?\na) Kidney\nb) Stomach\nc) Pancreas\nd) Thyroid\nChoose the correct option.",
+  "answer": "c",
+  "options": [
+   "Kidney",
+   "Stomach",
+   "Pancreas",
+   "Thyroid"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq136",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "Which nutrient is the body's main source of quick energy?\na) Fats\nb) Vitamins\nc) Proteins\nd) Carbohydrates\nAnswer with a letter.",
+  "answer": "d",
+  "options": [
+   "Fats",
+   "Vitamins",
+   "Proteins",
+   "Carbohydrates"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq137",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the function of white blood cells?\na) Produce bile\nb) Store energy\nc) Carry gases\nd) Fight infections\nAnswer with a letter.",
+  "answer": "d",
+  "options": [
+   "Produce bile",
+   "Store energy",
+   "Carry gases",
+   "Fight infections"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq138",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "Which bone protects the brain?\na) Ribcage\nb) Spine\nc) Skull\nd) Pelvis\nAnswer with a letter.",
+  "answer": "c",
+  "options": [
+   "Ribcage",
+   "Spine",
+   "Skull",
+   "Pelvis"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq139",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что из перечисленного является примером фактора производства «капитал»?\na) Предпринимательская идея\nb) Земельный участок\nc) Станок на заводе\nd) Квалифицированный рабочий\nОтветь буквой.",
+  "answer": "c",
+  "options": [
+   "Предпринимательская идея",
+   "Земельный участок",
+   "Станок на заводе",
+   "Квалифицированный рабочий"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq140",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называется ситуация, когда доходы государственного бюджета превышают расходы?\na) Дефицит бюджета\nb) Инфляция\nc) Профицит бюджета\nd) Стагнация\nОтветь буквой.",
+  "answer": "c",
+  "options": [
+   "Дефицит бюджета",
+   "Инфляция",
+   "Профицит бюджета",
+   "Стагнация"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq141",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что из перечисленного относится к косвенным налогам?\na) НДС\nb) Налог на прибыль\nc) Подоходный налог\nd) Налог на имущество\nВыбери правильный вариант.",
+  "answer": "a",
+  "options": [
+   "НДС",
+   "Налог на прибыль",
+   "Подоходный налог",
+   "Налог на имущество"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq142",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой показатель измеряет общую стоимость всех конечных товаров и услуг, произведённых в стране за год?\na) ВНП\nb) ВВП\nc) Индекс цен\nd) Уровень безработицы\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "ВНП",
+   "ВВП",
+   "Индекс цен",
+   "Уровень безработицы"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq143",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что происходит с спросом на товар при росте его цены (при прочих равных условиях)?\na) Спрос не меняется\nb) Спрос растёт\nc) Спрос снижается\nd) Спрос становится эластичным\nВыбери правильный вариант.",
+  "answer": "c",
+  "options": [
+   "Спрос не меняется",
+   "Спрос растёт",
+   "Спрос снижается",
+   "Спрос становится эластичным"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq144",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какая форма собственности характерна для государственного предприятия?\na) Государственная\nb) Кооперативная\nc) Акционерная\nd) Частная\nВыбери правильный вариант.",
+  "answer": "a",
+  "options": [
+   "Государственная",
+   "Кооперативная",
+   "Акционерная",
+   "Частная"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq145",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что такое инфляция?\na) Снижение уровня цен\nb) Увеличение безработицы\nc) Рост ВВП\nd) Рост общего уровня цен на товары и услуги\nОтветь буквой.",
+  "answer": "d",
+  "options": [
+   "Снижение уровня цен",
+   "Увеличение безработицы",
+   "Рост ВВП",
+   "Рост общего уровня цен на товары и услуги"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq146",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой тип экономической системы основан на обычаях и традициях?\na) Рыночная\nb) Традиционная\nc) Командная\nd) Смешанная\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "Рыночная",
+   "Традиционная",
+   "Командная",
+   "Смешанная"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq147",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что из перечисленного является функцией денег?\na) Средство накопления\nb) Источник инфляции\nc) Средство производства\nd) Фактор труда\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "Средство накопления",
+   "Источник инфляции",
+   "Средство производства",
+   "Фактор труда"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq148",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называется обязательный платёж в пользу государства, взимаемый с граждан и фирм?\na) Штраф\nb) Пошлина\nc) Налог\nd) Субсидия",
+  "answer": "c",
+  "options": [
+   "Штраф",
+   "Пошлина",
+   "Налог",
+   "Субсидия"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq149",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Si tous les élèves de la classe portent un uniforme, et que Marie est dans cette classe, que peut-on en déduire ?\na) Marie porte un uniforme\nb) Marie ne porte pas d'uniforme\nc) Marie est la déléguée de classe\nd) La classe est en récréation\nRéponds par une lettre.",
+  "answer": "a",
+  "options": [
+   "Marie porte un uniforme",
+   "Marie ne porte pas d'uniforme",
+   "Marie est la déléguée de classe",
+   "La classe est en récréation"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq150",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Un train part à 8h30 et arrive à 9h15. Quelle est la durée du trajet ?\na) 50 minutes\nb) 35 minutes\nc) 1 heure 15\nd) 45 minutes",
+  "answer": "d",
+  "options": [
+   "50 minutes",
+   "35 minutes",
+   "1 heure 15",
+   "45 minutes"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq151",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Si un magasin offre 20% de réduction sur un article à 50 euros, quel est le prix après réduction ?\na) 40 euros\nb) 30 euros\nc) 45 euros\nd) 20 euros\nChoisis la bonne réponse.",
+  "answer": "a",
+  "options": [
+   "40 euros",
+   "30 euros",
+   "45 euros",
+   "20 euros"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq152",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Tous les lundis, Paul va à la piscine. Aujourd'hui est lundi. Que peut-on affirmer ?\na) Paul ne va pas à la piscine\nb) Paul va à la piscine demain\nc) Paul va à la piscine aujourd'hui\nd) Paul va au cinéma aujourd'hui\nChoisis la bonne réponse.",
+  "answer": "c",
+  "options": [
+   "Paul ne va pas à la piscine",
+   "Paul va à la piscine demain",
+   "Paul va à la piscine aujourd'hui",
+   "Paul va au cinéma aujourd'hui"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq153",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Si un nombre est divisible par 2 et par 3, alors il est divisible par :\na) 5\nb) 9\nc) 4\nd) 6\nRéponds par une lettre.",
+  "answer": "d",
+  "options": [
+   "5",
+   "9",
+   "4",
+   "6"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq154",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Dans une salle, il y a 4 rangées de 5 chaises. Combien de chaises y a-t-il en tout ?\na) 15\nb) 25\nc) 9\nd) 20",
+  "answer": "d",
+  "options": [
+   "15",
+   "25",
+   "9",
+   "20"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq155",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Si hier était mercredi, quel jour sera demain ?\na) mardi\nb) jeudi\nc) samedi\nd) vendredi",
+  "answer": "d",
+  "options": [
+   "mardi",
+   "jeudi",
+   "samedi",
+   "vendredi"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq156",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Un verre contient 250 ml d'eau. On en boit 100 ml. Combien reste-t-il ?\na) 100 ml\nb) 50 ml\nc) 350 ml\nd) 150 ml",
+  "answer": "d",
+  "options": [
+   "100 ml",
+   "50 ml",
+   "350 ml",
+   "150 ml"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq157",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Si un animal a des plumes et pond des œufs, c'est probablement un :\na) reptile\nb) oiseau\nc) mammifère\nd) poisson\nChoisis la bonne réponse.",
+  "answer": "b",
+  "options": [
+   "reptile",
+   "oiseau",
+   "mammifère",
+   "poisson"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq158",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Pour préparer une recette, il faut 3 œufs pour 6 personnes. Combien d'œufs faut-il pour 12 personnes ?\na) 9 œufs\nb) 6 œufs\nc) 3 œufs\nd) 12 œufs\nRéponds par une lettre.",
+  "answer": "b",
+  "options": [
+   "9 œufs",
+   "6 œufs",
+   "3 œufs",
+   "12 œufs"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq159",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the sum of 7 and 5?\na) 10\nb) 12\nc) 11\nd) 13\nChoose the correct option.",
+  "answer": "b",
+  "options": [
+   "10",
+   "12",
+   "11",
+   "13"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq160",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "If you have 3 dozens of eggs, how many eggs do you have?\na) 40\nb) 33\nc) 36\nd) 30",
+  "answer": "c",
+  "options": [
+   "40",
+   "33",
+   "36",
+   "30"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq161",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "How many minutes are there in 2 hours?\na) 140\nb) 110\nc) 100\nd) 120\nChoose the correct option.",
+  "answer": "d",
+  "options": [
+   "140",
+   "110",
+   "100",
+   "120"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq162",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is 15 divided by 3?\na) 6\nb) 3\nc) 4\nd) 5\nChoose the correct option.",
+  "answer": "d",
+  "options": [
+   "6",
+   "3",
+   "4",
+   "5"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq163",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "How many centimeters are in 1 meter?\na) 50\nb) 1000\nc) 10\nd) 100",
+  "answer": "d",
+  "options": [
+   "50",
+   "1000",
+   "10",
+   "100"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq164",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the product of 6 and 7?\na) 42\nb) 48\nc) 36\nd) 40",
+  "answer": "a",
+  "options": [
+   "42",
+   "48",
+   "36",
+   "40"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq165",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "How many seconds are in 1 minute?\na) 60\nb) 30\nc) 100\nd) 120",
+  "answer": "a",
+  "options": [
+   "60",
+   "30",
+   "100",
+   "120"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq166",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is 9 plus 4 minus 3?\na) 10\nb) 11\nc) 9\nd) 8",
+  "answer": "a",
+  "options": [
+   "10",
+   "11",
+   "9",
+   "8"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq167",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "How many quarters (25-cent coins) make $2.00?\na) 6\nb) 10\nc) 7\nd) 8\nChoose the correct option.",
+  "answer": "d",
+  "options": [
+   "6",
+   "10",
+   "7",
+   "8"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq168",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "If a rectangle has length 8 cm and width 3 cm, what is its perimeter in cm?\na) 20\nb) 11\nc) 22\nd) 24",
+  "answer": "c",
+  "options": [
+   "20",
+   "11",
+   "22",
+   "24"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq169",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is 15 + 27?\na) 42\nb) 52\nc) 41\nd) 32\nChoose the correct option.",
+  "answer": "a",
+  "options": [
+   "42",
+   "52",
+   "41",
+   "32"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq170",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is 8 × 6?\na) 54\nb) 42\nc) 48\nd) 46",
+  "answer": "c",
+  "options": [
+   "54",
+   "42",
+   "48",
+   "46"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq171",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "How many minutes are in 2 hours?\na) 100\nb) 200\nc) 60\nd) 120\nChoose the correct option.",
+  "answer": "d",
+  "options": [
+   "100",
+   "200",
+   "60",
+   "120"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq172",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is 36 ÷ 4?\na) 9\nb) 8\nc) 6\nd) 12",
+  "answer": "a",
+  "options": [
+   "9",
+   "8",
+   "6",
+   "12"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq173",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which unit is used to measure the length of a pencil?\na) liters\nb) seconds\nc) centimeters\nd) kilograms",
+  "answer": "c",
+  "options": [
+   "liters",
+   "seconds",
+   "centimeters",
+   "kilograms"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq174",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is 50 - 23?\na) 33\nb) 23\nc) 37\nd) 27\nChoose the correct option.",
+  "answer": "d",
+  "options": [
+   "33",
+   "23",
+   "37",
+   "27"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq175",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "How many seconds are in 1 minute?\na) 10\nb) 100\nc) 60\nd) 30\nChoose the correct option.",
+  "answer": "c",
+  "options": [
+   "10",
+   "100",
+   "60",
+   "30"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq176",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is 7 × 9?\na) 56\nb) 63\nc) 72\nd) 61\nAnswer with a letter.",
+  "answer": "b",
+  "options": [
+   "56",
+   "63",
+   "72",
+   "61"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq177",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which unit would you use to measure the weight of an apple?\na) meters\nb) hours\nc) liters\nd) grams\nChoose the correct option.",
+  "answer": "d",
+  "options": [
+   "meters",
+   "hours",
+   "liters",
+   "grams"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq178",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is 100 ÷ 10?\na) 100\nb) 5\nc) 20\nd) 10",
+  "answer": "d",
+  "options": [
+   "100",
+   "5",
+   "20",
+   "10"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq179",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which organelle is known as the powerhouse of the cell?\na) Nucleus\nb) Mitochondrion\nc) Ribosome\nd) Golgi apparatus",
+  "answer": "b",
+  "options": [
+   "Nucleus",
+   "Mitochondrion",
+   "Ribosome",
+   "Golgi apparatus"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq180",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the basic unit of heredity?\na) Cell\nb) Protein\nc) Chromosome\nd) Gene\nChoose the correct option.",
+  "answer": "d",
+  "options": [
+   "Cell",
+   "Protein",
+   "Chromosome",
+   "Gene"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq181",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which process do plants use to convert light energy into chemical energy?\na) Digestion\nb) Respiration\nc) Photosynthesis\nd) Fermentation\nAnswer with a letter.",
+  "answer": "c",
+  "options": [
+   "Digestion",
+   "Respiration",
+   "Photosynthesis",
+   "Fermentation"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq182",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "Which blood type is considered the universal donor?\na) AB positive\nb) O negative\nc) B negative\nd) A positive\nAnswer with a letter.",
+  "answer": "b",
+  "options": [
+   "AB positive",
+   "O negative",
+   "B negative",
+   "A positive"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq183",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the main function of red blood cells?\na) Clot blood\nb) Carry oxygen\nc) Produce antibodies\nd) Fight infection\nChoose the correct option.",
+  "answer": "b",
+  "options": [
+   "Clot blood",
+   "Carry oxygen",
+   "Produce antibodies",
+   "Fight infection"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq184",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "Which part of the plant anchors it to the ground?\na) Stem\nb) Flower\nc) Leaf\nd) Root\nChoose the correct option.",
+  "answer": "d",
+  "options": [
+   "Stem",
+   "Flower",
+   "Leaf",
+   "Root"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq185",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which of the following is a prokaryotic organism?\na) Paramecium\nb) Bacteria\nc) Yeast\nd) Amoeba\nChoose the correct option.",
+  "answer": "b",
+  "options": [
+   "Paramecium",
+   "Bacteria",
+   "Yeast",
+   "Amoeba"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq186",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the process of cell division that results in two identical daughter cells?\na) Mitosis\nb) Fertilization\nc) Mutation\nd) Meiosis",
+  "answer": "a",
+  "options": [
+   "Mitosis",
+   "Fertilization",
+   "Mutation",
+   "Meiosis"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq187",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which vitamin is produced when the skin is exposed to sunlight?\na) Vitamin B12\nb) Vitamin A\nc) Vitamin D\nd) Vitamin C",
+  "answer": "c",
+  "options": [
+   "Vitamin B12",
+   "Vitamin A",
+   "Vitamin D",
+   "Vitamin C"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq188",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the term for the movement of water across a semipermeable membrane?\na) Active transport\nb) Transpiration\nc) Diffusion\nd) Osmosis\nAnswer with a letter.",
+  "answer": "d",
+  "options": [
+   "Active transport",
+   "Transpiration",
+   "Diffusion",
+   "Osmosis"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq189",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сколько будет 7 × 8?\na) 64\nb) 48\nc) 54\nd) 56\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "64",
+   "48",
+   "54",
+   "56"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq190",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "В одном килограмме сколько граммов?\na) 10000\nb) 500\nc) 1000\nd) 100",
+  "answer": "c",
+  "options": [
+   "10000",
+   "500",
+   "1000",
+   "100"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq191",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сколько будет 15 + 27?\na) 41\nb) 43\nc) 42\nd) 32",
+  "answer": "c",
+  "options": [
+   "41",
+   "43",
+   "42",
+   "32"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq192",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сколько минут в одном часе?\na) 60\nb) 30\nc) 100\nd) 45",
+  "answer": "a",
+  "options": [
+   "60",
+   "30",
+   "100",
+   "45"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq193",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сколько будет 81 ÷ 9?\na) 8\nb) 10\nc) 9\nd) 7\nОтветь буквой.",
+  "answer": "c",
+  "options": [
+   "8",
+   "10",
+   "9",
+   "7"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq194",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "В одном метре сколько сантиметров?\na) 10\nb) 50\nc) 100\nd) 1000\nВыбери правильный вариант.",
+  "answer": "c",
+  "options": [
+   "10",
+   "50",
+   "100",
+   "1000"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq195",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сколько будет 12 × 12?\na) 124\nb) 132\nc) 156\nd) 144\nОтветь буквой.",
+  "answer": "d",
+  "options": [
+   "124",
+   "132",
+   "156",
+   "144"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq196",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сколько дней в одной неделе?\na) 5\nb) 8\nc) 7\nd) 6",
+  "answer": "c",
+  "options": [
+   "5",
+   "8",
+   "7",
+   "6"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq197",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сколько будет 100 − 37?\na) 67\nb) 73\nc) 53\nd) 63\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "67",
+   "73",
+   "53",
+   "63"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq198",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "В одном литре сколько миллилитров?\na) 100\nb) 1000\nc) 500\nd) 1500\nВыбери правильный вариант.",
+  "answer": "b",
+  "options": [
+   "100",
+   "1000",
+   "500",
+   "1500"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq199",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что означает слово «библиотека»?\na) место, где хранят книги\nb) место, где играют в футбол\nc) место, где продают еду\nd) место, где лечат людей\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "место, где хранят книги",
+   "место, где играют в футбол",
+   "место, где продают еду",
+   "место, где лечат людей"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq200",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какое значение у слова «путешествие»?\na) сон на диване\nb) приготовление обеда\nc) чтение книги дома\nd) поездка в дальние места\nОтветь буквой.",
+  "answer": "d",
+  "options": [
+   "сон на диване",
+   "приготовление обеда",
+   "чтение книги дома",
+   "поездка в дальние места"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq201",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что значит «дружба»?\na) покупка новой вещи\nb) работа в офисе\nc) близкие отношения между людьми\nd) ссора из-за мелочи",
+  "answer": "c",
+  "options": [
+   "покупка новой вещи",
+   "работа в офисе",
+   "близкие отношения между людьми",
+   "ссора из-за мелочи"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq202",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Слово «урожай» означает...\na) дождь в лесу\nb) поход в музей\nc) звук ветра\nd) собранные плоды и зерно\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "дождь в лесу",
+   "поход в музей",
+   "звук ветра",
+   "собранные плоды и зерно"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq203",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что такое «горизонт»?\na) глубокая река\nb) высокий забор\nc) большая гора\nd) линия, где небо встречается с землёй\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "глубокая река",
+   "высокий забор",
+   "большая гора",
+   "линия, где небо встречается с землёй"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq204",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Значение слова «музей»:\na) школьная столовая\nb) магазин игрушек\nc) здание, где выставлены предметы искусства\nd) место для спорта",
+  "answer": "c",
+  "options": [
+   "школьная столовая",
+   "магазин игрушек",
+   "здание, где выставлены предметы искусства",
+   "место для спорта"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq205",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что означает «осторожный»?\na) быстрый и шумный\nb) голодный и усталый\nc) весёлый и громкий\nd) действующий с вниманием и опаской\nОтветь буквой.",
+  "answer": "d",
+  "options": [
+   "быстрый и шумный",
+   "голодный и усталый",
+   "весёлый и громкий",
+   "действующий с вниманием и опаской"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq206",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Слово «победа» значит...\na) успех в соревновании или борьбе\nb) неудачный рисунок\nc) потеря вещи\nd) опоздание на урок",
+  "answer": "a",
+  "options": [
+   "успех в соревновании или борьбе",
+   "неудачный рисунок",
+   "потеря вещи",
+   "опоздание на урок"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq207",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что такое «пенал»?\na) коробка для ручек и карандашей\nb) корзина для белья\nc) сумка для продуктов\nd) ящик для обуви\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "коробка для ручек и карандашей",
+   "корзина для белья",
+   "сумка для продуктов",
+   "ящик для обуви"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq208",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Значение слова «профессия»:\na) любимое блюдо\nb) работа, которой человек занимается\nc) время года\nd) домашнее животное",
+  "answer": "b",
+  "options": [
+   "любимое блюдо",
+   "работа, которой человек занимается",
+   "время года",
+   "домашнее животное"
+  ],
+  "subj": "the meaning of words / vocabulary"
+ },
+ {
+  "id": "mcq209",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто изобрёл лампу накаливания, которая стала commercially успешной?\na) Майкл Фарадей\nb) Никола Тесла\nc) Томас Эдисон\nd) Александр Попов\nОтветь буквой.",
+  "answer": "c",
+  "options": [
+   "Майкл Фарадей",
+   "Никола Тесла",
+   "Томас Эдисон",
+   "Александр Попов"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq210",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "В каком году был запущен первый искусственный спутник Земли?\na) 1969\nb) 1957\nc) 1961\nd) 1945",
+  "answer": "b",
+  "options": [
+   "1969",
+   "1957",
+   "1961",
+   "1945"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq211",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какое устройство считается первым механическим компьютером, созданным Чарльзом Бэббиджем?\na) ЭНИАК\nb) Марк-1\nc) Аналитическая машина\nd) Абак",
+  "answer": "c",
+  "options": [
+   "ЭНИАК",
+   "Марк-1",
+   "Аналитическая машина",
+   "Абак"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq212",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто изобрёл телефон в 1876 году?\na) Александр Белл\nb) Антонио Меуччи\nc) Гульельмо Маркони\nd) Томас Эдисон\nВыбери правильный вариант.",
+  "answer": "a",
+  "options": [
+   "Александр Белл",
+   "Антонио Меуччи",
+   "Гульельмо Маркони",
+   "Томас Эдисон"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq213",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какая страна первой разработала и применила атомное оружие?\na) Великобритания\nb) США\nc) СССР\nd) Германия",
+  "answer": "b",
+  "options": [
+   "Великобритания",
+   "США",
+   "СССР",
+   "Германия"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq214",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как назывался первый в мире паровоз, построенный Ричардом Тревитиком?\na) Черепаха\nb) Стрела\nc) Ракета\nd) Пенидаррен\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "Черепаха",
+   "Стрела",
+   "Ракета",
+   "Пенидаррен"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq215",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто считается изобретателем радио?\na) Никола Тесла\nb) Александр Попов\nc) Генрих Герц\nd) Александр Белл\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "Никола Тесла",
+   "Александр Попов",
+   "Генрих Герц",
+   "Александр Белл"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq216",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой материал использовали для изготовления первых грампластинок?\na) Шеллак\nb) Пластик\nc) Винил\nd) Стекло",
+  "answer": "a",
+  "options": [
+   "Шеллак",
+   "Пластик",
+   "Винил",
+   "Стекло"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq217",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "В каком десятилетии был изобретён транзистор?\na) 1940-е\nb) 1930-е\nc) 1960-е\nd) 1920-е\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "1940-е",
+   "1930-е",
+   "1960-е",
+   "1920-е"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq218",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто создал первую в мире периодическую таблицу элементов?\na) Альберт Эйнштейн\nb) Антуан Лавуазье\nc) Джон Дальтон\nd) Дмитрий Менделеев",
+  "answer": "d",
+  "options": [
+   "Альберт Эйнштейн",
+   "Антуан Лавуазье",
+   "Джон Дальтон",
+   "Дмитрий Менделеев"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq219",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой органоид клетки отвечает за синтез белков?\na) Рибосома\nb) Лизосома\nc) Аппарат Гольджи\nd) Митохондрия\nВыбери правильный вариант.",
+  "answer": "a",
+  "options": [
+   "Рибосома",
+   "Лизосома",
+   "Аппарат Гольджи",
+   "Митохондрия"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq220",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой процесс происходит в митохондриях?\na) Фотосинтез\nb) Гликолиз на мембране\nc) Клеточное дыхание\nd) Трансляция",
+  "answer": "c",
+  "options": [
+   "Фотосинтез",
+   "Гликолиз на мембране",
+   "Клеточное дыхание",
+   "Трансляция"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq221",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой газ поглощают растения при фотосинтезе?\na) Углекислый газ\nb) Кислород\nc) Водород\nd) Азот\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "Углекислый газ",
+   "Кислород",
+   "Водород",
+   "Азот"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq222",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что является единицей наследственности у организмов?\na) Хромосома целиком\nb) Белок\nc) Рибосома\nd) Ген\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "Хромосома целиком",
+   "Белок",
+   "Рибосома",
+   "Ген"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq223",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой тип деления клеток приводит к образованию гамет?\na) Шизогония\nb) Митоз\nc) Амитоз\nd) Мейоз\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "Шизогония",
+   "Митоз",
+   "Амитоз",
+   "Мейоз"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq224",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой органоид отвечает за расщепление ненужных веществ внутри клетки?\na) Рибосома\nb) Центриоль\nc) Эндоплазматическая сеть\nd) Лизосома\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "Рибосома",
+   "Центриоль",
+   "Эндоплазматическая сеть",
+   "Лизосома"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq225",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой тип ткани у животных обеспечивает сокращение мышц?\na) Эпителиальная ткань\nb) Мышечная ткань\nc) Соединительная ткань\nd) Нервная ткань",
+  "answer": "b",
+  "options": [
+   "Эпителиальная ткань",
+   "Мышечная ткань",
+   "Соединительная ткань",
+   "Нервная ткань"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq226",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой процесс является обратным фотосинтезу?\na) Испарение\nb) Транспирация\nc) Дыхание\nd) Брожение\nВыбери правильный вариант.",
+  "answer": "c",
+  "options": [
+   "Испарение",
+   "Транспирация",
+   "Дыхание",
+   "Брожение"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq227",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой орган у человека отвечает за фильтрацию крови и образование мочи?\na) Почки\nb) Поджелудочная железа\nc) Печень\nd) Селезёнка\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "Почки",
+   "Поджелудочная железа",
+   "Печень",
+   "Селезёнка"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq228",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой вирус вызывает СПИД?\na) Вирус гепатита B\nb) ВИЧ\nc) Вирус папилломы\nd) Вирус гриппа",
+  "answer": "b",
+  "options": [
+   "Вирус гепатита B",
+   "ВИЧ",
+   "Вирус папилломы",
+   "Вирус гриппа"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq229",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Если все кошки — животные, а Мурка — кошка, то Мурка — ...\na) неживое\nb) птица\nc) растение\nd) животное\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "неживое",
+   "птица",
+   "растение",
+   "животное"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq230",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "У Пети 5 яблок, он отдал 2. Сколько яблок осталось?\na) 2\nb) 5\nc) 7\nd) 3",
+  "answer": "d",
+  "options": [
+   "2",
+   "5",
+   "7",
+   "3"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq231",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Если на улице идёт дождь, то земля ...\na) твёрдая\nb) мокрая\nc) горячая\nd) сухая\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "твёрдая",
+   "мокрая",
+   "горячая",
+   "сухая"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq232",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какое число следует после 9 в натуральном ряду?\na) 11\nb) 8\nc) 10\nd) 9\nВыбери правильный вариант.",
+  "answer": "c",
+  "options": [
+   "11",
+   "8",
+   "10",
+   "9"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq233",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Все школьники носят рюкзак. Маша — школьница. Значит, Маша ...\na) не ходит в школу\nb) носит рюкзак\nc) не носит рюкзак\nd) носит портфель\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "не ходит в школу",
+   "носит рюкзак",
+   "не носит рюкзак",
+   "носит портфель"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq234",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Если сегодня вторник, то завтра ...\na) четверг\nb) понедельник\nc) пятница\nd) среда",
+  "answer": "d",
+  "options": [
+   "четверг",
+   "понедельник",
+   "пятница",
+   "среда"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq235",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Три яблока + два яблока = ...\na) четыре яблока\nb) семь яблок\nc) пять яблок\nd) шесть яблок",
+  "answer": "c",
+  "options": [
+   "четыре яблока",
+   "семь яблок",
+   "пять яблок",
+   "шесть яблок"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq236",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Если предмет — деревянный, то он ...\na) не горит\nb) может гореть\nc) плавает в воздухе\nd) проводит электричество",
+  "answer": "b",
+  "options": [
+   "не горит",
+   "может гореть",
+   "плавает в воздухе",
+   "проводит электричество"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq237",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "В коробке 10 конфет, съели 4. Сколько осталось?\na) 4\nb) 6\nc) 14\nd) 5\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "4",
+   "6",
+   "14",
+   "5"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq238",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Если число делится на 2 без остатка, то оно ...\na) дробное\nb) простое\nc) нечётное\nd) чётное",
+  "answer": "d",
+  "options": [
+   "дробное",
+   "простое",
+   "нечётное",
+   "чётное"
+  ],
+  "subj": "everyday logic"
+ },
+ {
+  "id": "mcq239",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что из перечисленного является основным фактором производства?\na) Капитал\nb) Цена\nc) Спрос\nd) Деньги\nВыбери правильный вариант.",
+  "answer": "a",
+  "options": [
+   "Капитал",
+   "Цена",
+   "Спрос",
+   "Деньги"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq240",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называется плата за использование денег, взятых в долг?\na) Налог\nb) Аренда\nc) Процент\nd) Дивиденд",
+  "answer": "c",
+  "options": [
+   "Налог",
+   "Аренда",
+   "Процент",
+   "Дивиденд"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq241",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что из перечисленного относится к косвенным налогам?\na) Акциз\nb) Налог на прибыль\nc) Подоходный налог\nd) Транспортный налог\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "Акциз",
+   "Налог на прибыль",
+   "Подоходный налог",
+   "Транспортный налог"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq242",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Закон спроса гласит: при прочих равных условиях, чем выше цена товара, тем…\na) меньше величина спроса\nb) меньше предложение\nc) больше величина спроса\nd) выше предложение\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "меньше величина спроса",
+   "меньше предложение",
+   "больше величина спроса",
+   "выше предложение"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq243",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что из перечисленного является примером общественного блага?\na) Хлеб\nb) Медицинская страховка\nc) Национальная оборона\nd) Квартира",
+  "answer": "c",
+  "options": [
+   "Хлеб",
+   "Медицинская страховка",
+   "Национальная оборона",
+   "Квартира"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq244",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что такое альтернативная стоимость выбора?\na) Цена товара на рынке\nb) Стоимость всех возможных вариантов\nc) Ценность лучшей упущенной альтернативы\nd) Денежные затраты на выбор\nВыбери правильный вариант.",
+  "answer": "c",
+  "options": [
+   "Цена товара на рынке",
+   "Стоимость всех возможных вариантов",
+   "Ценность лучшей упущенной альтернативы",
+   "Денежные затраты на выбор"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq245",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какая форма собственности характерна для государственного предприятия?\na) Частная\nb) Коллективная\nc) Смешанная\nd) Государственная\nОтветь буквой.",
+  "answer": "d",
+  "options": [
+   "Частная",
+   "Коллективная",
+   "Смешанная",
+   "Государственная"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq246",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что из перечисленного относится к денежным агрегатам?\na) Векселя\nb) Облигации\nc) Акции\nd) Наличные деньги\nОтветь буквой.",
+  "answer": "d",
+  "options": [
+   "Векселя",
+   "Облигации",
+   "Акции",
+   "Наличные деньги"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq247",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "ВВП (валовой внутренний продукт) измеряет…\na) стоимость всех ресурсов в экономике\nb) рыночную стоимость конечных товаров и услуг, произведённых в стране за год\nc) сумму всех налогов, собранных в стране\nd) общую сумму всех доходов населения\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "стоимость всех ресурсов в экономике",
+   "рыночную стоимость конечных товаров и услуг, произведённых в стране за год",
+   "сумму всех налогов, собранных в стране",
+   "общую сумму всех доходов населения"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq248",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что происходит с покупательной способностью денег при инфляции?\na) Остаётся неизменной\nb) Сначала растёт, потом падает\nc) Растёт\nd) Снижается\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "Остаётся неизменной",
+   "Сначала растёт, потом падает",
+   "Растёт",
+   "Снижается"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq249",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quelle est la principale source d'énergie du Soleil ?\na) La fission nucléaire\nb) La réaction chimique\nc) La fusion nucléaire\nd) La combustion de gaz",
+  "answer": "c",
+  "options": [
+   "La fission nucléaire",
+   "La réaction chimique",
+   "La fusion nucléaire",
+   "La combustion de gaz"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq250",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quelle planète est connue comme la 'planète rouge' ?\na) Jupiter\nb) Vénus\nc) Saturne\nd) Mars\nRéponds par une lettre.",
+  "answer": "d",
+  "options": [
+   "Jupiter",
+   "Vénus",
+   "Saturne",
+   "Mars"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq251",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel est le plus grand objet du système solaire ?\na) Le Soleil\nb) Jupiter\nc) L'anneau de Saturne\nd) La Terre",
+  "answer": "a",
+  "options": [
+   "Le Soleil",
+   "Jupiter",
+   "L'anneau de Saturne",
+   "La Terre"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq252",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quelle est la vitesse approximative de la lumière dans le vide ?\na) 1 000 000 km/s\nb) 30 000 km/s\nc) 150 000 km/s\nd) 300 000 km/s\nRéponds par une lettre.",
+  "answer": "d",
+  "options": [
+   "1 000 000 km/s",
+   "30 000 km/s",
+   "150 000 km/s",
+   "300 000 km/s"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq253",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quelle galaxie est la nôtre ?\na) Andromède\nb) La Voie lactée\nc) Le Grand Nuage de Magellan\nd) La galaxie du Triangle\nRéponds par une lettre.",
+  "answer": "b",
+  "options": [
+   "Andromède",
+   "La Voie lactée",
+   "Le Grand Nuage de Magellan",
+   "La galaxie du Triangle"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq254",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quelle planète possède les anneaux les plus spectaculaires ?\na) Saturne\nb) Jupiter\nc) Neptune\nd) Uranus",
+  "answer": "a",
+  "options": [
+   "Saturne",
+   "Jupiter",
+   "Neptune",
+   "Uranus"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq255",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel phénomène astronomique se produit quand la Lune passe entre la Terre et le Soleil ?\na) Une éclipse solaire\nb) Un alignement planétaire\nc) Une pluie de météores\nd) Une éclipse lunaire\nRéponds par une lettre.",
+  "answer": "a",
+  "options": [
+   "Une éclipse solaire",
+   "Un alignement planétaire",
+   "Une pluie de météores",
+   "Une éclipse lunaire"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq256",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quelle est la plus proche étoile de la Terre (après le Soleil) ?\na) Alpha du Centaure\nb) Bételgeuse\nc) Proxima du Centaure\nd) Sirius\nChoisis la bonne réponse.",
+  "answer": "c",
+  "options": [
+   "Alpha du Centaure",
+   "Bételgeuse",
+   "Proxima du Centaure",
+   "Sirius"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq257",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quelle est la principale composante de l'atmosphère de Vénus ?\na) Dioxyde de carbone\nb) Azote\nc) Oxygène\nd) Hydrogène\nChoisis la bonne réponse.",
+  "answer": "a",
+  "options": [
+   "Dioxyde de carbone",
+   "Azote",
+   "Oxygène",
+   "Hydrogène"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq258",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Combien de planètes compte le système solaire ?\na) 8\nb) 9\nc) 10\nd) 7\nRéponds par une lettre.",
+  "answer": "a",
+  "options": [
+   "8",
+   "9",
+   "10",
+   "7"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq259",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which ancient civilization built the pyramids at Giza?\na) Ancient Greeks\nb) Sumerians\nc) Ancient Romans\nd) Ancient Egyptians\nAnswer with a letter.",
+  "answer": "d",
+  "options": [
+   "Ancient Greeks",
+   "Sumerians",
+   "Ancient Romans",
+   "Ancient Egyptians"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq260",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "Who was the first Roman emperor?\na) Nero\nb) Augustus\nc) Constantine\nd) Julius Caesar\nChoose the correct option.",
+  "answer": "b",
+  "options": [
+   "Nero",
+   "Augustus",
+   "Constantine",
+   "Julius Caesar"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq261",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "The Magna Carta was signed in which year?\na) 1776\nb) 1215\nc) 1066\nd) 1492",
+  "answer": "b",
+  "options": [
+   "1776",
+   "1215",
+   "1066",
+   "1492"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq262",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "Which explorer is credited with first reaching the Americas in 1492?\na) Vasco da Gama\nb) Christopher Columbus\nc) James Cook\nd) Ferdinand Magellan",
+  "answer": "b",
+  "options": [
+   "Vasco da Gama",
+   "Christopher Columbus",
+   "James Cook",
+   "Ferdinand Magellan"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq263",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "The French Revolution began in which year?\na) 1804\nb) 1789\nc) 1776\nd) 1815\nAnswer with a letter.",
+  "answer": "b",
+  "options": [
+   "1804",
+   "1789",
+   "1776",
+   "1815"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq264",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "Who wrote the 'Communist Manifesto' with Karl Marx?\na) Joseph Stalin\nb) Vladimir Lenin\nc) Friedrich Engels\nd) Leon Trotsky",
+  "answer": "c",
+  "options": [
+   "Joseph Stalin",
+   "Vladimir Lenin",
+   "Friedrich Engels",
+   "Leon Trotsky"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq265",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "World War I started in which year?\na) 1914\nb) 1916\nc) 1918\nd) 1912\nChoose the correct option.",
+  "answer": "a",
+  "options": [
+   "1914",
+   "1916",
+   "1918",
+   "1912"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq266",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "The Berlin Wall fell in which year?\na) 1993\nb) 1991\nc) 1989\nd) 1985\nChoose the correct option.",
+  "answer": "c",
+  "options": [
+   "1993",
+   "1991",
+   "1989",
+   "1985"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq267",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which empire was ruled by Genghis Khan?\na) Ottoman Empire\nb) Roman Empire\nc) Persian Empire\nd) Mongol Empire\nChoose the correct option.",
+  "answer": "d",
+  "options": [
+   "Ottoman Empire",
+   "Roman Empire",
+   "Persian Empire",
+   "Mongol Empire"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq268",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "The ancient city of Machu Picchu is located in which modern-day country?\na) Mexico\nb) Ecuador\nc) Peru\nd) Bolivia",
+  "answer": "c",
+  "options": [
+   "Mexico",
+   "Ecuador",
+   "Peru",
+   "Bolivia"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq269",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which is the longest river in the world?\na) Yangtze\nb) Nile\nc) Mississippi\nd) Amazon\nAnswer with a letter.",
+  "answer": "b",
+  "options": [
+   "Yangtze",
+   "Nile",
+   "Mississippi",
+   "Amazon"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq270",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the capital city of Australia?\na) Perth\nb) Canberra\nc) Melbourne\nd) Sydney",
+  "answer": "b",
+  "options": [
+   "Perth",
+   "Canberra",
+   "Melbourne",
+   "Sydney"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq271",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which continent has the largest land area?\na) Europe\nb) North America\nc) Asia\nd) Africa",
+  "answer": "c",
+  "options": [
+   "Europe",
+   "North America",
+   "Asia",
+   "Africa"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq272",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "The Sahara Desert is located primarily in which continent?\na) South America\nb) Australia\nc) Africa\nd) Asia\nChoose the correct option.",
+  "answer": "c",
+  "options": [
+   "South America",
+   "Australia",
+   "Africa",
+   "Asia"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq273",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which mountain range separates Europe from Asia?\na) Andes\nb) Ural Mountains\nc) Himalayas\nd) Alps",
+  "answer": "b",
+  "options": [
+   "Andes",
+   "Ural Mountains",
+   "Himalayas",
+   "Alps"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq274",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "Which country has the largest population in the world?\na) Indonesia\nb) China\nc) United States\nd) India",
+  "answer": "d",
+  "options": [
+   "Indonesia",
+   "China",
+   "United States",
+   "India"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq275",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the smallest ocean in the world?\na) Arctic Ocean\nb) Indian Ocean\nc) Southern Ocean\nd) Atlantic Ocean",
+  "answer": "a",
+  "options": [
+   "Arctic Ocean",
+   "Indian Ocean",
+   "Southern Ocean",
+   "Atlantic Ocean"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq276",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "The Tropic of Capricorn passes through which of these countries?\na) Egypt\nb) Mexico\nc) India\nd) Brazil\nAnswer with a letter.",
+  "answer": "d",
+  "options": [
+   "Egypt",
+   "Mexico",
+   "India",
+   "Brazil"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq277",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which is the largest country by area in South America?\na) Colombia\nb) Argentina\nc) Peru\nd) Brazil",
+  "answer": "d",
+  "options": [
+   "Colombia",
+   "Argentina",
+   "Peru",
+   "Brazil"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq278",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the capital of Canada?\na) Toronto\nb) Ottawa\nc) Montreal\nd) Vancouver",
+  "answer": "b",
+  "options": [
+   "Toronto",
+   "Ottawa",
+   "Montreal",
+   "Vancouver"
+  ],
+  "subj": "geography"
+ },
+ {
+  "id": "mcq279",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой орган отвечает за перекачивание крови по организму?\na) Почки\nb) Сердце\nc) Печень\nd) Лёгкие\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "Почки",
+   "Сердце",
+   "Печень",
+   "Лёгкие"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq280",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сколько костей в скелете взрослого человека (в среднем)?\na) 150\nb) 300\nc) 206\nd) 250\nВыбери правильный вариант.",
+  "answer": "c",
+  "options": [
+   "150",
+   "300",
+   "206",
+   "250"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq281",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой витамин вырабатывается в коже под действием солнечного света?\na) Витамин C\nb) Витамин A\nc) Витамин B12\nd) Витамин D\nОтветь буквой.",
+  "answer": "d",
+  "options": [
+   "Витамин C",
+   "Витамин A",
+   "Витамин B12",
+   "Витамин D"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq282",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой орган отвечает за фильтрацию крови и образование мочи?\na) Поджелудочная железа\nb) Желудок\nc) Почки\nd) Селезёнка",
+  "answer": "c",
+  "options": [
+   "Поджелудочная железа",
+   "Желудок",
+   "Почки",
+   "Селезёнка"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq283",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что из перечисленного является признаком инфекционного заболевания?\na) Низкое давление\nb) Хороший аппетит\nc) Здоровый сон\nd) Повышенная температура\nОтветь буквой.",
+  "answer": "d",
+  "options": [
+   "Низкое давление",
+   "Хороший аппетит",
+   "Здоровый сон",
+   "Повышенная температура"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq284",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой процесс в лёгких обеспечивает поступление кислорода в кровь?\na) Газообмен\nb) Кроветворение\nc) Пищеварение\nd) Терморегуляция\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "Газообмен",
+   "Кроветворение",
+   "Пищеварение",
+   "Терморегуляция"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq285",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой орган вырабатывает инсулин, регулирующий уровень сахара в крови?\na) Поджелудочная железа\nb) Желчный пузырь\nc) Печень\nd) Селезёнка\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "Поджелудочная железа",
+   "Желчный пузырь",
+   "Печень",
+   "Селезёнка"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq286",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что происходит с мышцами при регулярных физических нагрузках?\na) Они не изменяются\nb) Они атрофируются\nc) Они становятся менее эластичными\nd) Они укрепляются и увеличиваются в объёме\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "Они не изменяются",
+   "Они атрофируются",
+   "Они становятся менее эластичными",
+   "Они укрепляются и увеличиваются в объёме"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq287",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой орган является частью центральной нервной системы?\na) Сердце\nb) Периферические нервы\nc) Спинной мозг\nd) Головной мозг\nОтветь буквой.",
+  "answer": "d",
+  "options": [
+   "Сердце",
+   "Периферические нервы",
+   "Спинной мозг",
+   "Головной мозг"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq288",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какая привычка помогает поддерживать здоровье зубов?\na) Редкое посещение стоматолога\nb) Употребление много сахара\nc) Чистка зубов дважды в день\nd) Игнорирование зубной нити",
+  "answer": "c",
+  "options": [
+   "Редкое посещение стоматолога",
+   "Употребление много сахара",
+   "Чистка зубов дважды в день",
+   "Игнорирование зубной нити"
+  ],
+  "subj": "human body and health"
+ },
+ {
+  "id": "mcq289",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Qui a inventé l'imprimerie à caractères mobiles en Europe vers 1440 ?\na) Edison\nb) Pascal\nc) Gutenberg\nd) Galilée\nChoisis la bonne réponse.",
+  "answer": "c",
+  "options": [
+   "Edison",
+   "Pascal",
+   "Gutenberg",
+   "Galilée"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq290",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "En quelle année le premier vol motorisé des frères Wright a-t-il eu lieu ?\na) 1903\nb) 1890\nc) 1918\nd) 1927",
+  "answer": "a",
+  "options": [
+   "1903",
+   "1890",
+   "1918",
+   "1927"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq291",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel inventeur est associé au téléphone en 1876 ?\na) Bell\nb) Tesla\nc) Morse\nd) Marconi\nChoisis la bonne réponse.",
+  "answer": "a",
+  "options": [
+   "Bell",
+   "Tesla",
+   "Morse",
+   "Marconi"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq292",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel appareil a été inventé par Thomas Edison en 1877 ?\na) La radio\nb) Le télégraphe\nc) Le cinématographe\nd) Le phonographe\nChoisis la bonne réponse.",
+  "answer": "d",
+  "options": [
+   "La radio",
+   "Le télégraphe",
+   "Le cinématographe",
+   "Le phonographe"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq293",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Qui a développé la première théorie de la relativité ?\na) Newton\nb) Curie\nc) Bohr\nd) Einstein\nChoisis la bonne réponse.",
+  "answer": "d",
+  "options": [
+   "Newton",
+   "Curie",
+   "Bohr",
+   "Einstein"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq294",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quelle machine à calculer mécanique a été conçue par Blaise Pascal en 1642 ?\na) La calculatrice électronique\nb) La Pascaline\nc) Le boulier\nd) La machine analytique\nChoisis la bonne réponse.",
+  "answer": "b",
+  "options": [
+   "La calculatrice électronique",
+   "La Pascaline",
+   "Le boulier",
+   "La machine analytique"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq295",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel moyen de transport a été inventé par les frères Lumière ?\na) L'avion\nb) Aucun (ils ont inventé le cinématographe)\nc) L'automobile\nd) Le sous-marin\nChoisis la bonne réponse.",
+  "answer": "b",
+  "options": [
+   "L'avion",
+   "Aucun (ils ont inventé le cinématographe)",
+   "L'automobile",
+   "Le sous-marin"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq296",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Qui a inventé la pile électrique en 1800 ?\na) Volta\nb) Ampère\nc) Ohm\nd) Faraday\nRéponds par une lettre.",
+  "answer": "a",
+  "options": [
+   "Volta",
+   "Ampère",
+   "Ohm",
+   "Faraday"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq297",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel objet a été créé par James Watt pour améliorer la machine à vapeur ?\na) Le piston\nb) Le condenseur séparé\nc) Le carburateur\nd) Le châssis\nRéponds par une lettre.",
+  "answer": "b",
+  "options": [
+   "Le piston",
+   "Le condenseur séparé",
+   "Le carburateur",
+   "Le châssis"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq298",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quelle invention permet de transmettre des sons sans fil au début du XXe siècle ?\na) Le téléphone fixe\nb) Le radar\nc) Le télégraphe\nd) La radio\nChoisis la bonne réponse.",
+  "answer": "d",
+  "options": [
+   "Le téléphone fixe",
+   "Le radar",
+   "Le télégraphe",
+   "La radio"
+  ],
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "mcq299",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какая планета Солнечной системы известна как «Красная планета»?\na) Венера\nb) Меркурий\nc) Юпитер\nd) Марс\nОтветь буквой.",
+  "answer": "d",
+  "options": [
+   "Венера",
+   "Меркурий",
+   "Юпитер",
+   "Марс"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq300",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какое небесное тело является спутником Земли?\na) Луна\nb) Солнце\nc) Марс\nd) Венера\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "Луна",
+   "Солнце",
+   "Марс",
+   "Венера"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq301",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как называется ближайшая к Земле звезда?\na) Солнце\nb) Полярная звезда\nc) Проксима Центавра\nd) Сириус",
+  "answer": "a",
+  "options": [
+   "Солнце",
+   "Полярная звезда",
+   "Проксима Центавра",
+   "Сириус"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq302",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какая планета имеет кольца, видимые с Земли в телескоп?\na) Марс\nb) Уран\nc) Сатурн\nd) Нептун\nВыбери правильный вариант.",
+  "answer": "c",
+  "options": [
+   "Марс",
+   "Уран",
+   "Сатурн",
+   "Нептун"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq303",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что такое галактика Млечный Путь?\na) Туманность в созвездии Орион\nb) Наша галактика\nc) Скопление звёзд в другой галактике\nd) Спутниковая система Юпитера\nВыбери правильный вариант.",
+  "answer": "b",
+  "options": [
+   "Туманность в созвездии Орион",
+   "Наша галактика",
+   "Скопление звёзд в другой галактике",
+   "Спутниковая система Юпитера"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq304",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какая планета является самой большой в Солнечной системе?\na) Сатурн\nb) Уран\nc) Нептун\nd) Юпитер\nОтветь буквой.",
+  "answer": "d",
+  "options": [
+   "Сатурн",
+   "Уран",
+   "Нептун",
+   "Юпитер"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq305",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что вызывает смену дня и ночи на Земле?\na) Гравитация Луны\nb) Вращение Земли вокруг своей оси\nc) Наклон земной оси\nd) Обращение Земли вокруг Солнца\nВыбери правильный вариант.",
+  "answer": "b",
+  "options": [
+   "Гравитация Луны",
+   "Вращение Земли вокруг своей оси",
+   "Наклон земной оси",
+   "Обращение Земли вокруг Солнца"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq306",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какая планета находится ближе всех к Солнцу?\na) Меркурий\nb) Земля\nc) Марс\nd) Венера",
+  "answer": "a",
+  "options": [
+   "Меркурий",
+   "Земля",
+   "Марс",
+   "Венера"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq307",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как называются небольшие каменные тела, в основном находящиеся в поясе астероидов между Марсом и Юпитером?\na) Метеоры\nb) Кометы\nc) Планеты-карлики\nd) Астероиды\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "Метеоры",
+   "Кометы",
+   "Планеты-карлики",
+   "Астероиды"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq308",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какая планета известна своим ярким свечением и называется «Утренняя звезда»?\na) Венера\nb) Юпитер\nc) Меркурий\nd) Марс\nВыбери правильный вариант.",
+  "answer": "a",
+  "options": [
+   "Венера",
+   "Юпитер",
+   "Меркурий",
+   "Марс"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq309",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сколько будет 7 + 8?\na) 16\nb) 14\nc) 15\nd) 17\nОтветь буквой.",
+  "answer": "c",
+  "options": [
+   "16",
+   "14",
+   "15",
+   "17"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq310",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Чему равно 12 - 5?\na) 6\nb) 8\nc) 5\nd) 7\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "6",
+   "8",
+   "5",
+   "7"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq311",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сколько будет 6 × 4?\na) 24\nb) 22\nc) 26\nd) 28",
+  "answer": "a",
+  "options": [
+   "24",
+   "22",
+   "26",
+   "28"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq312",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Чему равно 36 ÷ 6?\na) 7\nb) 5\nc) 8\nd) 6\nОтветь буквой.",
+  "answer": "d",
+  "options": [
+   "7",
+   "5",
+   "8",
+   "6"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq313",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сколько сантиметров в одном метре?\na) 100\nb) 10\nc) 1000\nd) 50\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "100",
+   "10",
+   "1000",
+   "50"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq314",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сколько граммов в одном килограмме?\na) 1000\nb) 500\nc) 100\nd) 10",
+  "answer": "a",
+  "options": [
+   "1000",
+   "500",
+   "100",
+   "10"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq315",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Чему равна сумма 9 и 6?\na) 15\nb) 14\nc) 13\nd) 16",
+  "answer": "a",
+  "options": [
+   "15",
+   "14",
+   "13",
+   "16"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq316",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сколько минут в одном часе?\na) 120\nb) 60\nc) 30\nd) 100",
+  "answer": "b",
+  "options": [
+   "120",
+   "60",
+   "30",
+   "100"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq317",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Чему равно 20 - 8?\na) 11\nb) 12\nc) 13\nd) 10\nВыбери правильный вариант.",
+  "answer": "b",
+  "options": [
+   "11",
+   "12",
+   "13",
+   "10"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq318",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сколько миллиметров в одном сантиметре?\na) 1\nb) 5\nc) 100\nd) 10\nОтветь буквой.",
+  "answer": "d",
+  "options": [
+   "1",
+   "5",
+   "100",
+   "10"
+  ],
+  "subj": "simple arithmetic and units"
+ },
+ {
+  "id": "mcq319",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quelle est la planète la plus proche du Soleil ?\na) Vénus\nb) Terre\nc) Mars\nd) Mercure",
+  "answer": "d",
+  "options": [
+   "Vénus",
+   "Terre",
+   "Mars",
+   "Mercure"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq320",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel est le nom de notre galaxie ?\na) Andromède\nb) Le Sombrero\nc) Le Triangle\nd) La Voie lactée\nRéponds par une lettre.",
+  "answer": "d",
+  "options": [
+   "Andromède",
+   "Le Sombrero",
+   "Le Triangle",
+   "La Voie lactée"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq321",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel est le plus grand satellite naturel de la planète Mars ?\na) Europe\nb) Titan\nc) Phobos\nd) Ganymède",
+  "answer": "c",
+  "options": [
+   "Europe",
+   "Titan",
+   "Phobos",
+   "Ganymède"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq322",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel phénomène se produit quand la Lune passe entre la Terre et le Soleil ?\na) Une éclipse lunaire\nb) Une éclipse solaire\nc) Une pluie de météores\nd) Une marée noire",
+  "answer": "b",
+  "options": [
+   "Une éclipse lunaire",
+   "Une éclipse solaire",
+   "Une pluie de météores",
+   "Une marée noire"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq323",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quelle planète est connue pour ses anneaux spectaculaires ?\na) Jupiter\nb) Uranus\nc) Saturne\nd) Neptune\nRéponds par une lettre.",
+  "answer": "c",
+  "options": [
+   "Jupiter",
+   "Uranus",
+   "Saturne",
+   "Neptune"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq324",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel est l'ordre correct des planètes à partir du Soleil ?\na) Terre, Mars, Vénus, Mercure\nb) Vénus, Mercure, Terre, Mars\nc) Mars, Terre, Vénus, Mercure\nd) Mercure, Vénus, Terre, Mars\nChoisis la bonne réponse.",
+  "answer": "d",
+  "options": [
+   "Terre, Mars, Vénus, Mercure",
+   "Vénus, Mercure, Terre, Mars",
+   "Mars, Terre, Vénus, Mercure",
+   "Mercure, Vénus, Terre, Mars"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq325",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Qu'est-ce qu'une étoile filante ?\na) Une étoile qui tombe\nb) Une comète qui s'approche de la Terre\nc) Un météoroïde qui brûle dans l'atmosphère\nd) Un satellite artificiel en panne\nChoisis la bonne réponse.",
+  "answer": "c",
+  "options": [
+   "Une étoile qui tombe",
+   "Une comète qui s'approche de la Terre",
+   "Un météoroïde qui brûle dans l'atmosphère",
+   "Un satellite artificiel en panne"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq326",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quelle est la couleur apparente du Soleil vu de l'espace ?\na) Orange\nb) Jaune\nc) Rouge\nd) Blanche\nRéponds par une lettre.",
+  "answer": "d",
+  "options": [
+   "Orange",
+   "Jaune",
+   "Rouge",
+   "Blanche"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq327",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel est le nom de la première mission habitée à avoir posé un homme sur la Lune ?\na) Gemini 4\nb) Soyouz 1\nc) Apollo 13\nd) Apollo 11\nChoisis la bonne réponse.",
+  "answer": "d",
+  "options": [
+   "Gemini 4",
+   "Soyouz 1",
+   "Apollo 13",
+   "Apollo 11"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq328",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quelle planète possède la plus grande température de surface moyenne ?\na) Mercure\nb) Mars\nc) Vénus\nd) Jupiter",
+  "answer": "c",
+  "options": [
+   "Mercure",
+   "Mars",
+   "Vénus",
+   "Jupiter"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq329",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что из перечисленного является основным фактором производства?\na) Труд\nb) Прибыль\nc) Акции\nd) Деньги",
+  "answer": "a",
+  "options": [
+   "Труд",
+   "Прибыль",
+   "Акции",
+   "Деньги"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq330",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой тип экономики основан на обычаях и традициях?\na) Командная\nb) Традиционная\nc) Рыночная\nd) Смешанная\nВыбери правильный вариант.",
+  "answer": "b",
+  "options": [
+   "Командная",
+   "Традиционная",
+   "Рыночная",
+   "Смешанная"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq331",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что такое спрос в экономике?\na) Желание и возможность купить товар\nb) Количество товара на складе\nc) Предложение производителей\nd) Цена товара на рынке\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "Желание и возможность купить товар",
+   "Количество товара на складе",
+   "Предложение производителей",
+   "Цена товара на рынке"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq332",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой из перечисленных факторов влияет на предложение?\na) Предпочтения покупателей\nb) Мода на товар\nc) Издержки производства\nd) Доходы потребителей\nОтветь буквой.",
+  "answer": "c",
+  "options": [
+   "Предпочтения покупателей",
+   "Мода на товар",
+   "Издержки производства",
+   "Доходы потребителей"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq333",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что является главной целью любого коммерческого предприятия?\na) Получение прибыли\nb) Удовлетворение всех потребностей\nc) Благотворительность\nd) Увеличение налогов\nВыбери правильный вариант.",
+  "answer": "a",
+  "options": [
+   "Получение прибыли",
+   "Удовлетворение всех потребностей",
+   "Благотворительность",
+   "Увеличение налогов"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq334",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что такое инфляция?\na) Увеличение производства\nb) Рост общего уровня цен\nc) Снижение безработицы\nd) Рост курса валюты\nОтветь буквой.",
+  "answer": "b",
+  "options": [
+   "Увеличение производства",
+   "Рост общего уровня цен",
+   "Снижение безработицы",
+   "Рост курса валюты"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq335",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой тип рынка характеризуется множеством продавцов и однородным товаром?\na) Монопсония\nb) Олигополия\nc) Монополия\nd) Совершенная конкуренция\nВыбери правильный вариант.",
+  "answer": "d",
+  "options": [
+   "Монопсония",
+   "Олигополия",
+   "Монополия",
+   "Совершенная конкуренция"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq336",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что такое валовой внутренний продукт (ВВП)?\na) Суммарная стоимость всех конечных товаров и услуг, произведённых в стране\nb) Сумма налогов в бюджете\nc) Общая сумма денег в обращении\nd) Стоимость всех акций на бирже",
+  "answer": "a",
+  "options": [
+   "Суммарная стоимость всех конечных товаров и услуг, произведённых в стране",
+   "Сумма налогов в бюджете",
+   "Общая сумма денег в обращении",
+   "Стоимость всех акций на бирже"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq337",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какая функция денег проявляется при покупке товара в магазине?\na) Средство обращения\nb) Мера стоимости\nc) Средство накопления\nd) Мировые деньги\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "Средство обращения",
+   "Мера стоимости",
+   "Средство накопления",
+   "Мировые деньги"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq338",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что такое государственный бюджет?\na) Смета доходов и расходов государства на год\nb) Денежные резервы центрального банка\nc) Список всех налогов в стране\nd) Кредиты, взятые правительством у МВФ",
+  "answer": "a",
+  "options": [
+   "Смета доходов и расходов государства на год",
+   "Денежные резервы центрального банка",
+   "Список всех налогов в стране",
+   "Кредиты, взятые правительством у МВФ"
+  ],
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "mcq339",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой органоид клетки отвечает за синтез белка?\na) Митохондрия\nb) Аппарат Гольджи\nc) Рибосома\nd) Лизосома\nОтветь буквой.",
+  "answer": "c",
+  "options": [
+   "Митохондрия",
+   "Аппарат Гольджи",
+   "Рибосома",
+   "Лизосома"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq340",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой процесс происходит в хлоропластах растений?\na) Фотосинтез\nb) Дыхание\nc) Брожение\nd) Транспирация\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "Фотосинтез",
+   "Дыхание",
+   "Брожение",
+   "Транспирация"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq341",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что является единицей наследственности?\na) Ген\nb) Клетка\nc) Белок\nd) Хромосома\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "Ген",
+   "Клетка",
+   "Белок",
+   "Хромосома"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq342",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой тип крови является универсальным донором?\na) III (B)\nb) I (0)\nc) IV (AB)\nd) II (A)\nВыбери правильный вариант.",
+  "answer": "b",
+  "options": [
+   "III (B)",
+   "I (0)",
+   "IV (AB)",
+   "II (A)"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq343",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какое животное относится к земноводным?\na) Тритон\nb) Лягушка\nc) Ящерица\nd) Крокодил",
+  "answer": "b",
+  "options": [
+   "Тритон",
+   "Лягушка",
+   "Ящерица",
+   "Крокодил"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq344",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой витамин синтезируется в коже под действием солнечного света?\na) Витамин K\nb) Витамин A\nc) Витамин D\nd) Витамин C\nОтветь буквой.",
+  "answer": "c",
+  "options": [
+   "Витамин K",
+   "Витамин A",
+   "Витамин D",
+   "Витамин C"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq345",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой процесс называется делением клетки с образованием двух одинаковых дочерних клеток?\na) Мейоз\nb) Шизогония\nc) Митоз\nd) Амитоз\nВыбери правильный вариант.",
+  "answer": "c",
+  "options": [
+   "Мейоз",
+   "Шизогония",
+   "Митоз",
+   "Амитоз"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq346",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой орган человека отвечает за фильтрацию крови и образование мочи?\na) Печень\nb) Почка\nc) Желудок\nd) Селезенка\nВыбери правильный вариант.",
+  "answer": "b",
+  "options": [
+   "Печень",
+   "Почка",
+   "Желудок",
+   "Селезенка"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq347",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой тип плода у помидора?\na) Костянка\nb) Яблоко\nc) Ягода\nd) Стручок\nВыбери правильный вариант.",
+  "answer": "c",
+  "options": [
+   "Костянка",
+   "Яблоко",
+   "Ягода",
+   "Стручок"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq348",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называются микроорганизмы, которые вызывают болезни?\na) Сапрофиты\nb) Автотрофы\nc) Симбионты\nd) Патогены",
+  "answer": "d",
+  "options": [
+   "Сапрофиты",
+   "Автотрофы",
+   "Симбионты",
+   "Патогены"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq349",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quelle planète est connue comme la planète rouge ?\na) Saturne\nb) Vénus\nc) Mars\nd) Jupiter\nChoisis la bonne réponse.",
+  "answer": "c",
+  "options": [
+   "Saturne",
+   "Vénus",
+   "Mars",
+   "Jupiter"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq350",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel est le nom de la galaxie dans laquelle se trouve notre Système solaire ?\na) Andromède\nb) La Voie lactée\nc) Sombrero\nd) Tourbillon\nRéponds par une lettre.",
+  "answer": "b",
+  "options": [
+   "Andromède",
+   "La Voie lactée",
+   "Sombrero",
+   "Tourbillon"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq351",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel est le plus grand satellite naturel de la Terre ?\na) Europe\nb) La Lune\nc) Titan\nd) Phobos\nChoisis la bonne réponse.",
+  "answer": "b",
+  "options": [
+   "Europe",
+   "La Lune",
+   "Titan",
+   "Phobos"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq352",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Combien de planètes composent le Système solaire (depuis 2006) ?\na) 10\nb) 7\nc) 9\nd) 8",
+  "answer": "d",
+  "options": [
+   "10",
+   "7",
+   "9",
+   "8"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq353",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quelle étoile est au centre du Système solaire ?\na) Proxima Centauri\nb) Sirius\nc) Le Soleil\nd) Alpha Centauri",
+  "answer": "c",
+  "options": [
+   "Proxima Centauri",
+   "Sirius",
+   "Le Soleil",
+   "Alpha Centauri"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq354",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel phénomène astronomique se produit quand la Lune passe entre la Terre et le Soleil ?\na) Un alignement planétaire\nb) Une éclipse lunaire\nc) Une éclipse solaire\nd) Une pluie de météores\nChoisis la bonne réponse.",
+  "answer": "c",
+  "options": [
+   "Un alignement planétaire",
+   "Une éclipse lunaire",
+   "Une éclipse solaire",
+   "Une pluie de météores"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq355",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quelle est la planète la plus proche du Soleil ?\na) Vénus\nb) Mercure\nc) Terre\nd) Mars\nChoisis la bonne réponse.",
+  "answer": "b",
+  "options": [
+   "Vénus",
+   "Mercure",
+   "Terre",
+   "Mars"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq356",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel objet céleste est une boule de glace et de poussière qui développe une queue près du Soleil ?\na) Une étoile filante\nb) Une comète\nc) Un astéroïde\nd) Un météore\nChoisis la bonne réponse.",
+  "answer": "b",
+  "options": [
+   "Une étoile filante",
+   "Une comète",
+   "Un astéroïde",
+   "Un météore"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq357",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quelle planète possède les anneaux les plus spectaculaires et visibles ?\na) Neptune\nb) Saturne\nc) Uranus\nd) Jupiter\nRéponds par une lettre.",
+  "answer": "b",
+  "options": [
+   "Neptune",
+   "Saturne",
+   "Uranus",
+   "Jupiter"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq358",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel est le nom du phénomène qui provoque le déplacement des marées sur Terre ?\na) L'attraction gravitationnelle de la Lune\nb) L'effet de serre\nc) Le vent solaire\nd) La rotation de Mars\nChoisis la bonne réponse.",
+  "answer": "a",
+  "options": [
+   "L'attraction gravitationnelle de la Lune",
+   "L'effet de serre",
+   "Le vent solaire",
+   "La rotation de Mars"
+  ],
+  "subj": "astronomy"
+ },
+ {
+  "id": "mcq359",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which ancient civilization built the pyramids at Giza?\na) Egyptians\nb) Romans\nc) Greeks\nd) Persians\nAnswer with a letter.",
+  "answer": "a",
+  "options": [
+   "Egyptians",
+   "Romans",
+   "Greeks",
+   "Persians"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq360",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "Who was the first emperor of China, known for unifying the country?\na) Wu Zetian\nb) Kublai Khan\nc) Qin Shi Huang\nd) Liu Bang\nAnswer with a letter.",
+  "answer": "c",
+  "options": [
+   "Wu Zetian",
+   "Kublai Khan",
+   "Qin Shi Huang",
+   "Liu Bang"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq361",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "The fall of which empire in 1453 is often linked to the end of the Middle Ages?\na) Byzantine Empire\nb) Mongol Empire\nc) Ottoman Empire\nd) Holy Roman Empire",
+  "answer": "a",
+  "options": [
+   "Byzantine Empire",
+   "Mongol Empire",
+   "Ottoman Empire",
+   "Holy Roman Empire"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq362",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "Which explorer is credited with leading the first expedition to circumnavigate the globe?\na) Christopher Columbus\nb) James Cook\nc) Vasco da Gama\nd) Ferdinand Magellan",
+  "answer": "d",
+  "options": [
+   "Christopher Columbus",
+   "James Cook",
+   "Vasco da Gama",
+   "Ferdinand Magellan"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq363",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "The American Declaration of Independence was adopted in which year?\na) 1492\nb) 1789\nc) 1776\nd) 1812",
+  "answer": "c",
+  "options": [
+   "1492",
+   "1789",
+   "1776",
+   "1812"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq364",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "The French Revolution began in which year?\na) 1799\nb) 1789\nc) 1776\nd) 1804",
+  "answer": "b",
+  "options": [
+   "1799",
+   "1789",
+   "1776",
+   "1804"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq365",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which country was the primary colonizer of Brazil in the 16th century?\na) Spain\nb) France\nc) Portugal\nd) Netherlands\nAnswer with a letter.",
+  "answer": "c",
+  "options": [
+   "Spain",
+   "France",
+   "Portugal",
+   "Netherlands"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq366",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "Who was the Soviet leader during the Cuban Missile Crisis in 1962?\na) Leonid Brezhnev\nb) Nikita Khrushchev\nc) Mikhail Gorbachev\nd) Joseph Stalin",
+  "answer": "b",
+  "options": [
+   "Leonid Brezhnev",
+   "Nikita Khrushchev",
+   "Mikhail Gorbachev",
+   "Joseph Stalin"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq367",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "The Berlin Wall fell in which year?\na) 1979\nb) 1989\nc) 1991\nd) 1985",
+  "answer": "b",
+  "options": [
+   "1979",
+   "1989",
+   "1991",
+   "1985"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq368",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "Which ancient city was destroyed by the eruption of Mount Vesuvius in 79 AD?\na) Pompeii\nb) Athens\nc) Rome\nd) Carthage\nAnswer with a letter.",
+  "answer": "a",
+  "options": [
+   "Pompeii",
+   "Athens",
+   "Rome",
+   "Carthage"
+  ],
+  "subj": "world history"
+ },
+ {
+  "id": "mcq369",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Who wrote 'Pride and Prejudice'?\na) Charlotte Brontë\nb) Emily Brontë\nc) Jane Austen\nd) Mary Shelley\nAnswer with a letter.",
+  "answer": "c",
+  "options": [
+   "Charlotte Brontë",
+   "Emily Brontë",
+   "Jane Austen",
+   "Mary Shelley"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq370",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "In 'Romeo and Juliet', what is Romeo's last name?\na) Capulet\nb) Benvolio\nc) Escalus\nd) Montague\nChoose the correct option.",
+  "answer": "d",
+  "options": [
+   "Capulet",
+   "Benvolio",
+   "Escalus",
+   "Montague"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq371",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which novel begins with the line 'Call me Ishmael'?\na) Moby-Dick\nb) Robinson Crusoe\nc) The Old Man and the Sea\nd) Treasure Island\nChoose the correct option.",
+  "answer": "a",
+  "options": [
+   "Moby-Dick",
+   "Robinson Crusoe",
+   "The Old Man and the Sea",
+   "Treasure Island"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq372",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "Who is the author of '1984'?\na) H.G. Wells\nb) Aldous Huxley\nc) Ray Bradbury\nd) George Orwell",
+  "answer": "d",
+  "options": [
+   "H.G. Wells",
+   "Aldous Huxley",
+   "Ray Bradbury",
+   "George Orwell"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq373",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which character is a detective in the stories by Arthur Conan Doyle?\na) Hercule Poirot\nb) Sam Spade\nc) Sherlock Holmes\nd) Miss Marple\nAnswer with a letter.",
+  "answer": "c",
+  "options": [
+   "Hercule Poirot",
+   "Sam Spade",
+   "Sherlock Holmes",
+   "Miss Marple"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq374",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "In 'The Great Gatsby', who is the narrator?\na) Nick Carraway\nb) Tom Buchanan\nc) Jay Gatsby\nd) Daisy Buchanan\nAnswer with a letter.",
+  "answer": "a",
+  "options": [
+   "Nick Carraway",
+   "Tom Buchanan",
+   "Jay Gatsby",
+   "Daisy Buchanan"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq375",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which book features the character Atticus Finch?\na) Of Mice and Men\nb) The Catcher in the Rye\nc) To Kill a Mockingbird\nd) Lord of the Flies\nAnswer with a letter.",
+  "answer": "c",
+  "options": [
+   "Of Mice and Men",
+   "The Catcher in the Rye",
+   "To Kill a Mockingbird",
+   "Lord of the Flies"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq376",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "Who wrote the 'Harry Potter' series?\na) J.R.R. Tolkien\nb) J.K. Rowling\nc) Suzanne Collins\nd) C.S. Lewis",
+  "answer": "b",
+  "options": [
+   "J.R.R. Tolkien",
+   "J.K. Rowling",
+   "Suzanne Collins",
+   "C.S. Lewis"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq377",
+  "bench": "mcq",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which novel is set in the future and features a 'thought police'?\na) The Handmaid's Tale\nb) Fahrenheit 451\nc) 1984\nd) Brave New World\nChoose the correct option.",
+  "answer": "c",
+  "options": [
+   "The Handmaid's Tale",
+   "Fahrenheit 451",
+   "1984",
+   "Brave New World"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq378",
+  "bench": "mcq",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the setting of 'The Hobbit'?\na) Westeros\nb) Middle-earth\nc) Narnia\nd) Hogwarts\nAnswer with a letter.",
+  "answer": "b",
+  "options": [
+   "Westeros",
+   "Middle-earth",
+   "Narnia",
+   "Hogwarts"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq379",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто написал роман «Война и мир»?\na) Лев Толстой\nb) Антон Чехов\nc) Фёдор Достоевский\nd) Иван Тургенев\nВыбери правильный вариант.",
+  "answer": "a",
+  "options": [
+   "Лев Толстой",
+   "Антон Чехов",
+   "Фёдор Достоевский",
+   "Иван Тургенев"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq380",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "В каком произведении главный герой — Евгений Онегин?\na) «Евгений Онегин»\nb) «Отцы и дети»\nc) «Герой нашего времени»\nd) «Обломов»\nВыбери правильный вариант.",
+  "answer": "a",
+  "options": [
+   "«Евгений Онегин»",
+   "«Отцы и дети»",
+   "«Герой нашего времени»",
+   "«Обломов»"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq381",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какое стихотворение написано Михаилом Лермонтовым?\na) «Бородино»\nb) «Зимний вечер»\nc) «Узник»\nd) «Я вас любил»\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "«Бородино»",
+   "«Зимний вечер»",
+   "«Узник»",
+   "«Я вас любил»"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq382",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой автор написал «Преступление и наказание»?\na) Николай Гоголь\nb) Иван Бунин\nc) Лев Толстой\nd) Фёдор Достоевский\nОтветь буквой.",
+  "answer": "d",
+  "options": [
+   "Николай Гоголь",
+   "Иван Бунин",
+   "Лев Толстой",
+   "Фёдор Достоевский"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq383",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "В каком романе действие происходит во время войны 1812 года?\na) «Анна Каренина»\nb) «Дворянское гнездо»\nc) «Война и мир»\nd) «Тихий Дон»\nВыбери правильный вариант.",
+  "answer": "c",
+  "options": [
+   "«Анна Каренина»",
+   "«Дворянское гнездо»",
+   "«Война и мир»",
+   "«Тихий Дон»"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq384",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто является автором комедии «Ревизор»?\na) Денис Фонвизин\nb) Александр Грибоедов\nc) Александр Островский\nd) Николай Гоголь\nОтветь буквой.",
+  "answer": "d",
+  "options": [
+   "Денис Фонвизин",
+   "Александр Грибоедов",
+   "Александр Островский",
+   "Николай Гоголь"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq385",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой роман написан Иваном Тургеневым?\na) «Отцы и дети»\nb) «Идиот»\nc) «Обрыв»\nd) «Мёртвые души»",
+  "answer": "a",
+  "options": [
+   "«Отцы и дети»",
+   "«Идиот»",
+   "«Обрыв»",
+   "«Мёртвые души»"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq386",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто написал поэму «Мёртвые души»?\na) Александр Пушкин\nb) Николай Гоголь\nc) Афанасий Фет\nd) Михаил Лермонтов",
+  "answer": "b",
+  "options": [
+   "Александр Пушкин",
+   "Николай Гоголь",
+   "Афанасий Фет",
+   "Михаил Лермонтов"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq387",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой роман принадлежит перу Ивана Гончарова?\na) «Обломов»\nb) «Накануне»\nc) «Бесы»\nd) «Рудин»\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "«Обломов»",
+   "«Накануне»",
+   "«Бесы»",
+   "«Рудин»"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq388",
+  "bench": "mcq",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто написал рассказ «Леди Макбет Мценского уезда»?\na) Николай Лесков\nb) Иван Бунин\nc) Максим Горький\nd) Антон Чехов\nОтветь буквой.",
+  "answer": "a",
+  "options": [
+   "Николай Лесков",
+   "Иван Бунин",
+   "Максим Горький",
+   "Антон Чехов"
+  ],
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "mcq389",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel est le rôle principal des mitochondries dans une cellule ?\na) Stockage de l'eau\nb) Digestion cellulaire\nc) Produire de l'énergie\nd) Synthèse des protéines\nChoisis la bonne réponse.",
+  "answer": "c",
+  "options": [
+   "Stockage de l'eau",
+   "Digestion cellulaire",
+   "Produire de l'énergie",
+   "Synthèse des protéines"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq390",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quelle molécule est le support de l'information génétique chez les eucaryotes ?\na) Glucose\nb) ADN\nc) ARN messager\nd) ATP",
+  "answer": "b",
+  "options": [
+   "Glucose",
+   "ADN",
+   "ARN messager",
+   "ATP"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq391",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel organite est impliqué dans la photosynthèse chez les plantes ?\na) Chloroplaste\nb) Mitochondrie\nc) Lysosome\nd) Ribosome",
+  "answer": "a",
+  "options": [
+   "Chloroplaste",
+   "Mitochondrie",
+   "Lysosome",
+   "Ribosome"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq392",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel est le processus de division cellulaire qui produit des gamètes ?\na) Mitochondrie\nb) Méiose\nc) Fusion\nd) Mitose\nRéponds par une lettre.",
+  "answer": "b",
+  "options": [
+   "Mitochondrie",
+   "Méiose",
+   "Fusion",
+   "Mitose"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq393",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel type de tissu végétal transporte l'eau des racines vers les feuilles ?\na) Méristème\nb) Phloème\nc) Xylème\nd) Épiderme\nChoisis la bonne réponse.",
+  "answer": "c",
+  "options": [
+   "Méristème",
+   "Phloème",
+   "Xylème",
+   "Épiderme"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq394",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quelle est la principale source d'énergie pour les êtres vivants sur Terre ?\na) L'eau\nb) Le Soleil\nc) Le vent\nd) Le sol\nRéponds par une lettre.",
+  "answer": "b",
+  "options": [
+   "L'eau",
+   "Le Soleil",
+   "Le vent",
+   "Le sol"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq395",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quelle molécule est un sucre simple (monosaccharide) ?\na) Cellulose\nb) Saccharose\nc) Glucose\nd) Amidon",
+  "answer": "c",
+  "options": [
+   "Cellulose",
+   "Saccharose",
+   "Glucose",
+   "Amidon"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq396",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel est le rôle de l'hémoglobine dans le sang ?\na) Combattre les infections\nb) Transporter l'oxygène\nc) Transporter le glucose\nd) Digérer les aliments\nChoisis la bonne réponse.",
+  "answer": "b",
+  "options": [
+   "Combattre les infections",
+   "Transporter l'oxygène",
+   "Transporter le glucose",
+   "Digérer les aliments"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq397",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel est le phénomène par lequel une plante se tourne vers la lumière ?\na) Géotropisme\nb) Hydrotropisme\nc) Thigmotropisme\nd) Phototropisme\nChoisis la bonne réponse.",
+  "answer": "d",
+  "options": [
+   "Géotropisme",
+   "Hydrotropisme",
+   "Thigmotropisme",
+   "Phototropisme"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq398",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel est le principal organe excréteur chez l'être humain ?\na) Le pancréas\nb) Le foie\nc) Le poumon\nd) Le rein",
+  "answer": "d",
+  "options": [
+   "Le pancréas",
+   "Le foie",
+   "Le poumon",
+   "Le rein"
+  ],
+  "subj": "biology"
+ },
+ {
+  "id": "mcq399",
+  "bench": "mcq",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel compositeur a écrit 'La Flûte enchantée' ?\na) Mozart\nb) Beethoven\nc) Bach\nd) Chopin\nChoisis la bonne réponse.",
+  "answer": "a",
+  "options": [
+   "Mozart",
+   "Beethoven",
+   "Bach",
+   "Chopin"
+  ],
+  "subj": "general culture (music, art)"
+ }
+]

@@ -1,0 +1,422 @@
+[
+ {
+  "id": "essay0",
+  "bench": "essay",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши, пожалуйста, небольшое сочинение о том, какая книга изменила твоё отношение к жизни."
+ },
+ {
+  "id": "essay1",
+  "bench": "essay",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Составь эссе из трёх абзацев о том, как природа влияет на настроение человека."
+ },
+ {
+  "id": "essay2",
+  "bench": "essay",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Опиши в коротком сочинении, почему семья — это главная опора в жизни."
+ },
+ {
+  "id": "essay3",
+  "bench": "essay",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши эссе примерно на 150 слов о том, как технологии изменили наше общение."
+ },
+ {
+  "id": "essay4",
+  "bench": "essay",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи в сочинении о самом запоминающемся дне твоего лета."
+ },
+ {
+  "id": "essay5",
+  "bench": "essay",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Создай короткое эссе на тему «Что значит настоящая дружба?»"
+ },
+ {
+  "id": "essay6",
+  "bench": "essay",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши сочинение из трёх абзацев о профессии, которую ты считаешь самой важной."
+ },
+ {
+  "id": "essay7",
+  "bench": "essay",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Представь, что ты готовишь эссе о любимом празднике — что бы ты написал?"
+ },
+ {
+  "id": "essay8",
+  "bench": "essay",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Вырази своё мнение в сочинении: стоит ли школьникам пользоваться интернетом на уроках?"
+ },
+ {
+  "id": "essay9",
+  "bench": "essay",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши небольшое эссе о том, почему чтение книг важно в цифровую эпоху."
+ },
+ {
+  "id": "essay10",
+  "bench": "essay",
+  "lang": "en",
+  "think": false,
+  "prompt": "Could you write a short essay about a book that changed the way you see the world?"
+ },
+ {
+  "id": "essay11",
+  "bench": "essay",
+  "lang": "en",
+  "think": true,
+  "prompt": "Please compose a 150-word composition on the beauty of nature in autumn."
+ },
+ {
+  "id": "essay12",
+  "bench": "essay",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a 3-paragraph essay describing the role your family plays in your daily life."
+ },
+ {
+  "id": "essay13",
+  "bench": "essay",
+  "lang": "en",
+  "think": true,
+  "prompt": "Can you draft a brief essay about how technology has affected your study habits?"
+ },
+ {
+  "id": "essay14",
+  "bench": "essay",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a short essay (about 100 words) on your most memorable day from last summer."
+ },
+ {
+  "id": "essay15",
+  "bench": "essay",
+  "lang": "en",
+  "think": true,
+  "prompt": "Please write a 3-paragraph school composition on what true friendship means to you."
+ },
+ {
+  "id": "essay16",
+  "bench": "essay",
+  "lang": "en",
+  "think": false,
+  "prompt": "Could you write an essay of about 200 words explaining why you admire a particular profession, like a teacher or a nurse?"
+ },
+ {
+  "id": "essay17",
+  "bench": "essay",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a short essay describing how you celebrate a favorite holiday with your loved ones."
+ },
+ {
+  "id": "essay18",
+  "bench": "essay",
+  "lang": "en",
+  "think": false,
+  "prompt": "Compose a 150-word opinion essay on whether schools should ban smartphones during class."
+ },
+ {
+  "id": "essay19",
+  "bench": "essay",
+  "lang": "en",
+  "think": true,
+  "prompt": "Please write a 3-paragraph essay arguing whether books or online articles are more valuable for learning."
+ },
+ {
+  "id": "essay20",
+  "bench": "essay",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Rédige un petit essai sur le livre qui a le plus marqué ton enfance."
+ },
+ {
+  "id": "essay21",
+  "bench": "essay",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Compose une rédaction d'environ 150 mots décrivant un paysage naturel que tu aimes particulièrement."
+ },
+ {
+  "id": "essay22",
+  "bench": "essay",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un court texte de trois paragraphes sur le rôle de la famille dans ta vie quotidienne."
+ },
+ {
+  "id": "essay23",
+  "bench": "essay",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Produis un essai argumenté sur les avantages et les inconvénients des technologies modernes."
+ },
+ {
+  "id": "essay24",
+  "bench": "essay",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Raconte en une composition d'environ 200 mots une journée mémorable que tu as vécue."
+ },
+ {
+  "id": "essay25",
+  "bench": "essay",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Fais un devoir écrit sur ce que l'amitié signifie pour toi, en deux ou trois paragraphes."
+ },
+ {
+  "id": "essay26",
+  "bench": "essay",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Rédige un bref essai sur le métier que tu rêverais d'exercer et pourquoi."
+ },
+ {
+  "id": "essay27",
+  "bench": "essay",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris une rédaction de 150 mots sur la façon dont tu passes une fête traditionnelle dans ton pays."
+ },
+ {
+  "id": "essay28",
+  "bench": "essay",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Donne ton avis dans un court essai : faut-il préférer les livres papier ou les livres numériques ?"
+ },
+ {
+  "id": "essay29",
+  "bench": "essay",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Compose un texte de trois paragraphes sur un souvenir de vacances qui t'a transformé."
+ },
+ {
+  "id": "essay30",
+  "bench": "essay",
+  "lang": "en",
+  "think": false,
+  "prompt": "Could you write a short essay about the most influential book you've ever read and why it changed your perspective?"
+ },
+ {
+  "id": "essay31",
+  "bench": "essay",
+  "lang": "en",
+  "think": true,
+  "prompt": "Please compose a 3-paragraph composition on how spending time in nature affects your mental well-being."
+ },
+ {
+  "id": "essay32",
+  "bench": "essay",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a descriptive essay about a family tradition that you value deeply, keeping it to about 150 words."
+ },
+ {
+  "id": "essay33",
+  "bench": "essay",
+  "lang": "en",
+  "think": true,
+  "prompt": "Can you draft an essay arguing whether technology brings people closer together or drives them apart, in about 200 words?"
+ },
+ {
+  "id": "essay34",
+  "bench": "essay",
+  "lang": "en",
+  "think": false,
+  "prompt": "I need a short essay recounting a memorable day from your childhood that you'll never forget."
+ },
+ {
+  "id": "essay35",
+  "bench": "essay",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a 3-paragraph school composition explaining what makes a true friend, using specific examples."
+ },
+ {
+  "id": "essay36",
+  "bench": "essay",
+  "lang": "en",
+  "think": false,
+  "prompt": "Could you prepare an essay about a profession you admire and the qualities it requires, around 180 words?"
+ },
+ {
+  "id": "essay37",
+  "bench": "essay",
+  "lang": "en",
+  "think": true,
+  "prompt": "Please write a brief essay describing your favorite holiday and the emotions it evokes each year."
+ },
+ {
+  "id": "essay38",
+  "bench": "essay",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши небольшое сочинение о том, какая книга изменила твоё отношение к жизни."
+ },
+ {
+  "id": "essay39",
+  "bench": "essay",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Пожалуйста, создай эссе на тему «Осень в моём городе» объёмом около 150 слов."
+ },
+ {
+  "id": "essay40",
+  "bench": "essay",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Расскажи в сочинении из трёх абзацев, почему семья — это главная опора для человека."
+ },
+ {
+  "id": "essay41",
+  "bench": "essay",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши короткий текст о том, как технологии влияют на наше общение с друзьями."
+ },
+ {
+  "id": "essay42",
+  "bench": "essay",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Составь школьное сочинение о самом запоминающемся дне в твоей жизни, примерно на полстраницы."
+ },
+ {
+  "id": "essay43",
+  "bench": "essay",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Опиши в эссе, каким должен быть настоящий друг, используя примеры из личного опыта."
+ },
+ {
+  "id": "essay44",
+  "bench": "essay",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Попрошу тебя написать небольшое сочинение о профессии врача и её важности для общества."
+ },
+ {
+  "id": "essay45",
+  "bench": "essay",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши сочинение из трёх абзацев о том, как ты обычно празднуешь Новый год в кругу семьи."
+ },
+ {
+  "id": "essay46",
+  "bench": "essay",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Создай эссе-рассуждение на тему «Нужно ли читать книги в эпоху интернета?» длиной около 150 слов."
+ },
+ {
+  "id": "essay47",
+  "bench": "essay",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши короткое сочинение о том, что для тебя значит слово «дом», с описанием твоих чувств."
+ },
+ {
+  "id": "essay48",
+  "bench": "essay",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши небольшое сочинение о том, какая книга изменила твоё мировоззрение и почему."
+ },
+ {
+  "id": "essay49",
+  "bench": "essay",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Пожалуйста, составь эссе из трёх абзацев на тему «Осень в моём городе» с описанием природы."
+ },
+ {
+  "id": "essay50",
+  "bench": "essay",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Опиши в коротком сочинении, как твоя семья отмечает какой-нибудь важный праздник."
+ },
+ {
+  "id": "essay51",
+  "bench": "essay",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши эссе примерно на 150 слов о том, как технологии влияют на дружбу между людьми."
+ },
+ {
+  "id": "essay52",
+  "bench": "essay",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Pourriez-vous rédiger une courte dissertation sur l'importance de la lecture dans la vie d'un adolescent ?"
+ },
+ {
+  "id": "essay53",
+  "bench": "essay",
+  "lang": "fr",
+  "think": true,
+  "prompt": "J'aimerais que vous composiez une rédaction d'environ 150 mots décrivant votre relation avec la nature et ses bienfaits."
+ },
+ {
+  "id": "essay54",
+  "bench": "essay",
+  "lang": "fr",
+  "think": false,
+  "prompt": "S'il vous plaît, écrivez un essai en trois paragraphes sur le rôle des membres d'une famille dans la construction de l'identité."
+ },
+ {
+  "id": "essay55",
+  "bench": "essay",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Rédigez un texte de réflexion (une page maximum) sur l'impact des technologies sur notre concentration quotidienne."
+ },
+ {
+  "id": "essay56",
+  "bench": "essay",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Pouvez-vous développer un récit personnel d'environ 200 mots racontant un moment mémorable de votre enfance ?"
+ },
+ {
+  "id": "essay57",
+  "bench": "essay",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Je vous demande de produire un court devoir argumenté sur la valeur de l'amitié sincère dans un monde numérique."
+ },
+ {
+  "id": "essay58",
+  "bench": "essay",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris une composition scolaire (3 paragraphes) présentant le métier qui vous attire le plus et les raisons de ce choix."
+ },
+ {
+  "id": "essay59",
+  "bench": "essay",
+  "lang": "fr",
+  "think": true,
+  "prompt": "S'il vous plaît, rédigez un essai bref (100-120 mots) sur vos vacances idéales, en les décrivant avec précision."
+ }
+]

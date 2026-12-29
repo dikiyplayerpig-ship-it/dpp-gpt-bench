@@ -1,0 +1,562 @@
+[
+ {
+  "id": "pyopen0",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": false,
+  "prompt": "Can you write me a quick Python script that rolls two dice and shows the results as ASCII dice faces in the console?"
+ },
+ {
+  "id": "pyopen1",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": true,
+  "prompt": "I'd like a simple program that prints a multiplication table from 1 to N, where N is input by the user, formatted neatly."
+ },
+ {
+  "id": "pyopen2",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": false,
+  "prompt": "Could you make a console-based ASCII drawing of a triangle, square, and diamond all in one script?"
+ },
+ {
+  "id": "pyopen3",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": true,
+  "prompt": "Please write a Python snippet that simulates rolling a single die 100 times and prints a simple bar chart of the frequencies using characters like #."
+ },
+ {
+  "id": "pyopen4",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": false,
+  "prompt": "I need a small script that takes a number and prints its multiplication table up to 10, but with each row labeled like '2 x 3 = 6'."
+ },
+ {
+  "id": "pyopen5",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": true,
+  "prompt": "Can you create a program that draws a hollow square (only the borders) with a given side length using asterisks in the terminal?"
+ },
+ {
+  "id": "pyopen6",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a Python function that simulates flipping a coin a user-specified number of times and shows the final count of heads and tails."
+ },
+ {
+  "id": "pyopen7",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": true,
+  "prompt": "I want a console program that prints a right-angled triangle of stars whose height is given by the user, but with spaces so it's right-aligned."
+ },
+ {
+  "id": "pyopen8",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": false,
+  "prompt": "Could you give me a script that rolls two dice and prints the total, repeating until the user types 'q', and shows a small ASCII histogram of results?"
+ },
+ {
+  "id": "pyopen9",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": true,
+  "prompt": "Please write a minimal Python program that prints an ASCII pyramid (centered) for a given number of rows, using only spaces and asterisks."
+ },
+ {
+  "id": "pyopen10",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un petit programme qui simule le lancer de deux dés et affiche les résultats ainsi que la somme, en boucle jusqu'à ce que l'utilisateur décide d'arrêter."
+ },
+ {
+  "id": "pyopen11",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Peux-tu me générer un script qui affiche une table de multiplication de 1 à 10 dans la console, avec un format bien aligné ?"
+ },
+ {
+  "id": "pyopen12",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": false,
+  "prompt": "J'aimerais un programme qui dessine un triangle rectangle en étoiles, dont la taille est choisie par l'utilisateur, puis un losange plein."
+ },
+ {
+  "id": "pyopen13",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Pourrais-tu créer un code qui simule 1000 lancers de pièces (pile ou face) et affiche le pourcentage de chaque côté ?"
+ },
+ {
+  "id": "pyopen14",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris une petite fonction qui affiche un sapin de Noël en ASCII avec des étoiles, dont la hauteur est saisie au clavier."
+ },
+ {
+  "id": "pyopen15",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Je voudrais un script qui génère un carré magique de taille n (n pair ou impair) et l'affiche avec des espaces."
+ },
+ {
+  "id": "pyopen16",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Peux-tu faire un programme qui affiche les tables de multiplication de 2 à 5, avec un séparateur entre chaque table ?"
+ },
+ {
+  "id": "pyopen17",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Crée un jeu de devinette où le programme tire un nombre aléatoire entre 1 et 100 et l'utilisateur doit le trouver en un minimum d'essais."
+ },
+ {
+  "id": "pyopen18",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": false,
+  "prompt": "J'aimerais un code qui dessine un damier de taille 8x8 avec des caractères '#' et ' ' en alternance."
+ },
+ {
+  "id": "pyopen19",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un script qui simule le jeu de la roulette simplifié : l'utilisateur mise sur un numéro et le programme tire un numéro, avec affichage du gain ou de la perte."
+ },
+ {
+  "id": "pyopen20",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Peux-tu m'écrire un petit script Python qui calcule la moyenne, la médiane et l'écart-type des notes d'une classe, avec les données en dur dans le code ?"
+ },
+ {
+  "id": "pyopen21",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": true,
+  "prompt": "J'aimerais que tu me crées un programme simple qui additionne les prix d'une liste de courses et affiche le total, en supposant que les articles et leurs prix sont définis dans le code."
+ },
+ {
+  "id": "pyopen22",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Pourrais-tu me faire un mini outil en Python qui compte le nombre de mots, de phrases et de caractères dans un texte court, avec le texte écrit directement dans le script ?"
+ },
+ {
+  "id": "pyopen23",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Tu peux me préparer un code Python qui lit une liste de notes (dans le code), puis affiche la note la plus haute, la plus basse et le nombre d'élèves au-dessus de la moyenne ?"
+ },
+ {
+  "id": "pyopen24",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": false,
+  "prompt": "J'aurais besoin d'un petit programme console qui calcule le montant restant après avoir acheté plusieurs articles, avec les prix et le budget donnés en dur dans le code."
+ },
+ {
+  "id": "pyopen25",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": true,
+  "prompt": "S'il te plaît, écris-moi un script Python qui prend un dictionnaire de fréquences de mots (dans le code) et affiche les 5 mots les plus courants."
+ },
+ {
+  "id": "pyopen26",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Peux-tu me générer un programme qui, à partir d'une liste de notes en dur, affiche la répartition par tranches (par exemple 0-5, 5-10, etc.) sous forme de pourcentages ?"
+ },
+ {
+  "id": "pyopen27",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Je voudrais un code Python simple qui calcule le coût total d'une liste d'achats avec des quantités et des prix unitaires, le tout défini dans le script."
+ },
+ {
+  "id": "pyopen28",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Peux-tu me faire un petit utilitaire qui, à partir d'un texte en dur, affiche le nombre d'occurrences de chaque lettre (en ignorant la casse) ?"
+ },
+ {
+  "id": "pyopen29",
+  "bench": "pyopen",
+  "lang": "fr",
+  "think": true,
+  "prompt": "J'aimerais un script qui prend une liste de notes (dans le code) et affiche si la moyenne est supérieure, égale ou inférieure à 10, avec un message personnalisé."
+ },
+ {
+  "id": "pyopen30",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши простую консольную игру «Угадай число» на Python, чтобы компьютер загадывал число, а пользователь пытался его отгадать с подсказками."
+ },
+ {
+  "id": "pyopen31",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сделай небольшую викторину на Python для терминала, с несколькими вопросами и подсчётом очков."
+ },
+ {
+  "id": "pyopen32",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Помоги создать игру «Камень, ножницы, бумага» в консоли, с выбором пользователя и случайным ходом компьютера."
+ },
+ {
+  "id": "pyopen33",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Нужен код игры «Виселица» на Python, чтобы угадывать слово по буквам, с ограниченным количеством попыток."
+ },
+ {
+  "id": "pyopen34",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши консольное текстовое приключение на Python, где игрок перемещается по локациям и принимает решения."
+ },
+ {
+  "id": "pyopen35",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Создай простенькую игру «Угадай число» с возможностью указать диапазон и количество попыток."
+ },
+ {
+  "id": "pyopen36",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Хочу мини-викторину по истории в консоли, с тремя вариантами ответов и выводом результата."
+ },
+ {
+  "id": "pyopen37",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сделай игру «Камень, ножницы, бумага» с сохранением счёта за несколько раундов."
+ },
+ {
+  "id": "pyopen38",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши «Виселицу» с загаданным словом из списка и с показом текущего состояния."
+ },
+ {
+  "id": "pyopen39",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Придумай и реализуй короткое текстовое приключение в духе квеста, с ветвлением сюжета и концовками."
+ },
+ {
+  "id": "pyopen40",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши простую консольную игру «Угадай число» на Python, чтобы компьютер загадывал число от 1 до 100, а пользователь пытался его угадать с подсказками «больше/меньше»."
+ },
+ {
+  "id": "pyopen41",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Мне нужен код для текстовой викторины на Python — пусть будет 5 вопросов с вариантами ответов и подсчёт очков в конце."
+ },
+ {
+  "id": "pyopen42",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сделай мини-игру «Камень, ножницы, бумага» в консоли на Python, где пользователь играет против компьютера, а после каждого раунда спрашивается, продолжить ли."
+ },
+ {
+  "id": "pyopen43",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Помоги написать игру «Виселица» на Python в консоли: загаданное слово, рисование виселицы из символов и ввод букв по одной."
+ },
+ {
+  "id": "pyopen44",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Создай небольшую текстовую приключенческую игру на Python, где игрок выбирает из нескольких вариантов действий и доходит до разных концовок."
+ },
+ {
+  "id": "pyopen45",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Хочу простую программу-игру «Угадай число» на Python, но с ограниченным числом попыток и возможностью играть снова."
+ },
+ {
+  "id": "pyopen46",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши код для викторины на Python, где вопросы на русском языке, и после ответа показывается правильный ответ с пояснением."
+ },
+ {
+  "id": "pyopen47",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сделай консольную игру «Камень, ножницы, бумага» на Python с подсчётом побед/поражений и выходом по команде stop."
+ },
+ {
+  "id": "pyopen48",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Помоги создать игру «Виселица» на Python, только чтобы слова брались из заранее заданного списка и показывались уже угаданные буквы."
+ },
+ {
+  "id": "pyopen49",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши текст на Python с простым сюжетом и развилками, где игрок вводит числа или слова, чтобы продвигаться по истории."
+ },
+ {
+  "id": "pyopen50",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": false,
+  "prompt": "Could you put together a quick Python script that calculates average, median, and highest/lowest grades for a list of student scores I'll hardcode in the script? Just console output, no fancy stuff."
+ },
+ {
+  "id": "pyopen51",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": true,
+  "prompt": "Hey, can you write a tiny program that takes a shopping list with prices and quantities, then prints the total cost per item and the grand total? Standard lib only, please."
+ },
+ {
+  "id": "pyopen52",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": false,
+  "prompt": "I need a small script that counts how many times each word appears in a given paragraph stored as a string in the code, then shows the top 5 most frequent words. Keep it simple."
+ },
+ {
+  "id": "pyopen53",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": true,
+  "prompt": "Would you mind coding a console app that reads a hardcoded list of student names and their test scores, then prints out a letter grade for each student based on a 90/80/70/60 scale? Just the basics."
+ },
+ {
+  "id": "pyopen54",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": false,
+  "prompt": "Can you create a Python snippet that takes a basket of items with unit prices and quantities, calculates the subtotal, applies a 10% discount if the subtotal is over $50, and prints the final amount? No external packages."
+ },
+ {
+  "id": "pyopen55",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": true,
+  "prompt": "Please write a short program that takes a multi-line string as a variable and outputs the number of characters, words, and lines in it, plus the average word length. Console only."
+ },
+ {
+  "id": "pyopen56",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": false,
+  "prompt": "Could you whip up a script that looks at a dictionary of grades per subject and prints the subject with the highest average and the subject with the lowest average? Hardcode the data in the code."
+ },
+ {
+  "id": "pyopen57",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": true,
+  "prompt": "Need a small helper: given a list of purchase amounts and a list of tax rates (one per item), write a program that prints each item's tax and the total including tax. Standard library, no input prompts—just run and show output."
+ },
+ {
+  "id": "pyopen58",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": false,
+  "prompt": "Can you make a Python program that takes a list of sentences, counts the frequency of each character (ignoring spaces), and prints the top 3 most common letters? Keep it in one file."
+ },
+ {
+  "id": "pyopen59",
+  "bench": "pyopen",
+  "lang": "en",
+  "think": true,
+  "prompt": "I'd like a tiny script that takes a list of product names and their prices, finds the most expensive and cheapest item, and prints them along with the average price. Just hardcoded data and console prints."
+ },
+ {
+  "id": "pyopen60",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Подскажи, как на Python без сторонних библиотек посчитать средний балл по списку оценок и вывести, сколько троек, четвёрок и пятёрок?"
+ },
+ {
+  "id": "pyopen61",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Можешь написать мини-программу для подсчёта общей суммы покупок, если у меня есть словарь с ценами и количеством?"
+ },
+ {
+  "id": "pyopen62",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Хочу набросать скрипт, который считает частоту слов в строке текста — подскажешь, как это сделать покороче с использованием только стандартных модулей?"
+ },
+ {
+  "id": "pyopen63",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Есть список чисел с оценками — нужно вывести статистику: минимум, максимум и среднее. Напиши простой код, чтобы я мог вставить его и запустить."
+ },
+ {
+  "id": "pyopen64",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как посчитать итоговую стоимость корзины, если даны два списка — цены и количество? Напиши пример кода на Python."
+ },
+ {
+  "id": "pyopen65",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сможешь составить программу, которая из заданного текста выводит топ-5 самых часто встречающихся слов и их количество? Только без счётчиков из collections."
+ },
+ {
+  "id": "pyopen66",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Нужен скрипт для обработки списка покупок: есть названия и цены, нужно вывести общую сумму и самое дорогое. Подскажи реализацию."
+ },
+ {
+  "id": "pyopen67",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Помоги написать код, который по списку оценок (например, [4, 5, 3, 5, 2]) считает количество каждой оценки и процент успеваемости. Без всяких библиотек."
+ },
+ {
+  "id": "pyopen68",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Хочу простую утилиту для анализа текста: посчитать количество слов, предложений и среднюю длину слова. Как это сделать в пару десятков строк?"
+ },
+ {
+  "id": "pyopen69",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Подскажи, как сделать так, чтобы программа принимала встроенный список чисел, считала их сумму, среднее и медиану. Напиши готовый пример для консоли."
+ },
+ {
+  "id": "pyopen70",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши, пожалуйста, маленькую программу, которая бросает два кубика и показывает результат в консоли — просто чтобы я мог проверить, как работает random."
+ },
+ {
+  "id": "pyopen71",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Хочу скрипт, который выводит таблицу умножения от 1 до 10 в аккуратном виде, но с выравниванием колонок — помоги, если не сложно."
+ },
+ {
+  "id": "pyopen72",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сделай консольную программку, которая рисует треугольник из звёздочек с заданной высотой — пусть пользователь вводит число."
+ },
+ {
+  "id": "pyopen73",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Нужен простой симулятор броска монеты: пусть он выдаёт 'орёл' или 'решка' 10 раз подряд и считает, сколько выпало каждого."
+ },
+ {
+  "id": "pyopen74",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши код, который рисует в консоли ромб из символов — размер пусть задаётся вводом, а сам ромб должен быть симметричным."
+ },
+ {
+  "id": "pyopen75",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Можешь создать программу, которая генерирует случайное число от 1 до 6 и печатает его вместе с нарисованной гранью кубика из ASCII-символов?"
+ },
+ {
+  "id": "pyopen76",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Помоги написать скрипт для игры в кости: два игрока кидают по три кубика, выводится сумма каждого, и кто больше — тот победитель."
+ },
+ {
+  "id": "pyopen77",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сделай маленькую программу, которая печатает квадрат из символов # со стороной N, но внутри пусто — как рамка."
+ },
+ {
+  "id": "pyopen78",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши, пожалуйста, код, который рисует ёлочку из звёздочек с заданным количеством ярусов — просто и без лишнего."
+ },
+ {
+  "id": "pyopen79",
+  "bench": "pyopen",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Хочу программку, которая выводит таблицу Пифагора (умножение до 12) в красивом формате с разделителями — можешь написать?"
+ }
+]

@@ -1,0 +1,6002 @@
+[
+  {
+    "id": "klite0",
+    "fact_id": 0,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая столица Франции?",
+    "ref": "Париж",
+    "regex": "париж"
+  },
+  {
+    "id": "klite1",
+    "fact_id": 0,
+    "cat": "capitals",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the capital of France?",
+    "ref": "Paris",
+    "regex": "\\bparis\\b"
+  },
+  {
+    "id": "klite2",
+    "fact_id": 0,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la capitale de la France ?",
+    "ref": "Paris",
+    "regex": "\\bparis\\b"
+  },
+  {
+    "id": "klite3",
+    "fact_id": 1,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая столица России?",
+    "ref": "Москва",
+    "regex": "москв"
+  },
+  {
+    "id": "klite4",
+    "fact_id": 1,
+    "cat": "capitals",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the capital of Russia?",
+    "ref": "Moscow",
+    "regex": "\\bmoscow\\b"
+  },
+  {
+    "id": "klite5",
+    "fact_id": 1,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la capitale de la Russie ?",
+    "ref": "Moscou",
+    "regex": "\\bmoscou\\b"
+  },
+  {
+    "id": "klite6",
+    "fact_id": 2,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая столица Германии?",
+    "ref": "Берлин",
+    "regex": "берлин"
+  },
+  {
+    "id": "klite7",
+    "fact_id": 2,
+    "cat": "capitals",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the capital of Germany?",
+    "ref": "Berlin",
+    "regex": "\\bberlin\\b"
+  },
+  {
+    "id": "klite8",
+    "fact_id": 2,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la capitale de l'Allemagne ?",
+    "ref": "Berlin",
+    "regex": "\\bberlin\\b"
+  },
+  {
+    "id": "klite9",
+    "fact_id": 3,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая столица Италии?",
+    "ref": "Рим",
+    "regex": "\\bрим[аеу]?\\b"
+  },
+  {
+    "id": "klite10",
+    "fact_id": 3,
+    "cat": "capitals",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the capital of Italy?",
+    "ref": "Rome",
+    "regex": "\\brome\\b"
+  },
+  {
+    "id": "klite11",
+    "fact_id": 3,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la capitale de l'Italie ?",
+    "ref": "Rome",
+    "regex": "\\brome\\b"
+  },
+  {
+    "id": "klite12",
+    "fact_id": 4,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая столица Испании?",
+    "ref": "Мадрид",
+    "regex": "мадрид"
+  },
+  {
+    "id": "klite13",
+    "fact_id": 4,
+    "cat": "capitals",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the capital of Spain?",
+    "ref": "Madrid",
+    "regex": "\\bmadrid\\b"
+  },
+  {
+    "id": "klite14",
+    "fact_id": 4,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la capitale de l'Espagne ?",
+    "ref": "Madrid",
+    "regex": "\\bmadrid\\b"
+  },
+  {
+    "id": "klite15",
+    "fact_id": 5,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая столица Великобритании?",
+    "ref": "Лондон",
+    "regex": "лондон"
+  },
+  {
+    "id": "klite16",
+    "fact_id": 5,
+    "cat": "capitals",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the capital of the United Kingdom?",
+    "ref": "London",
+    "regex": "\\blondon\\b"
+  },
+  {
+    "id": "klite17",
+    "fact_id": 5,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la capitale du Royaume-Uni ?",
+    "ref": "Londres",
+    "regex": "\\blondres\\b"
+  },
+  {
+    "id": "klite18",
+    "fact_id": 6,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая столица Японии?",
+    "ref": "Токио",
+    "regex": "токио"
+  },
+  {
+    "id": "klite19",
+    "fact_id": 6,
+    "cat": "capitals",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the capital of Japan?",
+    "ref": "Tokyo",
+    "regex": "\\btokyo\\b"
+  },
+  {
+    "id": "klite20",
+    "fact_id": 6,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la capitale du Japon ?",
+    "ref": "Tokyo",
+    "regex": "\\btokyo\\b"
+  },
+  {
+    "id": "klite21",
+    "fact_id": 7,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая столица Китая?",
+    "ref": "Пекин",
+    "regex": "пекин"
+  },
+  {
+    "id": "klite22",
+    "fact_id": 7,
+    "cat": "capitals",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the capital of China?",
+    "ref": "Beijing",
+    "regex": "\\bbeijing\\b|\\bpeking\\b"
+  },
+  {
+    "id": "klite23",
+    "fact_id": 7,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la capitale de la Chine ?",
+    "ref": "Pékin",
+    "regex": "\\bpékin\\b|\\bbeijing\\b"
+  },
+  {
+    "id": "klite24",
+    "fact_id": 8,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая столица США?",
+    "ref": "Вашингтон",
+    "regex": "вашингтон"
+  },
+  {
+    "id": "klite25",
+    "fact_id": 8,
+    "cat": "capitals",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the capital of the United States?",
+    "ref": "Washington, D.C.",
+    "regex": "\\bwashington\\b"
+  },
+  {
+    "id": "klite26",
+    "fact_id": 8,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la capitale des États-Unis ?",
+    "ref": "Washington",
+    "regex": "\\bwashington\\b"
+  },
+  {
+    "id": "klite27",
+    "fact_id": 9,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая столица Египта?",
+    "ref": "Каир",
+    "regex": "каир"
+  },
+  {
+    "id": "klite28",
+    "fact_id": 9,
+    "cat": "capitals",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the capital of Egypt?",
+    "ref": "Cairo",
+    "regex": "\\bcairo\\b"
+  },
+  {
+    "id": "klite29",
+    "fact_id": 9,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la capitale de l'Égypte ?",
+    "ref": "Le Caire",
+    "regex": "\\bcaire\\b"
+  },
+  {
+    "id": "klite30",
+    "fact_id": 10,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая столица Греции?",
+    "ref": "Афины",
+    "regex": "афин"
+  },
+  {
+    "id": "klite31",
+    "fact_id": 10,
+    "cat": "capitals",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the capital of Greece?",
+    "ref": "Athens",
+    "regex": "\\bathens\\b"
+  },
+  {
+    "id": "klite32",
+    "fact_id": 10,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la capitale de la Grèce ?",
+    "ref": "Athènes",
+    "regex": "\\bathènes\\b"
+  },
+  {
+    "id": "klite33",
+    "fact_id": 11,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая столица Польши?",
+    "ref": "Варшава",
+    "regex": "варшав"
+  },
+  {
+    "id": "klite34",
+    "fact_id": 11,
+    "cat": "capitals",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the capital of Poland?",
+    "ref": "Warsaw",
+    "regex": "\\bwarsaw\\b"
+  },
+  {
+    "id": "klite35",
+    "fact_id": 11,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la capitale de la Pologne ?",
+    "ref": "Varsovie",
+    "regex": "\\bvarsovie\\b"
+  },
+  {
+    "id": "klite36",
+    "fact_id": 12,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая столица Чехии?",
+    "ref": "Прага",
+    "regex": "праг"
+  },
+  {
+    "id": "klite37",
+    "fact_id": 12,
+    "cat": "capitals",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the capital of the Czech Republic?",
+    "ref": "Prague",
+    "regex": "\\bprague\\b"
+  },
+  {
+    "id": "klite38",
+    "fact_id": 12,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la capitale de la République tchèque ?",
+    "ref": "Prague",
+    "regex": "\\bprague\\b"
+  },
+  {
+    "id": "klite39",
+    "fact_id": 13,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая столица Австрии?",
+    "ref": "Вена",
+    "regex": "\\bвен[аеуы]\\b"
+  },
+  {
+    "id": "klite40",
+    "fact_id": 13,
+    "cat": "capitals",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the capital of Austria?",
+    "ref": "Vienna",
+    "regex": "\\bvienna\\b"
+  },
+  {
+    "id": "klite41",
+    "fact_id": 13,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la capitale de l'Autriche ?",
+    "ref": "Vienne",
+    "regex": "\\bvienne\\b"
+  },
+  {
+    "id": "klite42",
+    "fact_id": 14,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая столица Канады?",
+    "ref": "Оттава",
+    "regex": "оттав"
+  },
+  {
+    "id": "klite43",
+    "fact_id": 14,
+    "cat": "capitals",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the capital of Canada?",
+    "ref": "Ottawa",
+    "regex": "\\bottawa\\b"
+  },
+  {
+    "id": "klite44",
+    "fact_id": 14,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la capitale du Canada ?",
+    "ref": "Ottawa",
+    "regex": "\\bottawa\\b"
+  },
+  {
+    "id": "klite45",
+    "fact_id": 15,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая столица Бразилии?",
+    "ref": "Бразилиа",
+    "regex": "бразили[ая]"
+  },
+  {
+    "id": "klite46",
+    "fact_id": 15,
+    "cat": "capitals",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the capital of Brazil?",
+    "ref": "Brasília",
+    "regex": "\\bbras[ií]lia\\b"
+  },
+  {
+    "id": "klite47",
+    "fact_id": 15,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la capitale du Brésil ?",
+    "ref": "Brasilia",
+    "regex": "\\bbras[ií]lia\\b"
+  },
+  {
+    "id": "klite48",
+    "fact_id": 16,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая столица Индии?",
+    "ref": "Нью-Дели",
+    "regex": "дели"
+  },
+  {
+    "id": "klite49",
+    "fact_id": 16,
+    "cat": "capitals",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the capital of India?",
+    "ref": "New Delhi",
+    "regex": "\\bdelhi\\b"
+  },
+  {
+    "id": "klite50",
+    "fact_id": 16,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la capitale de l'Inde ?",
+    "ref": "New Delhi",
+    "regex": "\\bdelhi\\b"
+  },
+  {
+    "id": "klite51",
+    "fact_id": 17,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая столица Южной Кореи?",
+    "ref": "Сеул",
+    "regex": "сеул"
+  },
+  {
+    "id": "klite52",
+    "fact_id": 17,
+    "cat": "capitals",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the capital of South Korea?",
+    "ref": "Seoul",
+    "regex": "\\bseoul\\b"
+  },
+  {
+    "id": "klite53",
+    "fact_id": 17,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la capitale de la Corée du Sud ?",
+    "ref": "Séoul",
+    "regex": "\\bs[eé]oul\\b"
+  },
+  {
+    "id": "klite54",
+    "fact_id": 18,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая столица Турции?",
+    "ref": "Анкара",
+    "regex": "анкар"
+  },
+  {
+    "id": "klite55",
+    "fact_id": 18,
+    "cat": "capitals",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the capital of Turkey?",
+    "ref": "Ankara",
+    "regex": "\\bankara\\b"
+  },
+  {
+    "id": "klite56",
+    "fact_id": 18,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la capitale de la Turquie ?",
+    "ref": "Ankara",
+    "regex": "\\bankara\\b"
+  },
+  {
+    "id": "klite57",
+    "fact_id": 19,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая столица Португалии?",
+    "ref": "Лиссабон",
+    "regex": "лиссабон"
+  },
+  {
+    "id": "klite58",
+    "fact_id": 19,
+    "cat": "capitals",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the capital of Portugal?",
+    "ref": "Lisbon",
+    "regex": "\\blisbon\\b"
+  },
+  {
+    "id": "klite59",
+    "fact_id": 19,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la capitale du Portugal ?",
+    "ref": "Lisbonne",
+    "regex": "\\blisbonne\\b"
+  },
+  {
+    "id": "klite60",
+    "fact_id": 20,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая столица Швеции?",
+    "ref": "Стокгольм",
+    "regex": "стокгольм"
+  },
+  {
+    "id": "klite61",
+    "fact_id": 20,
+    "cat": "capitals",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the capital of Sweden?",
+    "ref": "Stockholm",
+    "regex": "\\bstockholm\\b"
+  },
+  {
+    "id": "klite62",
+    "fact_id": 20,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la capitale de la Suède ?",
+    "ref": "Stockholm",
+    "regex": "\\bstockholm\\b"
+  },
+  {
+    "id": "klite63",
+    "fact_id": 21,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая столица Норвегии?",
+    "ref": "Осло",
+    "regex": "\\bосло\\b"
+  },
+  {
+    "id": "klite64",
+    "fact_id": 21,
+    "cat": "capitals",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the capital of Norway?",
+    "ref": "Oslo",
+    "regex": "\\boslo\\b"
+  },
+  {
+    "id": "klite65",
+    "fact_id": 21,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la capitale de la Norvège ?",
+    "ref": "Oslo",
+    "regex": "\\boslo\\b"
+  },
+  {
+    "id": "klite66",
+    "fact_id": 22,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая столица Финляндии?",
+    "ref": "Хельсинки",
+    "regex": "хельсинки"
+  },
+  {
+    "id": "klite67",
+    "fact_id": 22,
+    "cat": "capitals",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the capital of Finland?",
+    "ref": "Helsinki",
+    "regex": "\\bhelsinki\\b"
+  },
+  {
+    "id": "klite68",
+    "fact_id": 22,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la capitale de la Finlande ?",
+    "ref": "Helsinki",
+    "regex": "\\bhelsinki\\b"
+  },
+  {
+    "id": "klite69",
+    "fact_id": 23,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая столица Нидерландов?",
+    "ref": "Амстердам",
+    "regex": "амстердам"
+  },
+  {
+    "id": "klite70",
+    "fact_id": 23,
+    "cat": "capitals",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the capital of the Netherlands?",
+    "ref": "Amsterdam",
+    "regex": "\\bamsterdam\\b"
+  },
+  {
+    "id": "klite71",
+    "fact_id": 23,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la capitale des Pays-Bas ?",
+    "ref": "Amsterdam",
+    "regex": "\\bamsterdam\\b"
+  },
+  {
+    "id": "klite72",
+    "fact_id": 24,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая столица Бельгии?",
+    "ref": "Брюссель",
+    "regex": "брюссел"
+  },
+  {
+    "id": "klite73",
+    "fact_id": 24,
+    "cat": "capitals",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the capital of Belgium?",
+    "ref": "Brussels",
+    "regex": "\\bbrussels\\b"
+  },
+  {
+    "id": "klite74",
+    "fact_id": 24,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la capitale de la Belgique ?",
+    "ref": "Bruxelles",
+    "regex": "\\bbruxelles\\b"
+  },
+  {
+    "id": "klite75",
+    "fact_id": 25,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая столица Мексики?",
+    "ref": "Мехико",
+    "regex": "мехико"
+  },
+  {
+    "id": "klite76",
+    "fact_id": 25,
+    "cat": "capitals",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the capital of Mexico?",
+    "ref": "Mexico City",
+    "regex": "\\bmexico\\b"
+  },
+  {
+    "id": "klite77",
+    "fact_id": 25,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la capitale du Mexique ?",
+    "ref": "Mexico",
+    "regex": "\\bmexico\\b"
+  },
+  {
+    "id": "klite78",
+    "fact_id": 26,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая столица Аргентины?",
+    "ref": "Буэнос-Айрес",
+    "regex": "буэнос"
+  },
+  {
+    "id": "klite79",
+    "fact_id": 26,
+    "cat": "capitals",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the capital of Argentina?",
+    "ref": "Buenos Aires",
+    "regex": "\\bbuenos aires\\b"
+  },
+  {
+    "id": "klite80",
+    "fact_id": 26,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la capitale de l'Argentine ?",
+    "ref": "Buenos Aires",
+    "regex": "\\bbuenos aires\\b"
+  },
+  {
+    "id": "klite81",
+    "fact_id": 27,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая столица Австралии?",
+    "ref": "Канберра",
+    "regex": "канберр"
+  },
+  {
+    "id": "klite82",
+    "fact_id": 27,
+    "cat": "capitals",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the capital of Australia?",
+    "ref": "Canberra",
+    "regex": "\\bcanberra\\b"
+  },
+  {
+    "id": "klite83",
+    "fact_id": 27,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la capitale de l'Australie ?",
+    "ref": "Canberra",
+    "regex": "\\bcanberra\\b"
+  },
+  {
+    "id": "klite84",
+    "fact_id": 28,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая столица Швейцарии?",
+    "ref": "Берн",
+    "regex": "\\bберн[ае]?\\b"
+  },
+  {
+    "id": "klite85",
+    "fact_id": 28,
+    "cat": "capitals",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the capital of Switzerland?",
+    "ref": "Bern",
+    "regex": "\\bbern\\b"
+  },
+  {
+    "id": "klite86",
+    "fact_id": 28,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la capitale de la Suisse ?",
+    "ref": "Berne",
+    "regex": "\\bberne?\\b"
+  },
+  {
+    "id": "klite87",
+    "fact_id": 29,
+    "cat": "capitals",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая столица Ирландии?",
+    "ref": "Дублин",
+    "regex": "дублин"
+  },
+  {
+    "id": "klite88",
+    "fact_id": 29,
+    "cat": "capitals",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the capital of Ireland?",
+    "ref": "Dublin",
+    "regex": "\\bdublin\\b"
+  },
+  {
+    "id": "klite89",
+    "fact_id": 29,
+    "cat": "capitals",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la capitale de l'Irlande ?",
+    "ref": "Dublin",
+    "regex": "\\bdublin\\b"
+  },
+  {
+    "id": "klite90",
+    "fact_id": 30,
+    "cat": "chemistry",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая химическая формула воды?",
+    "ref": "H2O",
+    "regex": "h2o|h₂o"
+  },
+  {
+    "id": "klite91",
+    "fact_id": 30,
+    "cat": "chemistry",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the chemical formula of water?",
+    "ref": "H2O",
+    "regex": "h2o|h₂o"
+  },
+  {
+    "id": "klite92",
+    "fact_id": 30,
+    "cat": "chemistry",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la formule chimique de l'eau ?",
+    "ref": "H2O",
+    "regex": "h2o|h₂o"
+  },
+  {
+    "id": "klite93",
+    "fact_id": 31,
+    "cat": "chemistry",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая химическая формула углекислого газа?",
+    "ref": "CO2",
+    "regex": "co2|co₂"
+  },
+  {
+    "id": "klite94",
+    "fact_id": 31,
+    "cat": "chemistry",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the chemical formula of carbon dioxide?",
+    "ref": "CO2",
+    "regex": "co2|co₂"
+  },
+  {
+    "id": "klite95",
+    "fact_id": 31,
+    "cat": "chemistry",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la formule chimique du dioxyde de carbone ?",
+    "ref": "CO2",
+    "regex": "co2|co₂"
+  },
+  {
+    "id": "klite96",
+    "fact_id": 32,
+    "cat": "chemistry",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая химическая формула поваренной соли?",
+    "ref": "NaCl",
+    "regex": "\\bnacl\\b"
+  },
+  {
+    "id": "klite97",
+    "fact_id": 32,
+    "cat": "chemistry",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the chemical formula of table salt?",
+    "ref": "NaCl",
+    "regex": "\\bnacl\\b"
+  },
+  {
+    "id": "klite98",
+    "fact_id": 32,
+    "cat": "chemistry",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la formule chimique du sel de table ?",
+    "ref": "NaCl",
+    "regex": "\\bnacl\\b"
+  },
+  {
+    "id": "klite99",
+    "fact_id": 33,
+    "cat": "chemistry",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какой химический символ у кислорода?",
+    "ref": "O",
+    "regex": "\\bo\\b|o2|o₂"
+  },
+  {
+    "id": "klite100",
+    "fact_id": 33,
+    "cat": "chemistry",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the chemical symbol for oxygen?",
+    "ref": "O",
+    "regex": "\\bo\\b|o2|o₂"
+  },
+  {
+    "id": "klite101",
+    "fact_id": 33,
+    "cat": "chemistry",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quel est le symbole chimique de l'oxygène ?",
+    "ref": "O",
+    "regex": "\\bo\\b|o2|o₂"
+  },
+  {
+    "id": "klite102",
+    "fact_id": 34,
+    "cat": "chemistry",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какой химический символ у водорода?",
+    "ref": "H",
+    "regex": "\\bh\\b|h2|h₂"
+  },
+  {
+    "id": "klite103",
+    "fact_id": 34,
+    "cat": "chemistry",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the chemical symbol for hydrogen?",
+    "ref": "H",
+    "regex": "\\bh\\b|h2|h₂"
+  },
+  {
+    "id": "klite104",
+    "fact_id": 34,
+    "cat": "chemistry",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quel est le symbole chimique de l'hydrogène ?",
+    "ref": "H",
+    "regex": "\\bh\\b|h2|h₂"
+  },
+  {
+    "id": "klite105",
+    "fact_id": 35,
+    "cat": "chemistry",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какой химический символ у углерода?",
+    "ref": "C",
+    "regex": "\\bc\\b"
+  },
+  {
+    "id": "klite106",
+    "fact_id": 35,
+    "cat": "chemistry",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the chemical symbol for carbon?",
+    "ref": "C",
+    "regex": "\\bc\\b"
+  },
+  {
+    "id": "klite107",
+    "fact_id": 35,
+    "cat": "chemistry",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quel est le symbole chimique du carbone ?",
+    "ref": "C",
+    "regex": "\\bc\\b"
+  },
+  {
+    "id": "klite108",
+    "fact_id": 36,
+    "cat": "chemistry",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какой химический символ у золота?",
+    "ref": "Au",
+    "regex": "\\bau\\b"
+  },
+  {
+    "id": "klite109",
+    "fact_id": 36,
+    "cat": "chemistry",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the chemical symbol for gold?",
+    "ref": "Au",
+    "regex": "\\bau\\b"
+  },
+  {
+    "id": "klite110",
+    "fact_id": 36,
+    "cat": "chemistry",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quel est le symbole chimique de l'or ?",
+    "ref": "Au",
+    "regex": "\\bau\\b"
+  },
+  {
+    "id": "klite111",
+    "fact_id": 37,
+    "cat": "chemistry",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какой химический символ у серебра?",
+    "ref": "Ag",
+    "regex": "\\bag\\b"
+  },
+  {
+    "id": "klite112",
+    "fact_id": 37,
+    "cat": "chemistry",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the chemical symbol for silver?",
+    "ref": "Ag",
+    "regex": "\\bag\\b"
+  },
+  {
+    "id": "klite113",
+    "fact_id": 37,
+    "cat": "chemistry",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quel est le symbole chimique de l'argent ?",
+    "ref": "Ag",
+    "regex": "\\bag\\b"
+  },
+  {
+    "id": "klite114",
+    "fact_id": 38,
+    "cat": "chemistry",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какой химический символ у железа?",
+    "ref": "Fe",
+    "regex": "\\bfe\\b"
+  },
+  {
+    "id": "klite115",
+    "fact_id": 38,
+    "cat": "chemistry",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the chemical symbol for iron?",
+    "ref": "Fe",
+    "regex": "\\bfe\\b"
+  },
+  {
+    "id": "klite116",
+    "fact_id": 38,
+    "cat": "chemistry",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quel est le symbole chimique du fer ?",
+    "ref": "Fe",
+    "regex": "\\bfe\\b"
+  },
+  {
+    "id": "klite117",
+    "fact_id": 39,
+    "cat": "chemistry",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какой газ составляет большую часть воздуха на Земле?",
+    "ref": "Азот",
+    "regex": "азот|\\bn2\\b"
+  },
+  {
+    "id": "klite118",
+    "fact_id": 39,
+    "cat": "chemistry",
+    "lang": "en",
+    "think": false,
+    "prompt": "Which gas makes up most of Earth's atmosphere?",
+    "ref": "Nitrogen",
+    "regex": "\\bnitrogen\\b|\\bn2\\b"
+  },
+  {
+    "id": "klite119",
+    "fact_id": 39,
+    "cat": "chemistry",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quel gaz compose la majeure partie de l'atmosphère terrestre ?",
+    "ref": "L'azote",
+    "regex": "\\bazote\\b|\\bn2\\b"
+  },
+  {
+    "id": "klite120",
+    "fact_id": 40,
+    "cat": "chemistry",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какой газ нужен человеку для дыхания?",
+    "ref": "Кислород",
+    "regex": "кислород|\\bo2\\b"
+  },
+  {
+    "id": "klite121",
+    "fact_id": 40,
+    "cat": "chemistry",
+    "lang": "en",
+    "think": true,
+    "prompt": "Which gas do humans need to breathe to survive?",
+    "ref": "Oxygen",
+    "regex": "\\boxygen\\b|\\bo2\\b"
+  },
+  {
+    "id": "klite122",
+    "fact_id": 40,
+    "cat": "chemistry",
+    "lang": "fr",
+    "think": false,
+    "prompt": "De quel gaz les humains ont-ils besoin pour respirer ?",
+    "ref": "L'oxygène",
+    "regex": "oxyg[eè]ne|\\bo2\\b"
+  },
+  {
+    "id": "klite123",
+    "fact_id": 41,
+    "cat": "chemistry",
+    "lang": "ru",
+    "think": true,
+    "prompt": "При какой температуре по Цельсию кипит вода при нормальном давлении?",
+    "ref": "100 °C",
+    "regex": "\\b100\\b"
+  },
+  {
+    "id": "klite124",
+    "fact_id": 41,
+    "cat": "chemistry",
+    "lang": "en",
+    "think": false,
+    "prompt": "At what temperature in Celsius does water boil at standard pressure?",
+    "ref": "100 °C",
+    "regex": "\\b100\\b"
+  },
+  {
+    "id": "klite125",
+    "fact_id": 41,
+    "cat": "chemistry",
+    "lang": "fr",
+    "think": true,
+    "prompt": "À quelle température en degrés Celsius l'eau bout-elle à pression normale ?",
+    "ref": "100 °C",
+    "regex": "\\b100\\b"
+  },
+  {
+    "id": "klite126",
+    "fact_id": 42,
+    "cat": "chemistry",
+    "lang": "ru",
+    "think": false,
+    "prompt": "При какой температуре по Цельсию замерзает вода?",
+    "ref": "0 °C",
+    "regex": "\\b0\\b|ноль|нуль"
+  },
+  {
+    "id": "klite127",
+    "fact_id": 42,
+    "cat": "chemistry",
+    "lang": "en",
+    "think": true,
+    "prompt": "At what temperature in Celsius does water freeze?",
+    "ref": "0 °C",
+    "regex": "\\b0\\b|\\bzero\\b"
+  },
+  {
+    "id": "klite128",
+    "fact_id": 42,
+    "cat": "chemistry",
+    "lang": "fr",
+    "think": false,
+    "prompt": "À quelle température en degrés Celsius l'eau gèle-t-elle ?",
+    "ref": "0 °C",
+    "regex": "\\b0\\b|\\bz[eé]ro\\b"
+  },
+  {
+    "id": "klite129",
+    "fact_id": 43,
+    "cat": "chemistry",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какой металл жидкий при комнатной температуре?",
+    "ref": "Ртуть",
+    "regex": "ртут|\\bhg\\b"
+  },
+  {
+    "id": "klite130",
+    "fact_id": 43,
+    "cat": "chemistry",
+    "lang": "en",
+    "think": false,
+    "prompt": "Which metal is liquid at room temperature?",
+    "ref": "Mercury",
+    "regex": "\\bmercury\\b|\\bhg\\b"
+  },
+  {
+    "id": "klite131",
+    "fact_id": 43,
+    "cat": "chemistry",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quel métal est liquide à température ambiante ?",
+    "ref": "Le mercure",
+    "regex": "\\bmercure\\b|\\bhg\\b"
+  },
+  {
+    "id": "klite132",
+    "fact_id": 44,
+    "cat": "chemistry",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какой самый твёрдый природный минерал?",
+    "ref": "Алмаз",
+    "regex": "алмаз"
+  },
+  {
+    "id": "klite133",
+    "fact_id": 44,
+    "cat": "chemistry",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the hardest natural mineral?",
+    "ref": "Diamond",
+    "regex": "\\bdiamond\\b"
+  },
+  {
+    "id": "klite134",
+    "fact_id": 44,
+    "cat": "chemistry",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quel est le minéral naturel le plus dur ?",
+    "ref": "Le diamant",
+    "regex": "\\bdiamant\\b"
+  },
+  {
+    "id": "klite135",
+    "fact_id": 45,
+    "cat": "space",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая планета ближе всего к Солнцу?",
+    "ref": "Меркурий",
+    "regex": "меркури"
+  },
+  {
+    "id": "klite136",
+    "fact_id": 45,
+    "cat": "space",
+    "lang": "en",
+    "think": false,
+    "prompt": "Which planet is closest to the Sun?",
+    "ref": "Mercury",
+    "regex": "\\bmercury\\b"
+  },
+  {
+    "id": "klite137",
+    "fact_id": 45,
+    "cat": "space",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle planète est la plus proche du Soleil ?",
+    "ref": "Mercure",
+    "regex": "\\bmercure\\b"
+  },
+  {
+    "id": "klite138",
+    "fact_id": 46,
+    "cat": "space",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какую планету называют Красной планетой?",
+    "ref": "Марс",
+    "regex": "\\bмарс"
+  },
+  {
+    "id": "klite139",
+    "fact_id": 46,
+    "cat": "space",
+    "lang": "en",
+    "think": true,
+    "prompt": "Which planet is known as the Red Planet?",
+    "ref": "Mars",
+    "regex": "\\bmars\\b"
+  },
+  {
+    "id": "klite140",
+    "fact_id": 46,
+    "cat": "space",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle planète est surnommée la planète rouge ?",
+    "ref": "Mars",
+    "regex": "\\bmars\\b"
+  },
+  {
+    "id": "klite141",
+    "fact_id": 47,
+    "cat": "space",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая самая большая планета Солнечной системы?",
+    "ref": "Юпитер",
+    "regex": "юпитер"
+  },
+  {
+    "id": "klite142",
+    "fact_id": 47,
+    "cat": "space",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the largest planet in our Solar System?",
+    "ref": "Jupiter",
+    "regex": "\\bjupiter\\b"
+  },
+  {
+    "id": "klite143",
+    "fact_id": 47,
+    "cat": "space",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la plus grande planète du système solaire ?",
+    "ref": "Jupiter",
+    "regex": "\\bjupiter\\b"
+  },
+  {
+    "id": "klite144",
+    "fact_id": 48,
+    "cat": "space",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая планета знаменита своими яркими кольцами?",
+    "ref": "Сатурн",
+    "regex": "сатурн"
+  },
+  {
+    "id": "klite145",
+    "fact_id": 48,
+    "cat": "space",
+    "lang": "en",
+    "think": true,
+    "prompt": "Which planet is famous for its prominent rings?",
+    "ref": "Saturn",
+    "regex": "\\bsaturn\\b"
+  },
+  {
+    "id": "klite146",
+    "fact_id": 48,
+    "cat": "space",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle planète est célèbre pour ses anneaux ?",
+    "ref": "Saturne",
+    "regex": "\\bsaturne\\b"
+  },
+  {
+    "id": "klite147",
+    "fact_id": 49,
+    "cat": "space",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Как называется естественный спутник Земли?",
+    "ref": "Луна",
+    "regex": "лун[аеуы]"
+  },
+  {
+    "id": "klite148",
+    "fact_id": 49,
+    "cat": "space",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the name of Earth's natural satellite?",
+    "ref": "The Moon",
+    "regex": "\\bmoon\\b"
+  },
+  {
+    "id": "klite149",
+    "fact_id": 49,
+    "cat": "space",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quel est le nom du satellite naturel de la Terre ?",
+    "ref": "La Lune",
+    "regex": "\\blune\\b"
+  },
+  {
+    "id": "klite150",
+    "fact_id": 50,
+    "cat": "space",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Как называется ближайшая к Земле звезда?",
+    "ref": "Солнце",
+    "regex": "солнц"
+  },
+  {
+    "id": "klite151",
+    "fact_id": 50,
+    "cat": "space",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the closest star to Earth?",
+    "ref": "The Sun",
+    "regex": "\\bsun\\b"
+  },
+  {
+    "id": "klite152",
+    "fact_id": 50,
+    "cat": "space",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est l'étoile la plus proche de la Terre ?",
+    "ref": "Le Soleil",
+    "regex": "\\bsoleil\\b"
+  },
+  {
+    "id": "klite153",
+    "fact_id": 51,
+    "cat": "space",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Сколько планет в Солнечной системе?",
+    "ref": "8",
+    "regex": "\\b8\\b|восемь"
+  },
+  {
+    "id": "klite154",
+    "fact_id": 51,
+    "cat": "space",
+    "lang": "en",
+    "think": false,
+    "prompt": "How many planets are in the Solar System?",
+    "ref": "8",
+    "regex": "\\b8\\b|\\beight\\b"
+  },
+  {
+    "id": "klite155",
+    "fact_id": 51,
+    "cat": "space",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Combien de planètes y a-t-il dans le système solaire ?",
+    "ref": "8",
+    "regex": "\\b8\\b|\\bhuit\\b"
+  },
+  {
+    "id": "klite156",
+    "fact_id": 52,
+    "cat": "space",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Как называется наша галактика?",
+    "ref": "Млечный Путь",
+    "regex": "млечн"
+  },
+  {
+    "id": "klite157",
+    "fact_id": 52,
+    "cat": "space",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the name of our galaxy?",
+    "ref": "Milky Way",
+    "regex": "milky way"
+  },
+  {
+    "id": "klite158",
+    "fact_id": 52,
+    "cat": "space",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quel est le nom de notre galaxie ?",
+    "ref": "La Voie lactée",
+    "regex": "voie lact"
+  },
+  {
+    "id": "klite159",
+    "fact_id": 53,
+    "cat": "space",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Кто был первым человеком в космосе?",
+    "ref": "Юрий Гагарин",
+    "regex": "гагарин"
+  },
+  {
+    "id": "klite160",
+    "fact_id": 53,
+    "cat": "space",
+    "lang": "en",
+    "think": false,
+    "prompt": "Who was the first human in space?",
+    "ref": "Yuri Gagarin",
+    "regex": "gagarin"
+  },
+  {
+    "id": "klite161",
+    "fact_id": 53,
+    "cat": "space",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Qui a été le premier humain dans l'espace ?",
+    "ref": "Youri Gagarine",
+    "regex": "gagarin"
+  },
+  {
+    "id": "klite162",
+    "fact_id": 54,
+    "cat": "space",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Кто первым ступил на Луну?",
+    "ref": "Нил Армстронг",
+    "regex": "армстронг"
+  },
+  {
+    "id": "klite163",
+    "fact_id": 54,
+    "cat": "space",
+    "lang": "en",
+    "think": true,
+    "prompt": "Who was the first person to walk on the Moon?",
+    "ref": "Neil Armstrong",
+    "regex": "armstrong"
+  },
+  {
+    "id": "klite164",
+    "fact_id": 54,
+    "cat": "space",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Qui a été le premier homme à marcher sur la Lune ?",
+    "ref": "Neil Armstrong",
+    "regex": "armstrong"
+  },
+  {
+    "id": "klite165",
+    "fact_id": 55,
+    "cat": "space",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая по счёту от Солнца планета Земля?",
+    "ref": "Третья (3-я)",
+    "regex": "\\b3\\b|трет"
+  },
+  {
+    "id": "klite166",
+    "fact_id": 55,
+    "cat": "space",
+    "lang": "en",
+    "think": false,
+    "prompt": "Which planet from the Sun is Earth?",
+    "ref": "Third (3rd)",
+    "regex": "\\b3\\b|third"
+  },
+  {
+    "id": "klite167",
+    "fact_id": 55,
+    "cat": "space",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la position de la Terre par rapport au Soleil ?",
+    "ref": "La troisième (3e)",
+    "regex": "\\b3\\b|troisi"
+  },
+  {
+    "id": "klite168",
+    "fact_id": 56,
+    "cat": "space",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Вокруг чего вращается Земля?",
+    "ref": "Вокруг Солнца",
+    "regex": "солнц"
+  },
+  {
+    "id": "klite169",
+    "fact_id": 56,
+    "cat": "space",
+    "lang": "en",
+    "think": true,
+    "prompt": "What does the Earth orbit around?",
+    "ref": "The Sun",
+    "regex": "\\bsun\\b"
+  },
+  {
+    "id": "klite170",
+    "fact_id": 56,
+    "cat": "space",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Autour de quoi la Terre tourne-t-elle ?",
+    "ref": "Le Soleil",
+    "regex": "\\bsoleil\\b"
+  },
+  {
+    "id": "klite171",
+    "fact_id": 57,
+    "cat": "geography",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какой самый большой океан на Земле?",
+    "ref": "Тихий океан",
+    "regex": "тих(ий|ого|ом)"
+  },
+  {
+    "id": "klite172",
+    "fact_id": 57,
+    "cat": "geography",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the largest ocean on Earth?",
+    "ref": "Pacific Ocean",
+    "regex": "\\bpacific\\b"
+  },
+  {
+    "id": "klite173",
+    "fact_id": 57,
+    "cat": "geography",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quel est le plus grand océan de la Terre ?",
+    "ref": "L'océan Pacifique",
+    "regex": "\\bpacifique\\b"
+  },
+  {
+    "id": "klite174",
+    "fact_id": 58,
+    "cat": "geography",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая самая высокая гора в мире?",
+    "ref": "Эверест",
+    "regex": "эверест|джомолунгм"
+  },
+  {
+    "id": "klite175",
+    "fact_id": 58,
+    "cat": "geography",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the highest mountain in the world?",
+    "ref": "Mount Everest",
+    "regex": "\\beverest\\b"
+  },
+  {
+    "id": "klite176",
+    "fact_id": 58,
+    "cat": "geography",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la plus haute montagne du monde ?",
+    "ref": "L'Everest",
+    "regex": "\\beverest\\b"
+  },
+  {
+    "id": "klite177",
+    "fact_id": 59,
+    "cat": "geography",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая самая большая по площади страна в мире?",
+    "ref": "Россия",
+    "regex": "росси"
+  },
+  {
+    "id": "klite178",
+    "fact_id": 59,
+    "cat": "geography",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the largest country in the world by area?",
+    "ref": "Russia",
+    "regex": "\\brussia\\b"
+  },
+  {
+    "id": "klite179",
+    "fact_id": 59,
+    "cat": "geography",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quel est le plus grand pays du monde par sa superficie ?",
+    "ref": "La Russie",
+    "regex": "\\brussie\\b"
+  },
+  {
+    "id": "klite180",
+    "fact_id": 60,
+    "cat": "geography",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какой самый большой континент на Земле?",
+    "ref": "Азия",
+    "regex": "ази[яию]|еврази"
+  },
+  {
+    "id": "klite181",
+    "fact_id": 60,
+    "cat": "geography",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the largest continent on Earth?",
+    "ref": "Asia",
+    "regex": "\\basia\\b|eurasia"
+  },
+  {
+    "id": "klite182",
+    "fact_id": 60,
+    "cat": "geography",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quel est le plus grand continent du monde ?",
+    "ref": "L'Asie",
+    "regex": "\\basie\\b|eurasie"
+  },
+  {
+    "id": "klite183",
+    "fact_id": 61,
+    "cat": "geography",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая самая большая жаркая пустыня в мире?",
+    "ref": "Сахара",
+    "regex": "сахар"
+  },
+  {
+    "id": "klite184",
+    "fact_id": 61,
+    "cat": "geography",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the largest hot desert in the world?",
+    "ref": "Sahara",
+    "regex": "\\bsahara\\b"
+  },
+  {
+    "id": "klite185",
+    "fact_id": 61,
+    "cat": "geography",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quel est le plus grand désert chaud du monde ?",
+    "ref": "Le Sahara",
+    "regex": "\\bsahara\\b"
+  },
+  {
+    "id": "klite186",
+    "fact_id": 62,
+    "cat": "geography",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какое самое глубокое озеро в мире?",
+    "ref": "Байкал",
+    "regex": "байкал"
+  },
+  {
+    "id": "klite187",
+    "fact_id": 62,
+    "cat": "geography",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the deepest lake in the world?",
+    "ref": "Lake Baikal",
+    "regex": "\\bbaikal\\b"
+  },
+  {
+    "id": "klite188",
+    "fact_id": 62,
+    "cat": "geography",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quel est le lac le plus profond du monde ?",
+    "ref": "Le lac Baïkal",
+    "regex": "\\bba[iï]kal\\b"
+  },
+  {
+    "id": "klite189",
+    "fact_id": 63,
+    "cat": "geography",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Сколько континентов (материков) на Земле?",
+    "ref": "6 или 7",
+    "regex": "\\b[67]\\b|шесть|семь"
+  },
+  {
+    "id": "klite190",
+    "fact_id": 63,
+    "cat": "geography",
+    "lang": "en",
+    "think": false,
+    "prompt": "How many continents are there on Earth?",
+    "ref": "7",
+    "regex": "\\b[67]\\b|\\bseven\\b|\\bsix\\b"
+  },
+  {
+    "id": "klite191",
+    "fact_id": 63,
+    "cat": "geography",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Combien de continents y a-t-il sur Terre ?",
+    "ref": "7",
+    "regex": "\\b[67]\\b|\\bsept\\b|\\bsix\\b"
+  },
+  {
+    "id": "klite192",
+    "fact_id": 64,
+    "cat": "geography",
+    "lang": "ru",
+    "think": false,
+    "prompt": "На каком континенте находится Египет?",
+    "ref": "Африка",
+    "regex": "африк"
+  },
+  {
+    "id": "klite193",
+    "fact_id": 64,
+    "cat": "geography",
+    "lang": "en",
+    "think": true,
+    "prompt": "On which continent is Egypt located?",
+    "ref": "Africa",
+    "regex": "\\bafrica\\b"
+  },
+  {
+    "id": "klite194",
+    "fact_id": 64,
+    "cat": "geography",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Sur quel continent se trouve l'Égypte ?",
+    "ref": "L'Afrique",
+    "regex": "\\bafrique\\b"
+  },
+  {
+    "id": "klite195",
+    "fact_id": 65,
+    "cat": "geography",
+    "lang": "ru",
+    "think": true,
+    "prompt": "На каком континенте находится Бразилия?",
+    "ref": "Южная Америка",
+    "regex": "южн.{0,10}америк"
+  },
+  {
+    "id": "klite196",
+    "fact_id": 65,
+    "cat": "geography",
+    "lang": "en",
+    "think": false,
+    "prompt": "On which continent is Brazil located?",
+    "ref": "South America",
+    "regex": "south america"
+  },
+  {
+    "id": "klite197",
+    "fact_id": 65,
+    "cat": "geography",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Sur quel continent se trouve le Brésil ?",
+    "ref": "L'Amérique du Sud",
+    "regex": "am[eé]rique du sud"
+  },
+  {
+    "id": "klite198",
+    "fact_id": 66,
+    "cat": "geography",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какой самый холодный континент на Земле?",
+    "ref": "Антарктида",
+    "regex": "антарктид|антарктик"
+  },
+  {
+    "id": "klite199",
+    "fact_id": 66,
+    "cat": "geography",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the coldest continent on Earth?",
+    "ref": "Antarctica",
+    "regex": "\\bantarctica\\b"
+  },
+  {
+    "id": "klite200",
+    "fact_id": 66,
+    "cat": "geography",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quel est le continent le plus froid de la Terre ?",
+    "ref": "L'Antarctique",
+    "regex": "\\bantarctique\\b"
+  },
+  {
+    "id": "klite201",
+    "fact_id": 67,
+    "cat": "geography",
+    "lang": "ru",
+    "think": true,
+    "prompt": "В какой стране находится Эйфелева башня?",
+    "ref": "Франция",
+    "regex": "франци"
+  },
+  {
+    "id": "klite202",
+    "fact_id": 67,
+    "cat": "geography",
+    "lang": "en",
+    "think": false,
+    "prompt": "In which country is the Eiffel Tower located?",
+    "ref": "France",
+    "regex": "\\bfrance\\b"
+  },
+  {
+    "id": "klite203",
+    "fact_id": 67,
+    "cat": "geography",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Dans quel pays se trouve la tour Eiffel ?",
+    "ref": "La France",
+    "regex": "\\bfrance\\b"
+  },
+  {
+    "id": "klite204",
+    "fact_id": 68,
+    "cat": "geography",
+    "lang": "ru",
+    "think": false,
+    "prompt": "В какой стране находятся пирамиды Гизы?",
+    "ref": "Египет",
+    "regex": "егип[ета]"
+  },
+  {
+    "id": "klite205",
+    "fact_id": 68,
+    "cat": "geography",
+    "lang": "en",
+    "think": true,
+    "prompt": "In which country are the Pyramids of Giza located?",
+    "ref": "Egypt",
+    "regex": "\\begypt\\b"
+  },
+  {
+    "id": "klite206",
+    "fact_id": 68,
+    "cat": "geography",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Dans quel pays se trouvent les pyramides de Gizeh ?",
+    "ref": "L'Égypte",
+    "regex": "[eé]gypte"
+  },
+  {
+    "id": "klite207",
+    "fact_id": 69,
+    "cat": "geography",
+    "lang": "ru",
+    "think": true,
+    "prompt": "В какой стране находится Колизей?",
+    "ref": "Италия",
+    "regex": "итали"
+  },
+  {
+    "id": "klite208",
+    "fact_id": 69,
+    "cat": "geography",
+    "lang": "en",
+    "think": false,
+    "prompt": "In which country is the Colosseum located?",
+    "ref": "Italy",
+    "regex": "\\bitaly\\b"
+  },
+  {
+    "id": "klite209",
+    "fact_id": 69,
+    "cat": "geography",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Dans quel pays se trouve le Colisée ?",
+    "ref": "L'Italie",
+    "regex": "\\bitalie\\b"
+  },
+  {
+    "id": "klite210",
+    "fact_id": 70,
+    "cat": "geography",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая река протекает через Париж?",
+    "ref": "Сена",
+    "regex": "\\bсен[аеуы]\\b"
+  },
+  {
+    "id": "klite211",
+    "fact_id": 70,
+    "cat": "geography",
+    "lang": "en",
+    "think": true,
+    "prompt": "Which river flows through Paris?",
+    "ref": "The Seine",
+    "regex": "\\bseine\\b"
+  },
+  {
+    "id": "klite212",
+    "fact_id": 70,
+    "cat": "geography",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quel fleuve traverse Paris ?",
+    "ref": "La Seine",
+    "regex": "\\bseine\\b"
+  },
+  {
+    "id": "klite213",
+    "fact_id": 71,
+    "cat": "geography",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая река протекает через Лондон?",
+    "ref": "Темза",
+    "regex": "темз"
+  },
+  {
+    "id": "klite214",
+    "fact_id": 71,
+    "cat": "geography",
+    "lang": "en",
+    "think": false,
+    "prompt": "Which river flows through London?",
+    "ref": "The Thames",
+    "regex": "\\bthames\\b"
+  },
+  {
+    "id": "klite215",
+    "fact_id": 71,
+    "cat": "geography",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quel fleuve traverse Londres ?",
+    "ref": "La Tamise",
+    "regex": "\\btamise\\b"
+  },
+  {
+    "id": "klite216",
+    "fact_id": 72,
+    "cat": "biology",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какой орган перекачивает кровь по организму человека?",
+    "ref": "Сердце",
+    "regex": "сердц"
+  },
+  {
+    "id": "klite217",
+    "fact_id": 72,
+    "cat": "biology",
+    "lang": "en",
+    "think": true,
+    "prompt": "Which organ pumps blood through the human body?",
+    "ref": "The heart",
+    "regex": "\\bheart\\b"
+  },
+  {
+    "id": "klite218",
+    "fact_id": 72,
+    "cat": "biology",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quel organe pompe le sang dans le corps humain ?",
+    "ref": "Le cœur",
+    "regex": "c[oœ]ur"
+  },
+  {
+    "id": "klite219",
+    "fact_id": 73,
+    "cat": "biology",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какие органы отвечают за дыхание человека?",
+    "ref": "Лёгкие",
+    "regex": "л[её]гк"
+  },
+  {
+    "id": "klite220",
+    "fact_id": 73,
+    "cat": "biology",
+    "lang": "en",
+    "think": false,
+    "prompt": "Which organs are responsible for breathing in humans?",
+    "ref": "The lungs",
+    "regex": "\\blungs?\\b"
+  },
+  {
+    "id": "klite221",
+    "fact_id": 73,
+    "cat": "biology",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quels organes sont responsables de la respiration chez l'humain ?",
+    "ref": "Les poumons",
+    "regex": "\\bpoumons?\\b"
+  },
+  {
+    "id": "klite222",
+    "fact_id": 74,
+    "cat": "biology",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Сколько ног у паука?",
+    "ref": "8",
+    "regex": "\\b8\\b|восемь"
+  },
+  {
+    "id": "klite223",
+    "fact_id": 74,
+    "cat": "biology",
+    "lang": "en",
+    "think": true,
+    "prompt": "How many legs does a spider have?",
+    "ref": "8",
+    "regex": "\\b8\\b|\\beight\\b"
+  },
+  {
+    "id": "klite224",
+    "fact_id": 74,
+    "cat": "biology",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Combien de pattes a une araignée ?",
+    "ref": "8",
+    "regex": "\\b8\\b|\\bhuit\\b"
+  },
+  {
+    "id": "klite225",
+    "fact_id": 75,
+    "cat": "biology",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Сколько ног у насекомого?",
+    "ref": "6",
+    "regex": "\\b6\\b|шесть"
+  },
+  {
+    "id": "klite226",
+    "fact_id": 75,
+    "cat": "biology",
+    "lang": "en",
+    "think": false,
+    "prompt": "How many legs does an insect have?",
+    "ref": "6",
+    "regex": "\\b6\\b|\\bsix\\b"
+  },
+  {
+    "id": "klite227",
+    "fact_id": 75,
+    "cat": "biology",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Combien de pattes a un insecte ?",
+    "ref": "6",
+    "regex": "\\b6\\b|\\bsix\\b"
+  },
+  {
+    "id": "klite228",
+    "fact_id": 76,
+    "cat": "biology",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какое самое большое животное на Земле?",
+    "ref": "Синий кит",
+    "regex": "кит"
+  },
+  {
+    "id": "klite229",
+    "fact_id": 76,
+    "cat": "biology",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the largest animal on Earth?",
+    "ref": "Blue whale",
+    "regex": "\\bwhale\\b"
+  },
+  {
+    "id": "klite230",
+    "fact_id": 76,
+    "cat": "biology",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quel est le plus grand animal sur Terre ?",
+    "ref": "La baleine bleue",
+    "regex": "\\bbaleine\\b"
+  },
+  {
+    "id": "klite231",
+    "fact_id": 77,
+    "cat": "biology",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какое самое быстрое наземное животное?",
+    "ref": "Гепард",
+    "regex": "гепард"
+  },
+  {
+    "id": "klite232",
+    "fact_id": 77,
+    "cat": "biology",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the fastest land animal?",
+    "ref": "Cheetah",
+    "regex": "\\bcheetah\\b"
+  },
+  {
+    "id": "klite233",
+    "fact_id": 77,
+    "cat": "biology",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quel est l'animal terrestre le plus rapide ?",
+    "ref": "Le guépard",
+    "regex": "gu[eé]pard"
+  },
+  {
+    "id": "klite234",
+    "fact_id": 78,
+    "cat": "biology",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Кит — это рыба или млекопитающее?",
+    "ref": "Млекопитающее",
+    "regex": "млекопитающ"
+  },
+  {
+    "id": "klite235",
+    "fact_id": 78,
+    "cat": "biology",
+    "lang": "en",
+    "think": true,
+    "prompt": "Is a whale a fish or a mammal?",
+    "ref": "Mammal",
+    "regex": "\\bmammal\\b"
+  },
+  {
+    "id": "klite236",
+    "fact_id": 78,
+    "cat": "biology",
+    "lang": "fr",
+    "think": false,
+    "prompt": "La baleine est-elle un poisson ou un mammifère ?",
+    "ref": "Un mammifère",
+    "regex": "mammif[eè]re"
+  },
+  {
+    "id": "klite237",
+    "fact_id": 79,
+    "cat": "biology",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Как называется процесс, с помощью которого растения получают энергию от солнечного света?",
+    "ref": "Фотосинтез",
+    "regex": "фотосинтез"
+  },
+  {
+    "id": "klite238",
+    "fact_id": 79,
+    "cat": "biology",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the process by which plants make food using sunlight?",
+    "ref": "Photosynthesis",
+    "regex": "photosynthesis"
+  },
+  {
+    "id": "klite239",
+    "fact_id": 79,
+    "cat": "biology",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Comment s'appelle le processus par lequel les plantes utilisent la lumière du soleil ?",
+    "ref": "La photosynthèse",
+    "regex": "photosynth[eè]se"
+  },
+  {
+    "id": "klite240",
+    "fact_id": 80,
+    "cat": "biology",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какой самый большой орган человеческого тела?",
+    "ref": "Кожа",
+    "regex": "\\bкож[аеиу]\\b"
+  },
+  {
+    "id": "klite241",
+    "fact_id": 80,
+    "cat": "biology",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the largest organ of the human body?",
+    "ref": "The skin",
+    "regex": "\\bskin\\b"
+  },
+  {
+    "id": "klite242",
+    "fact_id": 80,
+    "cat": "biology",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quel est le plus grand organe du corps humain ?",
+    "ref": "La peau",
+    "regex": "\\bpeau\\b"
+  },
+  {
+    "id": "klite243",
+    "fact_id": 81,
+    "cat": "biology",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какой пигмент делает листья растений зелёными?",
+    "ref": "Хлорофилл",
+    "regex": "хлорофил"
+  },
+  {
+    "id": "klite244",
+    "fact_id": 81,
+    "cat": "biology",
+    "lang": "en",
+    "think": false,
+    "prompt": "What pigment makes plant leaves green?",
+    "ref": "Chlorophyll",
+    "regex": "chlorophyll"
+  },
+  {
+    "id": "klite245",
+    "fact_id": 81,
+    "cat": "biology",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quel pigment donne aux feuilles leur couleur verte ?",
+    "ref": "La chlorophylle",
+    "regex": "chlorophylle"
+  },
+  {
+    "id": "klite246",
+    "fact_id": 82,
+    "cat": "biology",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая самая высокая наземная птица, не умеющая летать?",
+    "ref": "Страус",
+    "regex": "страус"
+  },
+  {
+    "id": "klite247",
+    "fact_id": 82,
+    "cat": "biology",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the largest flightless bird?",
+    "ref": "Ostrich",
+    "regex": "\\bostrich\\b"
+  },
+  {
+    "id": "klite248",
+    "fact_id": 82,
+    "cat": "biology",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quel est le plus grand oiseau incapable de voler ?",
+    "ref": "L'autruche",
+    "regex": "\\bautruche\\b"
+  },
+  {
+    "id": "klite249",
+    "fact_id": 83,
+    "cat": "biology",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какой орган в теле человека управляет мыслями и нервной системой?",
+    "ref": "Мозг",
+    "regex": "мозг"
+  },
+  {
+    "id": "klite250",
+    "fact_id": 83,
+    "cat": "biology",
+    "lang": "en",
+    "think": false,
+    "prompt": "Which organ controls thoughts and the nervous system?",
+    "ref": "The brain",
+    "regex": "\\bbrain\\b"
+  },
+  {
+    "id": "klite251",
+    "fact_id": 83,
+    "cat": "biology",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quel organe contrôle la pensée et le système nerveux ?",
+    "ref": "Le cerveau",
+    "regex": "\\bcerveau\\b"
+  },
+  {
+    "id": "klite252",
+    "fact_id": 84,
+    "cat": "units",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Сколько минут в одном часе?",
+    "ref": "60",
+    "regex": "\\b60\\b|шестьдесят"
+  },
+  {
+    "id": "klite253",
+    "fact_id": 84,
+    "cat": "units",
+    "lang": "en",
+    "think": true,
+    "prompt": "How many minutes are in one hour?",
+    "ref": "60",
+    "regex": "\\b60\\b|sixty"
+  },
+  {
+    "id": "klite254",
+    "fact_id": 84,
+    "cat": "units",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Combien de minutes y a-t-il dans une heure ?",
+    "ref": "60",
+    "regex": "\\b60\\b|soixante"
+  },
+  {
+    "id": "klite255",
+    "fact_id": 85,
+    "cat": "units",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Сколько часов в одних сутках?",
+    "ref": "24",
+    "regex": "\\b24\\b|двадцать четыре"
+  },
+  {
+    "id": "klite256",
+    "fact_id": 85,
+    "cat": "units",
+    "lang": "en",
+    "think": false,
+    "prompt": "How many hours are in one day?",
+    "ref": "24",
+    "regex": "\\b24\\b|twenty[- ]four"
+  },
+  {
+    "id": "klite257",
+    "fact_id": 85,
+    "cat": "units",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Combien d'heures y a-t-il dans une journée ?",
+    "ref": "24",
+    "regex": "\\b24\\b|vingt[- ]quatre"
+  },
+  {
+    "id": "klite258",
+    "fact_id": 86,
+    "cat": "units",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Сколько дней в одной неделе?",
+    "ref": "7",
+    "regex": "\\b7\\b|семь"
+  },
+  {
+    "id": "klite259",
+    "fact_id": 86,
+    "cat": "units",
+    "lang": "en",
+    "think": true,
+    "prompt": "How many days are in a week?",
+    "ref": "7",
+    "regex": "\\b7\\b|\\bseven\\b"
+  },
+  {
+    "id": "klite260",
+    "fact_id": 86,
+    "cat": "units",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Combien de jours y a-t-il dans une semaine ?",
+    "ref": "7",
+    "regex": "\\b7\\b|\\bsept\\b"
+  },
+  {
+    "id": "klite261",
+    "fact_id": 87,
+    "cat": "units",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Сколько месяцев в одном году?",
+    "ref": "12",
+    "regex": "\\b12\\b|двенадцат"
+  },
+  {
+    "id": "klite262",
+    "fact_id": 87,
+    "cat": "units",
+    "lang": "en",
+    "think": false,
+    "prompt": "How many months are in a year?",
+    "ref": "12",
+    "regex": "\\b12\\b|\\btwelve\\b"
+  },
+  {
+    "id": "klite263",
+    "fact_id": 87,
+    "cat": "units",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Combien de mois y a-t-il dans une année ?",
+    "ref": "12",
+    "regex": "\\b12\\b|\\bdouze\\b"
+  },
+  {
+    "id": "klite264",
+    "fact_id": 88,
+    "cat": "units",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Сколько дней в обычном (не високосном) году?",
+    "ref": "365",
+    "regex": "\\b365\\b"
+  },
+  {
+    "id": "klite265",
+    "fact_id": 88,
+    "cat": "units",
+    "lang": "en",
+    "think": true,
+    "prompt": "How many days are in a normal (non-leap) year?",
+    "ref": "365",
+    "regex": "\\b365\\b"
+  },
+  {
+    "id": "klite266",
+    "fact_id": 88,
+    "cat": "units",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Combien de jours y a-t-il dans une année normale (non bissextile) ?",
+    "ref": "365",
+    "regex": "\\b365\\b"
+  },
+  {
+    "id": "klite267",
+    "fact_id": 89,
+    "cat": "units",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Сколько секунд в одной минуте?",
+    "ref": "60",
+    "regex": "\\b60\\b|шестьдесят"
+  },
+  {
+    "id": "klite268",
+    "fact_id": 89,
+    "cat": "units",
+    "lang": "en",
+    "think": false,
+    "prompt": "How many seconds are in one minute?",
+    "ref": "60",
+    "regex": "\\b60\\b|sixty"
+  },
+  {
+    "id": "klite269",
+    "fact_id": 89,
+    "cat": "units",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Combien de secondes y a-t-il dans une minute ?",
+    "ref": "60",
+    "regex": "\\b60\\b|soixante"
+  },
+  {
+    "id": "klite270",
+    "fact_id": 90,
+    "cat": "units",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Сколько метров в одном километре?",
+    "ref": "1000",
+    "regex": "\\b1\\s?000\\b|тысяч"
+  },
+  {
+    "id": "klite271",
+    "fact_id": 90,
+    "cat": "units",
+    "lang": "en",
+    "think": true,
+    "prompt": "How many meters are in one kilometer?",
+    "ref": "1000",
+    "regex": "\\b1[,\\s]?000\\b|thousand"
+  },
+  {
+    "id": "klite272",
+    "fact_id": 90,
+    "cat": "units",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Combien de mètres y a-t-il dans un kilomètre ?",
+    "ref": "1000",
+    "regex": "\\b1[\\s.]?000\\b|\\bmille\\b"
+  },
+  {
+    "id": "klite273",
+    "fact_id": 91,
+    "cat": "units",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Сколько сантиметров в одном метре?",
+    "ref": "100",
+    "regex": "\\b100\\b|\\bсто\\b"
+  },
+  {
+    "id": "klite274",
+    "fact_id": 91,
+    "cat": "units",
+    "lang": "en",
+    "think": false,
+    "prompt": "How many centimeters are in one meter?",
+    "ref": "100",
+    "regex": "\\b100\\b|hundred"
+  },
+  {
+    "id": "klite275",
+    "fact_id": 91,
+    "cat": "units",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Combien de centimètres y a-t-il dans un mètre ?",
+    "ref": "100",
+    "regex": "\\b100\\b|\\bcent\\b"
+  },
+  {
+    "id": "klite276",
+    "fact_id": 92,
+    "cat": "units",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Сколько граммов в одном килограмме?",
+    "ref": "1000",
+    "regex": "\\b1\\s?000\\b|тысяч"
+  },
+  {
+    "id": "klite277",
+    "fact_id": 92,
+    "cat": "units",
+    "lang": "en",
+    "think": true,
+    "prompt": "How many grams are in one kilogram?",
+    "ref": "1000",
+    "regex": "\\b1[,\\s]?000\\b|thousand"
+  },
+  {
+    "id": "klite278",
+    "fact_id": 92,
+    "cat": "units",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Combien de grammes y a-t-il dans un kilogramme ?",
+    "ref": "1000",
+    "regex": "\\b1[\\s.]?000\\b|\\bmille\\b"
+  },
+  {
+    "id": "klite279",
+    "fact_id": 93,
+    "cat": "units",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Сколько градусов составляет прямой угол?",
+    "ref": "90",
+    "regex": "\\b90\\b|девяносто"
+  },
+  {
+    "id": "klite280",
+    "fact_id": 93,
+    "cat": "units",
+    "lang": "en",
+    "think": false,
+    "prompt": "How many degrees are in a right angle?",
+    "ref": "90",
+    "regex": "\\b90\\b|ninety"
+  },
+  {
+    "id": "klite281",
+    "fact_id": 93,
+    "cat": "units",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Combien de degrés mesure un angle droit ?",
+    "ref": "90",
+    "regex": "\\b90\\b|quatre-vingt-dix"
+  },
+  {
+    "id": "klite282",
+    "fact_id": 94,
+    "cat": "units",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Чему равна сумма углов треугольника?",
+    "ref": "180°",
+    "regex": "\\b180\\b"
+  },
+  {
+    "id": "klite283",
+    "fact_id": 94,
+    "cat": "units",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the sum of the angles in a triangle?",
+    "ref": "180°",
+    "regex": "\\b180\\b"
+  },
+  {
+    "id": "klite284",
+    "fact_id": 94,
+    "cat": "units",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la somme des angles d'un triangle ?",
+    "ref": "180°",
+    "regex": "\\b180\\b"
+  },
+  {
+    "id": "klite285",
+    "fact_id": 95,
+    "cat": "units",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Сколько сторон у квадрата?",
+    "ref": "4",
+    "regex": "\\b4\\b|четыре"
+  },
+  {
+    "id": "klite286",
+    "fact_id": 95,
+    "cat": "units",
+    "lang": "en",
+    "think": false,
+    "prompt": "How many sides does a square have?",
+    "ref": "4",
+    "regex": "\\b4\\b|\\bfour\\b"
+  },
+  {
+    "id": "klite287",
+    "fact_id": 95,
+    "cat": "units",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Combien de côtés a un carré ?",
+    "ref": "4",
+    "regex": "\\b4\\b|\\bquatre\\b"
+  },
+  {
+    "id": "klite288",
+    "fact_id": 96,
+    "cat": "units",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Сколько сторон у треугольника?",
+    "ref": "3",
+    "regex": "\\b3\\b|\\bтри\\b"
+  },
+  {
+    "id": "klite289",
+    "fact_id": 96,
+    "cat": "units",
+    "lang": "en",
+    "think": true,
+    "prompt": "How many sides does a triangle have?",
+    "ref": "3",
+    "regex": "\\b3\\b|\\bthree\\b"
+  },
+  {
+    "id": "klite290",
+    "fact_id": 96,
+    "cat": "units",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Combien de côtés a un triangle ?",
+    "ref": "3",
+    "regex": "\\b3\\b|\\btrois\\b"
+  },
+  {
+    "id": "klite291",
+    "fact_id": 97,
+    "cat": "units",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Сколько градусов в полном круге?",
+    "ref": "360",
+    "regex": "\\b360\\b"
+  },
+  {
+    "id": "klite292",
+    "fact_id": 97,
+    "cat": "units",
+    "lang": "en",
+    "think": false,
+    "prompt": "How many degrees are in a full circle?",
+    "ref": "360",
+    "regex": "\\b360\\b"
+  },
+  {
+    "id": "klite293",
+    "fact_id": 97,
+    "cat": "units",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Combien de degrés y a-t-il dans un cercle complet ?",
+    "ref": "360",
+    "regex": "\\b360\\b"
+  },
+  {
+    "id": "klite294",
+    "fact_id": 98,
+    "cat": "culture",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Кто написал роман «Война и мир»?",
+    "ref": "Лев Толстой",
+    "regex": "толсто"
+  },
+  {
+    "id": "klite295",
+    "fact_id": 98,
+    "cat": "culture",
+    "lang": "en",
+    "think": true,
+    "prompt": "Who wrote the novel 'War and Peace'?",
+    "ref": "Leo Tolstoy",
+    "regex": "tolstoy"
+  },
+  {
+    "id": "klite296",
+    "fact_id": 98,
+    "cat": "culture",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Qui a écrit le roman « Guerre et Paix » ?",
+    "ref": "Léon Tolstoï",
+    "regex": "tolsto[iï]"
+  },
+  {
+    "id": "klite297",
+    "fact_id": 99,
+    "cat": "culture",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Кто написал пьесу «Ромео и Джульетта»?",
+    "ref": "Уильям Шекспир",
+    "regex": "шекспир"
+  },
+  {
+    "id": "klite298",
+    "fact_id": 99,
+    "cat": "culture",
+    "lang": "en",
+    "think": false,
+    "prompt": "Who wrote the play 'Romeo and Juliet'?",
+    "ref": "William Shakespeare",
+    "regex": "shakespeare"
+  },
+  {
+    "id": "klite299",
+    "fact_id": 99,
+    "cat": "culture",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Qui a écrit la pièce « Roméo et Juliette » ?",
+    "ref": "William Shakespeare",
+    "regex": "shakespeare"
+  },
+  {
+    "id": "klite300",
+    "fact_id": 100,
+    "cat": "culture",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Кто написал картину «Мона Лиза»?",
+    "ref": "Леонардо да Винчи",
+    "regex": "да винчи|леонардо"
+  },
+  {
+    "id": "klite301",
+    "fact_id": 100,
+    "cat": "culture",
+    "lang": "en",
+    "think": true,
+    "prompt": "Who painted the 'Mona Lisa'?",
+    "ref": "Leonardo da Vinci",
+    "regex": "da vinci|leonardo"
+  },
+  {
+    "id": "klite302",
+    "fact_id": 100,
+    "cat": "culture",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Qui a peint la « Joconde » (Mona Lisa) ?",
+    "ref": "Léonard de Vinci",
+    "regex": "de vinci|l[eé]onard"
+  },
+  {
+    "id": "klite303",
+    "fact_id": 101,
+    "cat": "culture",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Кто создал теорию относительности?",
+    "ref": "Альберт Эйнштейн",
+    "regex": "эйнштейн"
+  },
+  {
+    "id": "klite304",
+    "fact_id": 101,
+    "cat": "culture",
+    "lang": "en",
+    "think": false,
+    "prompt": "Who developed the theory of relativity?",
+    "ref": "Albert Einstein",
+    "regex": "einstein"
+  },
+  {
+    "id": "klite305",
+    "fact_id": 101,
+    "cat": "culture",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Qui a développé la théorie de la relativité ?",
+    "ref": "Albert Einstein",
+    "regex": "einstein"
+  },
+  {
+    "id": "klite306",
+    "fact_id": 102,
+    "cat": "culture",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Кто открыл закон всемирного тяготения?",
+    "ref": "Исаак Ньютон",
+    "regex": "ньютон"
+  },
+  {
+    "id": "klite307",
+    "fact_id": 102,
+    "cat": "culture",
+    "lang": "en",
+    "think": true,
+    "prompt": "Who formulated the law of universal gravitation?",
+    "ref": "Isaac Newton",
+    "regex": "newton"
+  },
+  {
+    "id": "klite308",
+    "fact_id": 102,
+    "cat": "culture",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Qui a formulé la loi de la gravitation universelle ?",
+    "ref": "Isaac Newton",
+    "regex": "newton"
+  },
+  {
+    "id": "klite309",
+    "fact_id": 103,
+    "cat": "culture",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Кто создал периодическую таблицу химических элементов?",
+    "ref": "Дмитрий Менделеев",
+    "regex": "менделеев"
+  },
+  {
+    "id": "klite310",
+    "fact_id": 103,
+    "cat": "culture",
+    "lang": "en",
+    "think": false,
+    "prompt": "Who created the periodic table of chemical elements?",
+    "ref": "Dmitri Mendeleev",
+    "regex": "mendeleev"
+  },
+  {
+    "id": "klite311",
+    "fact_id": 103,
+    "cat": "culture",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Qui a créé le tableau périodique des éléments ?",
+    "ref": "Dmitri Mendeleïev",
+    "regex": "mendele[iï]ev"
+  },
+  {
+    "id": "klite312",
+    "fact_id": 104,
+    "cat": "culture",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Кто написал роман «Преступление и наказание»?",
+    "ref": "Фёдор Достоевский",
+    "regex": "достоевск"
+  },
+  {
+    "id": "klite313",
+    "fact_id": 104,
+    "cat": "culture",
+    "lang": "en",
+    "think": true,
+    "prompt": "Who wrote the novel 'Crime and Punishment'?",
+    "ref": "Fyodor Dostoevsky",
+    "regex": "dostoevsk|dostoyevsk"
+  },
+  {
+    "id": "klite314",
+    "fact_id": 104,
+    "cat": "culture",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Qui a écrit le roman « Crime et Châtiment » ?",
+    "ref": "Fiodor Dostoïevski",
+    "regex": "dosto[iï]evsk"
+  },
+  {
+    "id": "klite315",
+    "fact_id": 105,
+    "cat": "culture",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Кто написал «Евгения Онегина»?",
+    "ref": "Александр Пушкин",
+    "regex": "пушкин"
+  },
+  {
+    "id": "klite316",
+    "fact_id": 105,
+    "cat": "culture",
+    "lang": "en",
+    "think": false,
+    "prompt": "Who wrote 'Eugene Onegin'?",
+    "ref": "Alexander Pushkin",
+    "regex": "pushkin"
+  },
+  {
+    "id": "klite317",
+    "fact_id": 105,
+    "cat": "culture",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Qui a écrit « Eugène Onéguine » ?",
+    "ref": "Alexandre Pouchkine",
+    "regex": "pouchkin"
+  },
+  {
+    "id": "klite318",
+    "fact_id": 106,
+    "cat": "culture",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Кто написал повесть «Маленький принц»?",
+    "ref": "Антуан де Сент-Экзюпери",
+    "regex": "экзюпери"
+  },
+  {
+    "id": "klite319",
+    "fact_id": 106,
+    "cat": "culture",
+    "lang": "en",
+    "think": true,
+    "prompt": "Who wrote 'The Little Prince'?",
+    "ref": "Antoine de Saint-Exupéry",
+    "regex": "saint-exup[eé]ry|exup[eé]ry"
+  },
+  {
+    "id": "klite320",
+    "fact_id": 106,
+    "cat": "culture",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Qui a écrit « Le Petit Prince » ?",
+    "ref": "Antoine de Saint-Exupéry",
+    "regex": "saint-exup[eé]ry|exup[eé]ry"
+  },
+  {
+    "id": "klite321",
+    "fact_id": 107,
+    "cat": "culture",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Кто написал роман «Отверженные»?",
+    "ref": "Виктор Гюго",
+    "regex": "гюго"
+  },
+  {
+    "id": "klite322",
+    "fact_id": 107,
+    "cat": "culture",
+    "lang": "en",
+    "think": false,
+    "prompt": "Who wrote the novel 'Les Misérables'?",
+    "ref": "Victor Hugo",
+    "regex": "\\bhugo\\b"
+  },
+  {
+    "id": "klite323",
+    "fact_id": 107,
+    "cat": "culture",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Qui a écrit le roman « Les Misérables » ?",
+    "ref": "Victor Hugo",
+    "regex": "\\bhugo\\b"
+  },
+  {
+    "id": "klite324",
+    "fact_id": 108,
+    "cat": "culture",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Кто написал книги о Гарри Поттере?",
+    "ref": "Джоан Роулинг",
+    "regex": "роулинг|rowling"
+  },
+  {
+    "id": "klite325",
+    "fact_id": 108,
+    "cat": "culture",
+    "lang": "en",
+    "think": true,
+    "prompt": "Who wrote the Harry Potter books?",
+    "ref": "J.K. Rowling",
+    "regex": "rowling"
+  },
+  {
+    "id": "klite326",
+    "fact_id": 108,
+    "cat": "culture",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Qui a écrit les livres Harry Potter ?",
+    "ref": "J.K. Rowling",
+    "regex": "rowling"
+  },
+  {
+    "id": "klite327",
+    "fact_id": 109,
+    "cat": "culture",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Кто написал «Властелин колец»?",
+    "ref": "Джон Толкин",
+    "regex": "толкин|толкиен|tolkien"
+  },
+  {
+    "id": "klite328",
+    "fact_id": 109,
+    "cat": "culture",
+    "lang": "en",
+    "think": false,
+    "prompt": "Who wrote 'The Lord of the Rings'?",
+    "ref": "J.R.R. Tolkien",
+    "regex": "tolkien"
+  },
+  {
+    "id": "klite329",
+    "fact_id": 109,
+    "cat": "culture",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Qui a écrit « Le Seigneur des anneaux » ?",
+    "ref": "J.R.R. Tolkien",
+    "regex": "tolkien"
+  },
+  {
+    "id": "klite330",
+    "fact_id": 110,
+    "cat": "basics",
+    "lang": "ru",
+    "think": false,
+    "prompt": "В каком году закончилась Вторая мировая война?",
+    "ref": "1945",
+    "regex": "\\b1945\\b"
+  },
+  {
+    "id": "klite331",
+    "fact_id": 110,
+    "cat": "basics",
+    "lang": "en",
+    "think": true,
+    "prompt": "In what year did World War II end?",
+    "ref": "1945",
+    "regex": "\\b1945\\b"
+  },
+  {
+    "id": "klite332",
+    "fact_id": 110,
+    "cat": "basics",
+    "lang": "fr",
+    "think": false,
+    "prompt": "En quelle année la Seconde Guerre mondiale s'est-elle terminée ?",
+    "ref": "1945",
+    "regex": "\\b1945\\b"
+  },
+  {
+    "id": "klite333",
+    "fact_id": 111,
+    "cat": "basics",
+    "lang": "ru",
+    "think": true,
+    "prompt": "В каком году началась Великая французская революция?",
+    "ref": "1789",
+    "regex": "\\b1789\\b"
+  },
+  {
+    "id": "klite334",
+    "fact_id": 111,
+    "cat": "basics",
+    "lang": "en",
+    "think": false,
+    "prompt": "In what year did the French Revolution begin?",
+    "ref": "1789",
+    "regex": "\\b1789\\b"
+  },
+  {
+    "id": "klite335",
+    "fact_id": 111,
+    "cat": "basics",
+    "lang": "fr",
+    "think": true,
+    "prompt": "En quelle année la Révolution française a-t-elle commencé ?",
+    "ref": "1789",
+    "regex": "\\b1789\\b"
+  },
+  {
+    "id": "klite336",
+    "fact_id": 112,
+    "cat": "basics",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Сколько цветов в радуге?",
+    "ref": "7",
+    "regex": "\\b7\\b|семь"
+  },
+  {
+    "id": "klite337",
+    "fact_id": 112,
+    "cat": "basics",
+    "lang": "en",
+    "think": true,
+    "prompt": "How many colors are in a rainbow?",
+    "ref": "7",
+    "regex": "\\b7\\b|\\bseven\\b"
+  },
+  {
+    "id": "klite338",
+    "fact_id": 112,
+    "cat": "basics",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Combien de couleurs y a-t-il dans un arc-en-ciel ?",
+    "ref": "7",
+    "regex": "\\b7\\b|\\bsept\\b"
+  },
+  {
+    "id": "klite339",
+    "fact_id": 113,
+    "cat": "basics",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какой цвет получится, если смешать синий и жёлтый?",
+    "ref": "Зелёный",
+    "regex": "зел[её]н"
+  },
+  {
+    "id": "klite340",
+    "fact_id": 113,
+    "cat": "basics",
+    "lang": "en",
+    "think": false,
+    "prompt": "What color do you get when you mix blue and yellow?",
+    "ref": "Green",
+    "regex": "\\bgreen\\b"
+  },
+  {
+    "id": "klite341",
+    "fact_id": 113,
+    "cat": "basics",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle couleur obtient-on en mélangeant le bleu et le jaune ?",
+    "ref": "Vert",
+    "regex": "\\bvert[es]?\\b"
+  },
+  {
+    "id": "klite342",
+    "fact_id": 114,
+    "cat": "basics",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какой цвет получится, если смешать красный и жёлтый?",
+    "ref": "Оранжевый",
+    "regex": "оранжев"
+  },
+  {
+    "id": "klite343",
+    "fact_id": 114,
+    "cat": "basics",
+    "lang": "en",
+    "think": true,
+    "prompt": "What color do you get when you mix red and yellow?",
+    "ref": "Orange",
+    "regex": "\\borange\\b"
+  },
+  {
+    "id": "klite344",
+    "fact_id": 114,
+    "cat": "basics",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle couleur obtient-on en mélangeant le rouge et le jaune ?",
+    "ref": "Orange",
+    "regex": "\\borange\\b"
+  },
+  {
+    "id": "klite345",
+    "fact_id": 115,
+    "cat": "basics",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какой цвет получится, если смешать красный и синий?",
+    "ref": "Фиолетовый",
+    "regex": "фиолетов|пурпур"
+  },
+  {
+    "id": "klite346",
+    "fact_id": 115,
+    "cat": "basics",
+    "lang": "en",
+    "think": false,
+    "prompt": "What color do you get when you mix red and blue?",
+    "ref": "Purple",
+    "regex": "\\bpurple\\b|\\bviolet\\b"
+  },
+  {
+    "id": "klite347",
+    "fact_id": 115,
+    "cat": "basics",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle couleur obtient-on en mélangeant le rouge et le bleu ?",
+    "ref": "Violet",
+    "regex": "\\bviolet"
+  },
+  {
+    "id": "klite348",
+    "fact_id": 116,
+    "cat": "basics",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Сколько колец на олимпийском флаге?",
+    "ref": "5",
+    "regex": "\\b5\\b|пять"
+  },
+  {
+    "id": "klite349",
+    "fact_id": 116,
+    "cat": "basics",
+    "lang": "en",
+    "think": true,
+    "prompt": "How many rings are on the Olympic flag?",
+    "ref": "5",
+    "regex": "\\b5\\b|\\bfive\\b"
+  },
+  {
+    "id": "klite350",
+    "fact_id": 116,
+    "cat": "basics",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Combien d'anneaux y a-t-il sur le drapeau olympique ?",
+    "ref": "5",
+    "regex": "\\b5\\b|\\bcinq\\b"
+  },
+  {
+    "id": "klite351",
+    "fact_id": 117,
+    "cat": "basics",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая валюта используется в Японии?",
+    "ref": "Иена",
+    "regex": "[ийе]ен"
+  },
+  {
+    "id": "klite352",
+    "fact_id": 117,
+    "cat": "basics",
+    "lang": "en",
+    "think": false,
+    "prompt": "What currency is used in Japan?",
+    "ref": "Yen",
+    "regex": "\\byen\\b"
+  },
+  {
+    "id": "klite353",
+    "fact_id": 117,
+    "cat": "basics",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle monnaie est utilisée au Japon ?",
+    "ref": "Le yen",
+    "regex": "\\byen\\b"
+  },
+  {
+    "id": "klite354",
+    "fact_id": 118,
+    "cat": "basics",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая валюта используется в Великобритании?",
+    "ref": "Фунт стерлингов",
+    "regex": "фунт"
+  },
+  {
+    "id": "klite355",
+    "fact_id": 118,
+    "cat": "basics",
+    "lang": "en",
+    "think": true,
+    "prompt": "What currency is used in the United Kingdom?",
+    "ref": "Pound sterling",
+    "regex": "\\bpound\\b|\\bgbp\\b"
+  },
+  {
+    "id": "klite356",
+    "fact_id": 118,
+    "cat": "basics",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle monnaie est utilisée au Royaume-Uni ?",
+    "ref": "La livre sterling",
+    "regex": "\\blivre\\b|\\bgbp\\b"
+  },
+  {
+    "id": "klite357",
+    "fact_id": 119,
+    "cat": "basics",
+    "lang": "ru",
+    "think": true,
+    "prompt": "На каком языке говорят в Бразилии?",
+    "ref": "Португальский",
+    "regex": "португальск"
+  },
+  {
+    "id": "klite358",
+    "fact_id": 119,
+    "cat": "basics",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the official language of Brazil?",
+    "ref": "Portuguese",
+    "regex": "portuguese"
+  },
+  {
+    "id": "klite359",
+    "fact_id": 119,
+    "cat": "basics",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la langue officielle du Brésil ?",
+    "ref": "Le portugais",
+    "regex": "portugais"
+  },
+  {
+    "id": "klite360",
+    "fact_id": 120,
+    "cat": "basics",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какой самый короткий месяц в году?",
+    "ref": "Февраль",
+    "regex": "феврал"
+  },
+  {
+    "id": "klite361",
+    "fact_id": 120,
+    "cat": "basics",
+    "lang": "en",
+    "think": true,
+    "prompt": "Which is the shortest month of the year?",
+    "ref": "February",
+    "regex": "february"
+  },
+  {
+    "id": "klite362",
+    "fact_id": 120,
+    "cat": "basics",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quel est le mois le plus court de l'année ?",
+    "ref": "Février",
+    "regex": "f[eé]vrier"
+  },
+  {
+    "id": "klite363",
+    "fact_id": 121,
+    "cat": "basics",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Сколько струн у классической гитары?",
+    "ref": "6",
+    "regex": "\\b6\\b|шесть"
+  },
+  {
+    "id": "klite364",
+    "fact_id": 121,
+    "cat": "basics",
+    "lang": "en",
+    "think": false,
+    "prompt": "How many strings does a standard guitar have?",
+    "ref": "6",
+    "regex": "\\b6\\b|\\bsix\\b"
+  },
+  {
+    "id": "klite365",
+    "fact_id": 121,
+    "cat": "basics",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Combien de cordes a une guitare classique ?",
+    "ref": "6",
+    "regex": "\\b6\\b|\\bsix\\b"
+  },
+  {
+    "id": "klite366",
+    "fact_id": 122,
+    "cat": "basics",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Сколько клеток на шахматной доске?",
+    "ref": "64",
+    "regex": "\\b64\\b"
+  },
+  {
+    "id": "klite367",
+    "fact_id": 122,
+    "cat": "basics",
+    "lang": "en",
+    "think": true,
+    "prompt": "How many squares are on a chessboard?",
+    "ref": "64",
+    "regex": "\\b64\\b"
+  },
+  {
+    "id": "klite368",
+    "fact_id": 122,
+    "cat": "basics",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Combien de cases y a-t-il sur un échiquier ?",
+    "ref": "64",
+    "regex": "\\b64\\b"
+  },
+  {
+    "id": "klite369",
+    "fact_id": 123,
+    "cat": "basics",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Сколько игроков одной футбольной команды одновременно на поле?",
+    "ref": "11",
+    "regex": "\\b11\\b|одиннадцат"
+  },
+  {
+    "id": "klite370",
+    "fact_id": 123,
+    "cat": "basics",
+    "lang": "en",
+    "think": false,
+    "prompt": "How many players from one football (soccer) team are on the pitch at once?",
+    "ref": "11",
+    "regex": "\\b11\\b|eleven"
+  },
+  {
+    "id": "klite371",
+    "fact_id": 123,
+    "cat": "basics",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Combien de joueurs d'une équipe de football sont sur le terrain en même temps ?",
+    "ref": "11",
+    "regex": "\\b11\\b|\\bonze\\b"
+  },
+  {
+    "id": "klite372",
+    "fact_id": 124,
+    "cat": "basics",
+    "lang": "ru",
+    "think": false,
+    "prompt": "На какой стороне света восходит Солнце?",
+    "ref": "На востоке",
+    "regex": "восток"
+  },
+  {
+    "id": "klite373",
+    "fact_id": 124,
+    "cat": "basics",
+    "lang": "en",
+    "think": true,
+    "prompt": "In which direction does the Sun rise?",
+    "ref": "East",
+    "regex": "\\beast\\b"
+  },
+  {
+    "id": "klite374",
+    "fact_id": 124,
+    "cat": "basics",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Dans quelle direction le Soleil se lève-t-il ?",
+    "ref": "À l'est",
+    "regex": "\\bl'est\\b|\\best\\b"
+  },
+  {
+    "id": "klite375",
+    "fact_id": 125,
+    "cat": "basics",
+    "lang": "ru",
+    "think": true,
+    "prompt": "На какой стороне света заходит Солнце?",
+    "ref": "На западе",
+    "regex": "запад"
+  },
+  {
+    "id": "klite376",
+    "fact_id": 125,
+    "cat": "basics",
+    "lang": "en",
+    "think": false,
+    "prompt": "In which direction does the Sun set?",
+    "ref": "West",
+    "regex": "\\bwest\\b"
+  },
+  {
+    "id": "klite377",
+    "fact_id": 125,
+    "cat": "basics",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Dans quelle direction le Soleil se couche-t-il ?",
+    "ref": "À l'ouest",
+    "regex": "\\bouest\\b"
+  },
+  {
+    "id": "klite378",
+    "fact_id": 126,
+    "cat": "physics",
+    "lang": "ru",
+    "think": false,
+    "prompt": "По какой формуле вычисляется скорость при равномерном движении?",
+    "ref": "v = s / t",
+    "regex": "[sd]\\s*/\\s*t|путь.{0,15}на время|расстояни.{0,15}на время"
+  },
+  {
+    "id": "klite379",
+    "fact_id": 126,
+    "cat": "physics",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the formula for speed given distance s (or d) and time t?",
+    "ref": "v = d / t",
+    "regex": "[ds]\\s*/\\s*t|distance.{0,15}time"
+  },
+  {
+    "id": "klite380",
+    "fact_id": 126,
+    "cat": "physics",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la formule de la vitesse en fonction de la distance d et du temps t ?",
+    "ref": "v = d / t",
+    "regex": "[ds]\\s*/\\s*t|distance.{0,15}temps"
+  },
+  {
+    "id": "klite381",
+    "fact_id": 127,
+    "cat": "physics",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какова формула второго закона Ньютона (связь силы, массы и ускорения)?",
+    "ref": "F = m * a",
+    "regex": "f\\s*=\\s*m\\s*[*·×]?\\s*a"
+  },
+  {
+    "id": "klite382",
+    "fact_id": 127,
+    "cat": "physics",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the formula for Newton's second law (force, mass, acceleration)?",
+    "ref": "F = m * a",
+    "regex": "f\\s*=\\s*m\\s*[*·×]?\\s*a"
+  },
+  {
+    "id": "klite383",
+    "fact_id": 127,
+    "cat": "physics",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la formule de la deuxième loi de Newton (force, masse, accélération) ?",
+    "ref": "F = m * a",
+    "regex": "f\\s*=\\s*m\\s*[*·×]?\\s*a"
+  },
+  {
+    "id": "klite384",
+    "fact_id": 128,
+    "cat": "physics",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какова знаменитая формула Эйнштейна для связи энергии и массы?",
+    "ref": "E = mc²",
+    "regex": "e\\s*=\\s*m\\s*[*·]?\\s*c\\s*(\\^2|²|2)"
+  },
+  {
+    "id": "klite385",
+    "fact_id": 128,
+    "cat": "physics",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is Einstein's famous formula relating energy and mass?",
+    "ref": "E = mc²",
+    "regex": "e\\s*=\\s*m\\s*[*·]?\\s*c\\s*(\\^2|²|2)"
+  },
+  {
+    "id": "klite386",
+    "fact_id": 128,
+    "cat": "physics",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la célèbre formule d'Einstein reliant l'énergie et la masse ?",
+    "ref": "E = mc²",
+    "regex": "e\\s*=\\s*m\\s*[*·]?\\s*c\\s*(\\^2|²|2)"
+  },
+  {
+    "id": "klite387",
+    "fact_id": 129,
+    "cat": "physics",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какова формула закона Ома для участка цепи?",
+    "ref": "I = U / R (или U = I * R)",
+    "regex": "i\\s*=\\s*[uv]\\s*/\\s*r|[uv]\\s*=\\s*(i\\s*[*·]?\\s*r|r\\s*[*·]?\\s*i)"
+  },
+  {
+    "id": "klite388",
+    "fact_id": 129,
+    "cat": "physics",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is Ohm's law formula relating voltage V, current I, and resistance R?",
+    "ref": "V = I * R (or I = V / R)",
+    "regex": "i\\s*=\\s*[vu]\\s*/\\s*r|[vu]\\s*=\\s*(i\\s*[*·]?\\s*r|r\\s*[*·]?\\s*i)"
+  },
+  {
+    "id": "klite389",
+    "fact_id": 129,
+    "cat": "physics",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la formule de la loi d'Ohm reliant tension U, intensité I et résistance R ?",
+    "ref": "U = R * I (ou I = U / R)",
+    "regex": "i\\s*=\\s*[uv]\\s*/\\s*r|[uv]\\s*=\\s*(i\\s*[*·]?\\s*r|r\\s*[*·]?\\s*i)"
+  },
+  {
+    "id": "klite390",
+    "fact_id": 130,
+    "cat": "physics",
+    "lang": "ru",
+    "think": false,
+    "prompt": "В каких единицах СИ измеряется сила?",
+    "ref": "Ньютон (Н)",
+    "regex": "ньютон|\\bн\\b|\\bn\\b"
+  },
+  {
+    "id": "klite391",
+    "fact_id": 130,
+    "cat": "physics",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the SI unit of force?",
+    "ref": "Newton (N)",
+    "regex": "newton|\\bn\\b"
+  },
+  {
+    "id": "klite392",
+    "fact_id": 130,
+    "cat": "physics",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est l'unité SI de la force ?",
+    "ref": "Le newton (N)",
+    "regex": "newton|\\bn\\b"
+  },
+  {
+    "id": "klite393",
+    "fact_id": 131,
+    "cat": "physics",
+    "lang": "ru",
+    "think": true,
+    "prompt": "В каких единицах СИ измеряется мощность?",
+    "ref": "Ватт (Вт)",
+    "regex": "ватт|\\bвт\\b|\\bw\\b"
+  },
+  {
+    "id": "klite394",
+    "fact_id": 131,
+    "cat": "physics",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the SI unit of power?",
+    "ref": "Watt (W)",
+    "regex": "\\bwatt|\\bw\\b"
+  },
+  {
+    "id": "klite395",
+    "fact_id": 131,
+    "cat": "physics",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est l'unité SI de la puissance ?",
+    "ref": "Le watt (W)",
+    "regex": "\\bwatt|\\bw\\b"
+  },
+  {
+    "id": "klite396",
+    "fact_id": 132,
+    "cat": "physics",
+    "lang": "ru",
+    "think": false,
+    "prompt": "В каких единицах СИ измеряется электрическое напряжение?",
+    "ref": "Вольт (В)",
+    "regex": "вольт|\\bv\\b"
+  },
+  {
+    "id": "klite397",
+    "fact_id": 132,
+    "cat": "physics",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the SI unit of electric voltage?",
+    "ref": "Volt (V)",
+    "regex": "\\bvolt|\\bv\\b"
+  },
+  {
+    "id": "klite398",
+    "fact_id": 132,
+    "cat": "physics",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est l'unité SI de la tension électrique ?",
+    "ref": "Le volt (V)",
+    "regex": "\\bvolt|\\bv\\b"
+  },
+  {
+    "id": "klite399",
+    "fact_id": 133,
+    "cat": "physics",
+    "lang": "ru",
+    "think": true,
+    "prompt": "В каких единицах СИ измеряется сила электрического тока?",
+    "ref": "Ампер (А)",
+    "regex": "ампер|\\bа\\b|\\ba\\b"
+  },
+  {
+    "id": "klite400",
+    "fact_id": 133,
+    "cat": "physics",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the SI unit of electric current?",
+    "ref": "Ampere (A)",
+    "regex": "\\bampere|\\bamp\\b"
+  },
+  {
+    "id": "klite401",
+    "fact_id": 133,
+    "cat": "physics",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est l'unité SI de l'intensité du courant électrique ?",
+    "ref": "L'ampère (A)",
+    "regex": "amp[eè]re"
+  },
+  {
+    "id": "klite402",
+    "fact_id": 134,
+    "cat": "physics",
+    "lang": "ru",
+    "think": false,
+    "prompt": "В каких единицах СИ измеряется электрическое сопротивление?",
+    "ref": "Ом",
+    "regex": "\\bом[ах]?\\b|ω"
+  },
+  {
+    "id": "klite403",
+    "fact_id": 134,
+    "cat": "physics",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the SI unit of electrical resistance?",
+    "ref": "Ohm",
+    "regex": "\\bohm|ω"
+  },
+  {
+    "id": "klite404",
+    "fact_id": 134,
+    "cat": "physics",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est l'unité SI de la résistance électrique ?",
+    "ref": "L'ohm",
+    "regex": "\\bohm|ω"
+  },
+  {
+    "id": "klite405",
+    "fact_id": 135,
+    "cat": "physics",
+    "lang": "ru",
+    "think": true,
+    "prompt": "В каких единицах СИ измеряется энергия и работа?",
+    "ref": "Джоуль (Дж)",
+    "regex": "джоул|\\bдж\\b"
+  },
+  {
+    "id": "klite406",
+    "fact_id": 135,
+    "cat": "physics",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the SI unit of energy and work?",
+    "ref": "Joule (J)",
+    "regex": "\\bjoule"
+  },
+  {
+    "id": "klite407",
+    "fact_id": 135,
+    "cat": "physics",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est l'unité SI de l'énergie et du travail ?",
+    "ref": "Le joule (J)",
+    "regex": "\\bjoule"
+  },
+  {
+    "id": "klite408",
+    "fact_id": 136,
+    "cat": "physics",
+    "lang": "ru",
+    "think": false,
+    "prompt": "В каких единицах СИ измеряется частота?",
+    "ref": "Герц (Гц)",
+    "regex": "герц|\\bгц\\b|\\bhz\\b"
+  },
+  {
+    "id": "klite409",
+    "fact_id": 136,
+    "cat": "physics",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the SI unit of frequency?",
+    "ref": "Hertz (Hz)",
+    "regex": "hertz|\\bhz\\b"
+  },
+  {
+    "id": "klite410",
+    "fact_id": 136,
+    "cat": "physics",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est l'unité SI de la fréquence ?",
+    "ref": "Le hertz (Hz)",
+    "regex": "hertz|\\bhz\\b"
+  },
+  {
+    "id": "klite411",
+    "fact_id": 137,
+    "cat": "physics",
+    "lang": "ru",
+    "think": true,
+    "prompt": "В каких единицах СИ измеряется давление?",
+    "ref": "Паскаль (Па)",
+    "regex": "паскал|\\bпа\\b|\\bpa\\b"
+  },
+  {
+    "id": "klite412",
+    "fact_id": 137,
+    "cat": "physics",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the SI unit of pressure?",
+    "ref": "Pascal (Pa)",
+    "regex": "pascal|\\bpa\\b"
+  },
+  {
+    "id": "klite413",
+    "fact_id": 137,
+    "cat": "physics",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est l'unité SI de la pression ?",
+    "ref": "Le pascal (Pa)",
+    "regex": "pascal|\\bpa\\b"
+  },
+  {
+    "id": "klite414",
+    "fact_id": 138,
+    "cat": "physics",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Чему примерно равно ускорение свободного падения у поверхности Земли (в м/с²)?",
+    "ref": "9,8 м/с²",
+    "regex": "9[.,]8|10\\s*м/с"
+  },
+  {
+    "id": "klite415",
+    "fact_id": 138,
+    "cat": "physics",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the approximate acceleration due to gravity near Earth's surface (in m/s²)?",
+    "ref": "9.8 m/s²",
+    "regex": "9\\.8"
+  },
+  {
+    "id": "klite416",
+    "fact_id": 138,
+    "cat": "physics",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la valeur approximative de l'accélération de la pesanteur sur Terre (en m/s²) ?",
+    "ref": "9,8 m/s²",
+    "regex": "9[.,]8"
+  },
+  {
+    "id": "klite417",
+    "fact_id": 139,
+    "cat": "physics",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Чему примерно равна скорость света в вакууме (в км/с)?",
+    "ref": "300 000 км/с",
+    "regex": "300\\s*000|299\\s*792|3\\s*[*·×]\\s*10\\^?8"
+  },
+  {
+    "id": "klite418",
+    "fact_id": 139,
+    "cat": "physics",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the approximate speed of light in a vacuum (in km/s)?",
+    "ref": "300,000 km/s",
+    "regex": "300[,\\s]?000|299[,\\s]?792|3\\s*[*·×]\\s*10\\^?8"
+  },
+  {
+    "id": "klite419",
+    "fact_id": 139,
+    "cat": "physics",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la vitesse approximative de la lumière dans le vide (en km/s) ?",
+    "ref": "300 000 km/s",
+    "regex": "300[\\s.]?000|299[\\s.]?792|3\\s*[*·×]\\s*10\\^?8"
+  },
+  {
+    "id": "klite420",
+    "fact_id": 140,
+    "cat": "physics",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Как взаимодействуют два одноимённых электрических заряда (например, + и +)?",
+    "ref": "Отталкиваются",
+    "regex": "отталкива"
+  },
+  {
+    "id": "klite421",
+    "fact_id": 140,
+    "cat": "physics",
+    "lang": "en",
+    "think": true,
+    "prompt": "How do two like electric charges (e.g. + and +) interact?",
+    "ref": "They repel each other",
+    "regex": "\\brepel"
+  },
+  {
+    "id": "klite422",
+    "fact_id": 140,
+    "cat": "physics",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Comment interagissent deux charges électriques de même signe (par ex. + et +) ?",
+    "ref": "Elles se repoussent",
+    "regex": "repouss"
+  },
+  {
+    "id": "klite423",
+    "fact_id": 141,
+    "cat": "physics",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Что быстрее: свет или звук?",
+    "ref": "Свет",
+    "regex": "свет"
+  },
+  {
+    "id": "klite424",
+    "fact_id": 141,
+    "cat": "physics",
+    "lang": "en",
+    "think": false,
+    "prompt": "Which is faster: light or sound?",
+    "ref": "Light",
+    "regex": "\\blight\\b"
+  },
+  {
+    "id": "klite425",
+    "fact_id": 141,
+    "cat": "physics",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Qu'est-ce qui est plus rapide : la lumière ou le son ?",
+    "ref": "La lumière",
+    "regex": "lumi[eè]re"
+  },
+  {
+    "id": "klite426",
+    "fact_id": 142,
+    "cat": "physics",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Как называется прибор для измерения температуры?",
+    "ref": "Термометр",
+    "regex": "термометр|градусник"
+  },
+  {
+    "id": "klite427",
+    "fact_id": 142,
+    "cat": "physics",
+    "lang": "en",
+    "think": true,
+    "prompt": "What instrument is used to measure temperature?",
+    "ref": "Thermometer",
+    "regex": "thermometer"
+  },
+  {
+    "id": "klite428",
+    "fact_id": 142,
+    "cat": "physics",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quel instrument sert à mesurer la température ?",
+    "ref": "Un thermomètre",
+    "regex": "thermom[eè]tre"
+  },
+  {
+    "id": "klite429",
+    "fact_id": 143,
+    "cat": "physics",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какой прибор измеряет атмосферное давление?",
+    "ref": "Барометр",
+    "regex": "барометр"
+  },
+  {
+    "id": "klite430",
+    "fact_id": 143,
+    "cat": "physics",
+    "lang": "en",
+    "think": false,
+    "prompt": "What instrument measures atmospheric pressure?",
+    "ref": "Barometer",
+    "regex": "barometer"
+  },
+  {
+    "id": "klite431",
+    "fact_id": 143,
+    "cat": "physics",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quel instrument mesure la pression atmosphérique ?",
+    "ref": "Un baromètre",
+    "regex": "barom[eè]tre"
+  },
+  {
+    "id": "klite432",
+    "fact_id": 144,
+    "cat": "physics",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какой заряд имеет электрон?",
+    "ref": "Отрицательный",
+    "regex": "отрицательн|минус|-1"
+  },
+  {
+    "id": "klite433",
+    "fact_id": 144,
+    "cat": "physics",
+    "lang": "en",
+    "think": true,
+    "prompt": "What electric charge does an electron have?",
+    "ref": "Negative",
+    "regex": "negative|-1"
+  },
+  {
+    "id": "klite434",
+    "fact_id": 144,
+    "cat": "physics",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la charge électrique d'un électron ?",
+    "ref": "Négative",
+    "regex": "n[eé]gative|-1"
+  },
+  {
+    "id": "klite435",
+    "fact_id": 145,
+    "cat": "physics",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какой заряд имеет протон?",
+    "ref": "Положительный",
+    "regex": "положительн|плюс|\\+1"
+  },
+  {
+    "id": "klite436",
+    "fact_id": 145,
+    "cat": "physics",
+    "lang": "en",
+    "think": false,
+    "prompt": "What electric charge does a proton have?",
+    "ref": "Positive",
+    "regex": "positive|\\+1"
+  },
+  {
+    "id": "klite437",
+    "fact_id": 145,
+    "cat": "physics",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la charge électrique d'un proton ?",
+    "ref": "Positive",
+    "regex": "positive|\\+1"
+  },
+  {
+    "id": "klite438",
+    "fact_id": 146,
+    "cat": "biology",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какая нормальная температура тела человека (в °C)?",
+    "ref": "36,6 °C (или 37 °C)",
+    "regex": "36[.,][56789]|37"
+  },
+  {
+    "id": "klite439",
+    "fact_id": 146,
+    "cat": "biology",
+    "lang": "en",
+    "think": true,
+    "prompt": "What is the normal human body temperature (in °C)?",
+    "ref": "37 °C (or 36.6 °C)",
+    "regex": "36\\.[56789]|37"
+  },
+  {
+    "id": "klite440",
+    "fact_id": 146,
+    "cat": "biology",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle est la température normale du corps humain (en °C) ?",
+    "ref": "37 °C (ou 36,6 °C)",
+    "regex": "36[.,][56789]|37"
+  },
+  {
+    "id": "klite441",
+    "fact_id": 147,
+    "cat": "biology",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Сколько зубов обычно у взрослого человека (включая зубы мудрости)?",
+    "ref": "32",
+    "regex": "\\b32\\b"
+  },
+  {
+    "id": "klite442",
+    "fact_id": 147,
+    "cat": "biology",
+    "lang": "en",
+    "think": false,
+    "prompt": "How many teeth does an adult human normally have (including wisdom teeth)?",
+    "ref": "32",
+    "regex": "\\b32\\b"
+  },
+  {
+    "id": "klite443",
+    "fact_id": 147,
+    "cat": "biology",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Combien de dents a normalement un humain adulte (dents de sagesse comprises) ?",
+    "ref": "32",
+    "regex": "\\b32\\b"
+  },
+  {
+    "id": "klite444",
+    "fact_id": 148,
+    "cat": "biology",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Сколько камер в сердце человека?",
+    "ref": "4",
+    "regex": "\\b4\\b|четыре"
+  },
+  {
+    "id": "klite445",
+    "fact_id": 148,
+    "cat": "biology",
+    "lang": "en",
+    "think": true,
+    "prompt": "How many chambers does the human heart have?",
+    "ref": "4",
+    "regex": "\\b4\\b|\\bfour\\b"
+  },
+  {
+    "id": "klite446",
+    "fact_id": 148,
+    "cat": "biology",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Combien de cavités le cœur humain possède-t-il ?",
+    "ref": "4",
+    "regex": "\\b4\\b|\\bquatre\\b"
+  },
+  {
+    "id": "klite447",
+    "fact_id": 149,
+    "cat": "biology",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая молекула хранит генетическую информацию в клетках?",
+    "ref": "ДНК",
+    "regex": "\\bднк\\b|\\bdna\\b"
+  },
+  {
+    "id": "klite448",
+    "fact_id": 149,
+    "cat": "biology",
+    "lang": "en",
+    "think": false,
+    "prompt": "Which molecule stores genetic information in cells?",
+    "ref": "DNA",
+    "regex": "\\bdna\\b"
+  },
+  {
+    "id": "klite449",
+    "fact_id": 149,
+    "cat": "biology",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle molécule stocke l'information génétique dans les cellules ?",
+    "ref": "L'ADN",
+    "regex": "\\badn\\b|\\bdna\\b"
+  },
+  {
+    "id": "klite450",
+    "fact_id": 150,
+    "cat": "biology",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какой белок в крови переносит кислород и придаёт крови красный цвет?",
+    "ref": "Гемоглобин",
+    "regex": "гемоглобин"
+  },
+  {
+    "id": "klite451",
+    "fact_id": 150,
+    "cat": "biology",
+    "lang": "en",
+    "think": true,
+    "prompt": "Which protein in red blood cells carries oxygen?",
+    "ref": "Hemoglobin",
+    "regex": "h[ae]moglobin"
+  },
+  {
+    "id": "klite452",
+    "fact_id": 150,
+    "cat": "biology",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle protéine dans le sang transporte l'oxygène ?",
+    "ref": "L'hémoglobine",
+    "regex": "h[eé]moglobine"
+  },
+  {
+    "id": "klite453",
+    "fact_id": 151,
+    "cat": "biology",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Во что превращается гусеница после стадии куколки?",
+    "ref": "В бабочку",
+    "regex": "бабочк|мотыл"
+  },
+  {
+    "id": "klite454",
+    "fact_id": 151,
+    "cat": "biology",
+    "lang": "en",
+    "think": false,
+    "prompt": "What does a caterpillar turn into after the pupa stage?",
+    "ref": "A butterfly",
+    "regex": "butterfly|moth"
+  },
+  {
+    "id": "klite455",
+    "fact_id": 151,
+    "cat": "biology",
+    "lang": "fr",
+    "think": true,
+    "prompt": "En quoi une chenille se transforme-t-elle après le stade de chrysalide ?",
+    "ref": "Un papillon",
+    "regex": "papillon"
+  },
+  {
+    "id": "klite456",
+    "fact_id": 152,
+    "cat": "biology",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Во что превращается головастик, когда вырастает?",
+    "ref": "В лягушку (или жабу)",
+    "regex": "лягушк|жаб"
+  },
+  {
+    "id": "klite457",
+    "fact_id": 152,
+    "cat": "biology",
+    "lang": "en",
+    "think": true,
+    "prompt": "What does a tadpole grow into?",
+    "ref": "A frog (or toad)",
+    "regex": "\\bfrog\\b|\\btoad\\b"
+  },
+  {
+    "id": "klite458",
+    "fact_id": 152,
+    "cat": "biology",
+    "lang": "fr",
+    "think": false,
+    "prompt": "En quoi un têtard se transforme-t-il en grandissant ?",
+    "ref": "Une grenouille (ou un crapaud)",
+    "regex": "grenouille|crapaud"
+  },
+  {
+    "id": "klite459",
+    "fact_id": 153,
+    "cat": "biology",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какое насекомое производит мёд?",
+    "ref": "Пчела",
+    "regex": "пч[её]л"
+  },
+  {
+    "id": "klite460",
+    "fact_id": 153,
+    "cat": "biology",
+    "lang": "en",
+    "think": false,
+    "prompt": "Which insect produces honey?",
+    "ref": "Bee",
+    "regex": "\\bbee"
+  },
+  {
+    "id": "klite461",
+    "fact_id": 153,
+    "cat": "biology",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quel insecte produit du miel ?",
+    "ref": "L'abeille",
+    "regex": "abeille"
+  },
+  {
+    "id": "klite462",
+    "fact_id": 154,
+    "cat": "biology",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Летучая мышь — это птица или млекопитающее?",
+    "ref": "Млекопитающее",
+    "regex": "млекопитающ"
+  },
+  {
+    "id": "klite463",
+    "fact_id": 154,
+    "cat": "biology",
+    "lang": "en",
+    "think": true,
+    "prompt": "Is a bat a bird or a mammal?",
+    "ref": "Mammal",
+    "regex": "\\bmammal"
+  },
+  {
+    "id": "klite464",
+    "fact_id": 154,
+    "cat": "biology",
+    "lang": "fr",
+    "think": false,
+    "prompt": "La chauve-souris est-elle un oiseau ou un mammifère ?",
+    "ref": "Un mammifère",
+    "regex": "mammif[eè]re"
+  },
+  {
+    "id": "klite465",
+    "fact_id": 155,
+    "cat": "biology",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Пингвин — это птица или рыба?",
+    "ref": "Птица",
+    "regex": "птиц"
+  },
+  {
+    "id": "klite466",
+    "fact_id": 155,
+    "cat": "biology",
+    "lang": "en",
+    "think": false,
+    "prompt": "Is a penguin a bird or a fish?",
+    "ref": "Bird",
+    "regex": "\\bbird\\b"
+  },
+  {
+    "id": "klite467",
+    "fact_id": 155,
+    "cat": "biology",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Le manchot (pingouin) est-il un oiseau ou un poisson ?",
+    "ref": "Un oiseau",
+    "regex": "oiseau"
+  },
+  {
+    "id": "klite468",
+    "fact_id": 156,
+    "cat": "biology",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Сколько костей примерно в скелете взрослого человека?",
+    "ref": "206",
+    "regex": "\\b20[0-9]\\b"
+  },
+  {
+    "id": "klite469",
+    "fact_id": 156,
+    "cat": "biology",
+    "lang": "en",
+    "think": true,
+    "prompt": "About how many bones are in the adult human skeleton?",
+    "ref": "206",
+    "regex": "\\b20[0-9]\\b"
+  },
+  {
+    "id": "klite470",
+    "fact_id": 156,
+    "cat": "biology",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Environ combien d'os y a-t-il dans le squelette humain adulte ?",
+    "ref": "206",
+    "regex": "\\b20[0-9]\\b"
+  },
+  {
+    "id": "klite471",
+    "fact_id": 157,
+    "cat": "biology",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какая самая маленькая единица строения живого организма?",
+    "ref": "Клетка",
+    "regex": "клетк"
+  },
+  {
+    "id": "klite472",
+    "fact_id": 157,
+    "cat": "biology",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the basic structural unit of all living organisms?",
+    "ref": "Cell",
+    "regex": "\\bcell\\b"
+  },
+  {
+    "id": "klite473",
+    "fact_id": 157,
+    "cat": "biology",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est l'unité de base de tous les organismes vivants ?",
+    "ref": "La cellule",
+    "regex": "cellule"
+  },
+  {
+    "id": "klite474",
+    "fact_id": 158,
+    "cat": "biology",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какой витамин особенно много содержится в лимонах и апельсинах?",
+    "ref": "Витамин C",
+    "regex": "витамин\\s*[cс]|\\b[cс]\\b|аскорбинов"
+  },
+  {
+    "id": "klite475",
+    "fact_id": 158,
+    "cat": "biology",
+    "lang": "en",
+    "think": true,
+    "prompt": "Which vitamin are lemons and oranges especially rich in?",
+    "ref": "Vitamin C",
+    "regex": "vitamin\\s*c|\\bc\\b"
+  },
+  {
+    "id": "klite476",
+    "fact_id": 158,
+    "cat": "biology",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle vitamine est particulièrement abondante dans les citrons et les oranges ?",
+    "ref": "La vitamine C",
+    "regex": "vitamine\\s*c|\\bc\\b"
+  },
+  {
+    "id": "klite477",
+    "fact_id": 159,
+    "cat": "biology",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какое животное имеет самую длинную шею?",
+    "ref": "Жираф",
+    "regex": "жираф"
+  },
+  {
+    "id": "klite478",
+    "fact_id": 159,
+    "cat": "biology",
+    "lang": "en",
+    "think": false,
+    "prompt": "Which animal has the longest neck?",
+    "ref": "Giraffe",
+    "regex": "giraffe"
+  },
+  {
+    "id": "klite479",
+    "fact_id": 159,
+    "cat": "biology",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quel animal a le plus long cou ?",
+    "ref": "La girafe",
+    "regex": "girafe"
+  },
+  {
+    "id": "klite480",
+    "fact_id": 160,
+    "cat": "biology",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какое растение является основной пищей большой панды?",
+    "ref": "Бамбук",
+    "regex": "бамбук"
+  },
+  {
+    "id": "klite481",
+    "fact_id": 160,
+    "cat": "biology",
+    "lang": "en",
+    "think": true,
+    "prompt": "What plant makes up almost the entire diet of a giant panda?",
+    "ref": "Bamboo",
+    "regex": "bamboo"
+  },
+  {
+    "id": "klite482",
+    "fact_id": 160,
+    "cat": "biology",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quelle plante constitue l'essentiel de l'alimentation du panda géant ?",
+    "ref": "Le bambou",
+    "regex": "bambou"
+  },
+  {
+    "id": "klite483",
+    "fact_id": 161,
+    "cat": "literature",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Кто написал роман «Мастер и Маргарита»?",
+    "ref": "Михаил Булгаков",
+    "regex": "булгаков"
+  },
+  {
+    "id": "klite484",
+    "fact_id": 161,
+    "cat": "literature",
+    "lang": "en",
+    "think": false,
+    "prompt": "Who wrote the novel 'The Master and Margarita'?",
+    "ref": "Mikhail Bulgakov",
+    "regex": "bulgakov"
+  },
+  {
+    "id": "klite485",
+    "fact_id": 161,
+    "cat": "literature",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Qui a écrit le roman « Le Maître et Marguerite » ?",
+    "ref": "Mikhaïl Boulgakov",
+    "regex": "boulgakov|bulgakov"
+  },
+  {
+    "id": "klite486",
+    "fact_id": 162,
+    "cat": "literature",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Кто написал роман «Дон Кихот»?",
+    "ref": "Мигель де Сервантес",
+    "regex": "сервантес"
+  },
+  {
+    "id": "klite487",
+    "fact_id": 162,
+    "cat": "literature",
+    "lang": "en",
+    "think": true,
+    "prompt": "Who wrote the novel 'Don Quixote'?",
+    "ref": "Miguel de Cervantes",
+    "regex": "cervantes"
+  },
+  {
+    "id": "klite488",
+    "fact_id": 162,
+    "cat": "literature",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Qui a écrit le roman « Don Quichotte » ?",
+    "ref": "Miguel de Cervantès",
+    "regex": "cervant[eè]s"
+  },
+  {
+    "id": "klite489",
+    "fact_id": 163,
+    "cat": "literature",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Кто написал антиутопию «1984»?",
+    "ref": "Джордж Оруэлл",
+    "regex": "оруэлл|orwell"
+  },
+  {
+    "id": "klite490",
+    "fact_id": 163,
+    "cat": "literature",
+    "lang": "en",
+    "think": false,
+    "prompt": "Who wrote the dystopian novel '1984'?",
+    "ref": "George Orwell",
+    "regex": "orwell"
+  },
+  {
+    "id": "klite491",
+    "fact_id": 163,
+    "cat": "literature",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Qui a écrit le roman dystopique « 1984 » ?",
+    "ref": "George Orwell",
+    "regex": "orwell"
+  },
+  {
+    "id": "klite492",
+    "fact_id": 164,
+    "cat": "literature",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Кто написал поэмы «Илиада» и «Одиссея»?",
+    "ref": "Гомер",
+    "regex": "гомер"
+  },
+  {
+    "id": "klite493",
+    "fact_id": 164,
+    "cat": "literature",
+    "lang": "en",
+    "think": true,
+    "prompt": "Who is credited with writing the 'Iliad' and the 'Odyssey'?",
+    "ref": "Homer",
+    "regex": "\\bhomer\\b"
+  },
+  {
+    "id": "klite494",
+    "fact_id": 164,
+    "cat": "literature",
+    "lang": "fr",
+    "think": false,
+    "prompt": "À qui attribue-t-on l'« Iliade » et l'« Odyssée » ?",
+    "ref": "Homère",
+    "regex": "hom[eè]re"
+  },
+  {
+    "id": "klite495",
+    "fact_id": 165,
+    "cat": "literature",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Кто написал трагедию «Гамлет»?",
+    "ref": "Уильям Шекспир",
+    "regex": "шекспир"
+  },
+  {
+    "id": "klite496",
+    "fact_id": 165,
+    "cat": "literature",
+    "lang": "en",
+    "think": false,
+    "prompt": "Who wrote the tragedy 'Hamlet'?",
+    "ref": "William Shakespeare",
+    "regex": "shakespeare"
+  },
+  {
+    "id": "klite497",
+    "fact_id": 165,
+    "cat": "literature",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Qui a écrit la tragédie « Hamlet » ?",
+    "ref": "William Shakespeare",
+    "regex": "shakespeare"
+  },
+  {
+    "id": "klite498",
+    "fact_id": 166,
+    "cat": "literature",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Кто написал роман «Три мушкетёра»?",
+    "ref": "Александр Дюма",
+    "regex": "дюма"
+  },
+  {
+    "id": "klite499",
+    "fact_id": 166,
+    "cat": "literature",
+    "lang": "en",
+    "think": true,
+    "prompt": "Who wrote 'The Three Musketeers'?",
+    "ref": "Alexandre Dumas",
+    "regex": "\\bdumas\\b"
+  },
+  {
+    "id": "klite500",
+    "fact_id": 166,
+    "cat": "literature",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Qui a écrit « Les Trois Mousquetaires » ?",
+    "ref": "Alexandre Dumas",
+    "regex": "\\bdumas\\b"
+  },
+  {
+    "id": "klite501",
+    "fact_id": 167,
+    "cat": "literature",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Кто написал «Божественную комедию»?",
+    "ref": "Данте Алигьери",
+    "regex": "данте"
+  },
+  {
+    "id": "klite502",
+    "fact_id": 167,
+    "cat": "literature",
+    "lang": "en",
+    "think": false,
+    "prompt": "Who wrote 'The Divine Comedy'?",
+    "ref": "Dante Alighieri",
+    "regex": "\\bdante\\b"
+  },
+  {
+    "id": "klite503",
+    "fact_id": 167,
+    "cat": "literature",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Qui a écrit la « Divine Comédie » ?",
+    "ref": "Dante Alighieri",
+    "regex": "\\bdante\\b"
+  },
+  {
+    "id": "klite504",
+    "fact_id": 168,
+    "cat": "literature",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Кто написал «Мёртвые души»?",
+    "ref": "Николай Гоголь",
+    "regex": "гогол"
+  },
+  {
+    "id": "klite505",
+    "fact_id": 168,
+    "cat": "literature",
+    "lang": "en",
+    "think": true,
+    "prompt": "Who wrote 'Dead Souls'?",
+    "ref": "Nikolai Gogol",
+    "regex": "\\bgogol\\b"
+  },
+  {
+    "id": "klite506",
+    "fact_id": 168,
+    "cat": "literature",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Qui a écrit « Les Âmes mortes » ?",
+    "ref": "Nicolas Gogol",
+    "regex": "\\bgogol\\b"
+  },
+  {
+    "id": "klite507",
+    "fact_id": 169,
+    "cat": "literature",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Кто придумал детектива Шерлока Холмса?",
+    "ref": "Артур Конан Дойл",
+    "regex": "конан дойл|дойл"
+  },
+  {
+    "id": "klite508",
+    "fact_id": 169,
+    "cat": "literature",
+    "lang": "en",
+    "think": false,
+    "prompt": "Who created the detective Sherlock Holmes?",
+    "ref": "Arthur Conan Doyle",
+    "regex": "conan doyle|doyle"
+  },
+  {
+    "id": "klite509",
+    "fact_id": 169,
+    "cat": "literature",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Qui a créé le détective Sherlock Holmes ?",
+    "ref": "Arthur Conan Doyle",
+    "regex": "conan doyle|doyle"
+  },
+  {
+    "id": "klite510",
+    "fact_id": 170,
+    "cat": "literature",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Кто написал «Фауста»?",
+    "ref": "Иоганн Вольфганг фон Гёте",
+    "regex": "г[её]те"
+  },
+  {
+    "id": "klite511",
+    "fact_id": 170,
+    "cat": "literature",
+    "lang": "en",
+    "think": true,
+    "prompt": "Who wrote 'Faust'?",
+    "ref": "Johann Wolfgang von Goethe",
+    "regex": "goethe"
+  },
+  {
+    "id": "klite512",
+    "fact_id": 170,
+    "cat": "literature",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Qui a écrit « Faust » ?",
+    "ref": "Johann Wolfgang von Goethe",
+    "regex": "goethe"
+  },
+  {
+    "id": "klite513",
+    "fact_id": 171,
+    "cat": "art",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Кто написал картину «Звёздная ночь»?",
+    "ref": "Винсент ван Гог",
+    "regex": "ван гог"
+  },
+  {
+    "id": "klite514",
+    "fact_id": 171,
+    "cat": "art",
+    "lang": "en",
+    "think": false,
+    "prompt": "Who painted 'The Starry Night'?",
+    "ref": "Vincent van Gogh",
+    "regex": "van gogh"
+  },
+  {
+    "id": "klite515",
+    "fact_id": 171,
+    "cat": "art",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Qui a peint « La Nuit étoilée » ?",
+    "ref": "Vincent van Gogh",
+    "regex": "van gogh"
+  },
+  {
+    "id": "klite516",
+    "fact_id": 172,
+    "cat": "art",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Кто написал картину «Чёрный квадрат»?",
+    "ref": "Казимир Малевич",
+    "regex": "малевич"
+  },
+  {
+    "id": "klite517",
+    "fact_id": 172,
+    "cat": "art",
+    "lang": "en",
+    "think": true,
+    "prompt": "Who painted 'Black Square'?",
+    "ref": "Kazimir Malevich",
+    "regex": "malevich"
+  },
+  {
+    "id": "klite518",
+    "fact_id": 172,
+    "cat": "art",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Qui a peint « Carré noir sur fond blanc » ?",
+    "ref": "Kasimir Malevitch",
+    "regex": "malevit"
+  },
+  {
+    "id": "klite519",
+    "fact_id": 173,
+    "cat": "art",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Кто написал балет «Лебединое озеро»?",
+    "ref": "Пётр Чайковский",
+    "regex": "чайковск"
+  },
+  {
+    "id": "klite520",
+    "fact_id": 173,
+    "cat": "art",
+    "lang": "en",
+    "think": false,
+    "prompt": "Who composed the ballet 'Swan Lake'?",
+    "ref": "Pyotr Tchaikovsky",
+    "regex": "tchaikovsky"
+  },
+  {
+    "id": "klite521",
+    "fact_id": 173,
+    "cat": "art",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Qui a composé le ballet « Le Lac des cygnes » ?",
+    "ref": "Piotr Ilitch Tchaïkovski",
+    "regex": "tcha[iï]kovsk"
+  },
+  {
+    "id": "klite522",
+    "fact_id": 174,
+    "cat": "art",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Сколько нот в классической музыкальной гамме (до, ре, ми...)?",
+    "ref": "7",
+    "regex": "\\b7\\b|семь"
+  },
+  {
+    "id": "klite523",
+    "fact_id": 174,
+    "cat": "art",
+    "lang": "en",
+    "think": true,
+    "prompt": "How many notes are in a standard musical scale (do, re, mi...)?",
+    "ref": "7",
+    "regex": "\\b7\\b|\\bseven\\b"
+  },
+  {
+    "id": "klite524",
+    "fact_id": 174,
+    "cat": "art",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Combien de notes y a-t-il dans une gamme musicale classique (do, ré, mi...) ?",
+    "ref": "7",
+    "regex": "\\b7\\b|\\bsept\\b"
+  },
+  {
+    "id": "klite525",
+    "fact_id": 175,
+    "cat": "art",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какой знаменитый немецкий композитор написал Девятую симфонию, будучи глухим?",
+    "ref": "Людвиг ван Бетховен",
+    "regex": "бетховен"
+  },
+  {
+    "id": "klite526",
+    "fact_id": 175,
+    "cat": "art",
+    "lang": "en",
+    "think": false,
+    "prompt": "Which famous German composer wrote his Ninth Symphony while deaf?",
+    "ref": "Ludwig van Beethoven",
+    "regex": "beethoven"
+  },
+  {
+    "id": "klite527",
+    "fact_id": 175,
+    "cat": "art",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quel célèbre compositeur allemand a écrit sa Neuvième Symphonie alors qu'il était sourd ?",
+    "ref": "Ludwig van Beethoven",
+    "regex": "beethoven"
+  },
+  {
+    "id": "klite528",
+    "fact_id": 176,
+    "cat": "history",
+    "lang": "ru",
+    "think": false,
+    "prompt": "В каком году Христофор Колумб достиг Америки?",
+    "ref": "1492",
+    "regex": "\\b1492\\b"
+  },
+  {
+    "id": "klite529",
+    "fact_id": 176,
+    "cat": "history",
+    "lang": "en",
+    "think": true,
+    "prompt": "In what year did Christopher Columbus reach the Americas?",
+    "ref": "1492",
+    "regex": "\\b1492\\b"
+  },
+  {
+    "id": "klite530",
+    "fact_id": 176,
+    "cat": "history",
+    "lang": "fr",
+    "think": false,
+    "prompt": "En quelle année Christophe Colomb a-t-il atteint l'Amérique ?",
+    "ref": "1492",
+    "regex": "\\b1492\\b"
+  },
+  {
+    "id": "klite531",
+    "fact_id": 177,
+    "cat": "history",
+    "lang": "ru",
+    "think": true,
+    "prompt": "В каком году началась Первая мировая война?",
+    "ref": "1914",
+    "regex": "\\b1914\\b"
+  },
+  {
+    "id": "klite532",
+    "fact_id": 177,
+    "cat": "history",
+    "lang": "en",
+    "think": false,
+    "prompt": "In what year did World War I begin?",
+    "ref": "1914",
+    "regex": "\\b1914\\b"
+  },
+  {
+    "id": "klite533",
+    "fact_id": 177,
+    "cat": "history",
+    "lang": "fr",
+    "think": true,
+    "prompt": "En quelle année la Première Guerre mondiale a-t-elle commencé ?",
+    "ref": "1914",
+    "regex": "\\b1914\\b"
+  },
+  {
+    "id": "klite534",
+    "fact_id": 178,
+    "cat": "history",
+    "lang": "ru",
+    "think": false,
+    "prompt": "В каком году началась Вторая мировая война?",
+    "ref": "1939",
+    "regex": "\\b1939\\b"
+  },
+  {
+    "id": "klite535",
+    "fact_id": 178,
+    "cat": "history",
+    "lang": "en",
+    "think": true,
+    "prompt": "In what year did World War II begin?",
+    "ref": "1939",
+    "regex": "\\b1939\\b"
+  },
+  {
+    "id": "klite536",
+    "fact_id": 178,
+    "cat": "history",
+    "lang": "fr",
+    "think": false,
+    "prompt": "En quelle année la Seconde Guerre mondiale a-t-elle commencé ?",
+    "ref": "1939",
+    "regex": "\\b1939\\b"
+  },
+  {
+    "id": "klite537",
+    "fact_id": 179,
+    "cat": "history",
+    "lang": "ru",
+    "think": true,
+    "prompt": "В каком году человек впервые высадился на Луну?",
+    "ref": "1969",
+    "regex": "\\b1969\\b"
+  },
+  {
+    "id": "klite538",
+    "fact_id": 179,
+    "cat": "history",
+    "lang": "en",
+    "think": false,
+    "prompt": "In what year did humans first land on the Moon?",
+    "ref": "1969",
+    "regex": "\\b1969\\b"
+  },
+  {
+    "id": "klite539",
+    "fact_id": 179,
+    "cat": "history",
+    "lang": "fr",
+    "think": true,
+    "prompt": "En quelle année l'homme a-t-il marché sur la Lune pour la première fois ?",
+    "ref": "1969",
+    "regex": "\\b1969\\b"
+  },
+  {
+    "id": "klite540",
+    "fact_id": 180,
+    "cat": "history",
+    "lang": "ru",
+    "think": false,
+    "prompt": "В каком году Юрий Гагарин совершил первый полёт в космос?",
+    "ref": "1961",
+    "regex": "\\b1961\\b"
+  },
+  {
+    "id": "klite541",
+    "fact_id": 180,
+    "cat": "history",
+    "lang": "en",
+    "think": true,
+    "prompt": "In what year did Yuri Gagarin make the first human spaceflight?",
+    "ref": "1961",
+    "regex": "\\b1961\\b"
+  },
+  {
+    "id": "klite542",
+    "fact_id": 180,
+    "cat": "history",
+    "lang": "fr",
+    "think": false,
+    "prompt": "En quelle année Youri Gagarine a-t-il effectué le premier vol spatial habité ?",
+    "ref": "1961",
+    "regex": "\\b1961\\b"
+  },
+  {
+    "id": "klite543",
+    "fact_id": 181,
+    "cat": "history",
+    "lang": "ru",
+    "think": true,
+    "prompt": "В каком году пала Берлинская стена?",
+    "ref": "1989",
+    "regex": "\\b1989\\b"
+  },
+  {
+    "id": "klite544",
+    "fact_id": 181,
+    "cat": "history",
+    "lang": "en",
+    "think": false,
+    "prompt": "In what year did the Berlin Wall fall?",
+    "ref": "1989",
+    "regex": "\\b1989\\b"
+  },
+  {
+    "id": "klite545",
+    "fact_id": 181,
+    "cat": "history",
+    "lang": "fr",
+    "think": true,
+    "prompt": "En quelle année le mur de Berlin est-il tombé ?",
+    "ref": "1989",
+    "regex": "\\b1989\\b"
+  },
+  {
+    "id": "klite546",
+    "fact_id": 182,
+    "cat": "history",
+    "lang": "ru",
+    "think": false,
+    "prompt": "В какой древней стране правили фараоны?",
+    "ref": "Древний Египет",
+    "regex": "егип"
+  },
+  {
+    "id": "klite547",
+    "fact_id": 182,
+    "cat": "history",
+    "lang": "en",
+    "think": true,
+    "prompt": "In which ancient civilization did pharaohs rule?",
+    "ref": "Ancient Egypt",
+    "regex": "\\begypt\\b"
+  },
+  {
+    "id": "klite548",
+    "fact_id": 182,
+    "cat": "history",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Dans quelle civilisation antique les pharaons régnaient-ils ?",
+    "ref": "L'Égypte antique",
+    "regex": "[eé]gypte"
+  },
+  {
+    "id": "klite549",
+    "fact_id": 183,
+    "cat": "history",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Где зародились Олимпийские игры?",
+    "ref": "В Древней Греции",
+    "regex": "греци"
+  },
+  {
+    "id": "klite550",
+    "fact_id": 183,
+    "cat": "history",
+    "lang": "en",
+    "think": false,
+    "prompt": "Where did the Olympic Games originate?",
+    "ref": "Ancient Greece",
+    "regex": "\\bgreece\\b"
+  },
+  {
+    "id": "klite551",
+    "fact_id": 183,
+    "cat": "history",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Où les Jeux olympiques sont-ils nés ?",
+    "ref": "En Grèce antique",
+    "regex": "gr[eè]ce"
+  },
+  {
+    "id": "klite552",
+    "fact_id": 184,
+    "cat": "history",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Кто был первым президентом США?",
+    "ref": "Джордж Вашингтон",
+    "regex": "вашингтон"
+  },
+  {
+    "id": "klite553",
+    "fact_id": 184,
+    "cat": "history",
+    "lang": "en",
+    "think": true,
+    "prompt": "Who was the first President of the United States?",
+    "ref": "George Washington",
+    "regex": "washington"
+  },
+  {
+    "id": "klite554",
+    "fact_id": 184,
+    "cat": "history",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Qui a été le premier président des États-Unis ?",
+    "ref": "George Washington",
+    "regex": "washington"
+  },
+  {
+    "id": "klite555",
+    "fact_id": 185,
+    "cat": "history",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Кто изобрел книгопечатание с подвижными литерами в Европе?",
+    "ref": "Иоганн Гутенберг",
+    "regex": "гутенберг"
+  },
+  {
+    "id": "klite556",
+    "fact_id": 185,
+    "cat": "history",
+    "lang": "en",
+    "think": false,
+    "prompt": "Who invented the movable-type printing press in Europe?",
+    "ref": "Johannes Gutenberg",
+    "regex": "gutenberg"
+  },
+  {
+    "id": "klite557",
+    "fact_id": 185,
+    "cat": "history",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Qui a inventé l'imprimerie à caractères mobiles en Europe ?",
+    "ref": "Johannes Gutenberg",
+    "regex": "gutenberg"
+  },
+  {
+    "id": "klite558",
+    "fact_id": 186,
+    "cat": "history",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какой французский полководец и император был разбит при Ватерлоо?",
+    "ref": "Наполеон Бонапарт",
+    "regex": "наполеон|бонапарт"
+  },
+  {
+    "id": "klite559",
+    "fact_id": 186,
+    "cat": "history",
+    "lang": "en",
+    "think": true,
+    "prompt": "Which French military leader and emperor was defeated at Waterloo?",
+    "ref": "Napoleon Bonaparte",
+    "regex": "napoleon|bonaparte"
+  },
+  {
+    "id": "klite560",
+    "fact_id": 186,
+    "cat": "history",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quel général et empereur français a été vaincu à Waterloo ?",
+    "ref": "Napoléon Bonaparte",
+    "regex": "napol[eé]on|bonaparte"
+  },
+  {
+    "id": "klite561",
+    "fact_id": 187,
+    "cat": "history",
+    "lang": "ru",
+    "think": true,
+    "prompt": "В каком году затонул лайнер «Титаник»?",
+    "ref": "1912",
+    "regex": "\\b1912\\b"
+  },
+  {
+    "id": "klite562",
+    "fact_id": 187,
+    "cat": "history",
+    "lang": "en",
+    "think": false,
+    "prompt": "In what year did the Titanic sink?",
+    "ref": "1912",
+    "regex": "\\b1912\\b"
+  },
+  {
+    "id": "klite563",
+    "fact_id": 187,
+    "cat": "history",
+    "lang": "fr",
+    "think": true,
+    "prompt": "En quelle année le Titanic a-t-il coulé ?",
+    "ref": "1912",
+    "regex": "\\b1912\\b"
+  },
+  {
+    "id": "klite564",
+    "fact_id": 188,
+    "cat": "tech",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Сколько бит в одном байте?",
+    "ref": "8",
+    "regex": "\\b8\\b|восемь"
+  },
+  {
+    "id": "klite565",
+    "fact_id": 188,
+    "cat": "tech",
+    "lang": "en",
+    "think": true,
+    "prompt": "How many bits are in one byte?",
+    "ref": "8",
+    "regex": "\\b8\\b|\\beight\\b"
+  },
+  {
+    "id": "klite566",
+    "fact_id": 188,
+    "cat": "tech",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Combien de bits y a-t-il dans un octet ?",
+    "ref": "8",
+    "regex": "\\b8\\b|\\bhuit\\b"
+  },
+  {
+    "id": "klite567",
+    "fact_id": 189,
+    "cat": "tech",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Как расшифровывается аббревиатура CPU (или что это в компьютере)?",
+    "ref": "Центральный процессор (Central Processing Unit)",
+    "regex": "процессор|central processing unit"
+  },
+  {
+    "id": "klite568",
+    "fact_id": 189,
+    "cat": "tech",
+    "lang": "en",
+    "think": false,
+    "prompt": "What does CPU stand for in computing?",
+    "ref": "Central Processing Unit",
+    "regex": "central processing unit|processor"
+  },
+  {
+    "id": "klite569",
+    "fact_id": 189,
+    "cat": "tech",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Que signifie le sigle CPU en informatique ?",
+    "ref": "Central Processing Unit (processeur central)",
+    "regex": "central processing unit|processeur"
+  },
+  {
+    "id": "klite570",
+    "fact_id": 190,
+    "cat": "tech",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какой язык разметки используется для создания структуры веб-страниц?",
+    "ref": "HTML",
+    "regex": "\\bhtml\\b"
+  },
+  {
+    "id": "klite571",
+    "fact_id": 190,
+    "cat": "tech",
+    "lang": "en",
+    "think": true,
+    "prompt": "Which markup language is used to structure web pages?",
+    "ref": "HTML",
+    "regex": "\\bhtml\\b"
+  },
+  {
+    "id": "klite572",
+    "fact_id": 190,
+    "cat": "tech",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quel langage de balisage est utilisé pour structurer les pages web ?",
+    "ref": "HTML",
+    "regex": "\\bhtml\\b"
+  },
+  {
+    "id": "klite573",
+    "fact_id": 191,
+    "cat": "tech",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Сколько основных чувств традиционно выделяют у человека (зрение, слух...)?",
+    "ref": "5",
+    "regex": "\\b5\\b|пять"
+  },
+  {
+    "id": "klite574",
+    "fact_id": 191,
+    "cat": "tech",
+    "lang": "en",
+    "think": false,
+    "prompt": "How many traditional human senses are there?",
+    "ref": "5",
+    "regex": "\\b5\\b|\\bfive\\b"
+  },
+  {
+    "id": "klite575",
+    "fact_id": 191,
+    "cat": "tech",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Combien de sens humains traditionnels compte-t-on ?",
+    "ref": "5",
+    "regex": "\\b5\\b|\\bcinq\\b"
+  },
+  {
+    "id": "klite576",
+    "fact_id": 192,
+    "cat": "tech",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Сколько времён года существует?",
+    "ref": "4",
+    "regex": "\\b4\\b|четыре"
+  },
+  {
+    "id": "klite577",
+    "fact_id": 192,
+    "cat": "tech",
+    "lang": "en",
+    "think": true,
+    "prompt": "How many seasons are there in a year?",
+    "ref": "4",
+    "regex": "\\b4\\b|\\bfour\\b"
+  },
+  {
+    "id": "klite578",
+    "fact_id": 192,
+    "cat": "tech",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Combien de saisons y a-t-il dans une année ?",
+    "ref": "4",
+    "regex": "\\b4\\b|\\bquatre\\b"
+  },
+  {
+    "id": "klite579",
+    "fact_id": 193,
+    "cat": "tech",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какое число обозначает римская цифра X?",
+    "ref": "10",
+    "regex": "\\b10\\b|десять"
+  },
+  {
+    "id": "klite580",
+    "fact_id": 193,
+    "cat": "tech",
+    "lang": "en",
+    "think": false,
+    "prompt": "What number does the Roman numeral X represent?",
+    "ref": "10",
+    "regex": "\\b10\\b|\\bten\\b"
+  },
+  {
+    "id": "klite581",
+    "fact_id": 193,
+    "cat": "tech",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quel nombre représente le chiffre romain X ?",
+    "ref": "10",
+    "regex": "\\b10\\b|\\bdix\\b"
+  },
+  {
+    "id": "klite582",
+    "fact_id": 194,
+    "cat": "tech",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какое число обозначает римская цифра L?",
+    "ref": "50",
+    "regex": "\\b50\\b|пятьдесят"
+  },
+  {
+    "id": "klite583",
+    "fact_id": 194,
+    "cat": "tech",
+    "lang": "en",
+    "think": true,
+    "prompt": "What number does the Roman numeral L represent?",
+    "ref": "50",
+    "regex": "\\b50\\b|fifty"
+  },
+  {
+    "id": "klite584",
+    "fact_id": 194,
+    "cat": "tech",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quel nombre représente le chiffre romain L ?",
+    "ref": "50",
+    "regex": "\\b50\\b|cinquante"
+  },
+  {
+    "id": "klite585",
+    "fact_id": 195,
+    "cat": "tech",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Какое число обозначает римская цифра C?",
+    "ref": "100",
+    "regex": "\\b100\\b|\\bсто\\b"
+  },
+  {
+    "id": "klite586",
+    "fact_id": 195,
+    "cat": "tech",
+    "lang": "en",
+    "think": false,
+    "prompt": "What number does the Roman numeral C represent?",
+    "ref": "100",
+    "regex": "\\b100\\b|hundred"
+  },
+  {
+    "id": "klite587",
+    "fact_id": 195,
+    "cat": "tech",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quel nombre représente le chiffre romain C ?",
+    "ref": "100",
+    "regex": "\\b100\\b|\\bcent\\b"
+  },
+  {
+    "id": "klite588",
+    "fact_id": 196,
+    "cat": "tech",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Какое число обозначает римская цифра M?",
+    "ref": "1000",
+    "regex": "\\b1\\s?000\\b|тысяч"
+  },
+  {
+    "id": "klite589",
+    "fact_id": 196,
+    "cat": "tech",
+    "lang": "en",
+    "think": true,
+    "prompt": "What number does the Roman numeral M represent?",
+    "ref": "1000",
+    "regex": "\\b1[,\\s]?000\\b|thousand"
+  },
+  {
+    "id": "klite590",
+    "fact_id": 196,
+    "cat": "tech",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Quel nombre représente le chiffre romain M ?",
+    "ref": "1000",
+    "regex": "\\b1[\\s.]?000\\b|\\bmille\\b"
+  },
+  {
+    "id": "klite591",
+    "fact_id": 197,
+    "cat": "tech",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Чему примерно равно число пи (π) до двух знаков после запятой?",
+    "ref": "3,14",
+    "regex": "3[.,]14"
+  },
+  {
+    "id": "klite592",
+    "fact_id": 197,
+    "cat": "tech",
+    "lang": "en",
+    "think": false,
+    "prompt": "What is the approximate value of pi (π) to two decimal places?",
+    "ref": "3.14",
+    "regex": "3\\.14"
+  },
+  {
+    "id": "klite593",
+    "fact_id": 197,
+    "cat": "tech",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Quelle est la valeur approximative de pi (π) à deux décimales près ?",
+    "ref": "3,14",
+    "regex": "3[.,]14"
+  },
+  {
+    "id": "klite594",
+    "fact_id": 198,
+    "cat": "tech",
+    "lang": "ru",
+    "think": false,
+    "prompt": "Сколько сторон у правильного шестиугольника?",
+    "ref": "6",
+    "regex": "\\b6\\b|шесть"
+  },
+  {
+    "id": "klite595",
+    "fact_id": 198,
+    "cat": "tech",
+    "lang": "en",
+    "think": true,
+    "prompt": "How many sides does a hexagon have?",
+    "ref": "6",
+    "regex": "\\b6\\b|\\bsix\\b"
+  },
+  {
+    "id": "klite596",
+    "fact_id": 198,
+    "cat": "tech",
+    "lang": "fr",
+    "think": false,
+    "prompt": "Combien de côtés a un hexagone ?",
+    "ref": "6",
+    "regex": "\\b6\\b|\\bsix\\b"
+  },
+  {
+    "id": "klite597",
+    "fact_id": 199,
+    "cat": "tech",
+    "lang": "ru",
+    "think": true,
+    "prompt": "Сколько сторон у восьмиугольника?",
+    "ref": "8",
+    "regex": "\\b8\\b|восемь"
+  },
+  {
+    "id": "klite598",
+    "fact_id": 199,
+    "cat": "tech",
+    "lang": "en",
+    "think": false,
+    "prompt": "How many sides does an octagon have?",
+    "ref": "8",
+    "regex": "\\b8\\b|\\beight\\b"
+  },
+  {
+    "id": "klite599",
+    "fact_id": 199,
+    "cat": "tech",
+    "lang": "fr",
+    "think": true,
+    "prompt": "Combien de côtés a un octogone ?",
+    "ref": "8",
+    "regex": "\\b8\\b|\\bhuit\\b"
+  }
+]

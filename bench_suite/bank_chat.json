@@ -1,0 +1,1052 @@
+[
+ {
+  "id": "chat0",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Привет! Подскажи, как составить короткое поздравление с днём рождения для коллеги, чтобы было тепло и не официально."
+ },
+ {
+  "id": "chat1",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Можешь написать сообщение соседям в общий чат, что завтра в 10 утра отключат горячую воду на весь день?"
+ },
+ {
+  "id": "chat2",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Скинь, пожалуйста, шаблон письма учителю, если ребёнок пропустил школу из-за болезни, нужно вежливо извиниться и спросить домашнее задание."
+ },
+ {
+  "id": "chat3",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Подскажи, как лучше начать объявление в подъезде про то, что потерялся кот, и дать номер телефона."
+ },
+ {
+  "id": "chat4",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Нужно написать короткую записку курьеру, чтобы оставил посылку у соседки, если меня не будет дома. Как сформулировать?"
+ },
+ {
+  "id": "chat5",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Составь, пожалуйста, текст приглашения на детский день рождения в мессенджере — чтобы было весело и понятно, когда и где."
+ },
+ {
+  "id": "chat6",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Помоги написать ответ начальнику на сообщение, что я заболел, но завтра попробую выйти — нужно коротко и по-деловому."
+ },
+ {
+  "id": "chat7",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши, как вежливо отказаться от приглашения на корпоратив, но так, чтобы не обидеть организатора."
+ },
+ {
+  "id": "chat8",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Подскажи текст для объявления в чат дома, что просим не парковаться возле мусорных баков, потому что мешает вывозу."
+ },
+ {
+  "id": "chat9",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Можешь придумать короткое приветствие для нового соседа в общем чате, чтобы познакомиться и предложить помощь, если что-то нужно?"
+ },
+ {
+  "id": "chat10",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "Can you explain why the sky is blue in a way a kid would understand?"
+ },
+ {
+  "id": "chat11",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "What's the simplest way to describe how a microwave heats food?"
+ },
+ {
+  "id": "chat12",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "Could you break down how gravity works without using any math?"
+ },
+ {
+  "id": "chat13",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "I never get why we have seasons — can you tell me in plain words?"
+ },
+ {
+  "id": "chat14",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "How does a battery store electricity, in everyday language?"
+ },
+ {
+  "id": "chat15",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "Why does ice float on water? Just a simple reason, please."
+ },
+ {
+  "id": "chat16",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "Can you explain what a black hole is like I'm five?"
+ },
+ {
+  "id": "chat17",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "What makes popcorn pop? Keep it basic and quick."
+ },
+ {
+  "id": "chat18",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "Why do we see lightning before we hear thunder? Simple explanation?"
+ },
+ {
+  "id": "chat19",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "How does a refrigerator keep things cold? Just the main idea, please."
+ },
+ {
+  "id": "chat20",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Подскажи, что лучше взять для бега: кроссовки с амортизацией или с лёгкой подошвой?"
+ },
+ {
+  "id": "chat21",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сравни, пожалуйста, электрический чайник и термопот для маленькой кухни — что удобнее?"
+ },
+ {
+  "id": "chat22",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Хочу купить пылесос: робот или классический вертикальный — что эффективнее для квартиры с коврами?"
+ },
+ {
+  "id": "chat23",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Посоветуй, что выбрать для ежедневного использования: ноутбук или планшет с клавиатурой?"
+ },
+ {
+  "id": "chat24",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Объясни разницу между фитнес-браслетом и умными часами — что практичнее для тренировок?"
+ },
+ {
+  "id": "chat25",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что лучше для утреннего кофе: капсульная кофемашина или обычная рожковая — по цене и вкусу?"
+ },
+ {
+  "id": "chat26",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сравни доставку продуктов из двух сервисов: какой дешевле и надёжнее на этой неделе?"
+ },
+ {
+  "id": "chat27",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Рекомендуй, что купить ребёнку в школу: обычный рюкзак или ортопедический — он дороже, но стоит ли?"
+ },
+ {
+  "id": "chat28",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Подбери между картой рассрочки и кредиткой для крупной покупки — какие условия выгоднее?"
+ },
+ {
+  "id": "chat29",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что взять в отпуск на море: пауэрбанк на 20000 мАч или на 10000 — если лететь с ручной кладью?"
+ },
+ {
+  "id": "chat30",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "Can you give me step-by-step instructions for unclogging a sink using baking soda and vinegar?"
+ },
+ {
+  "id": "chat31",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "What's the best way to remove red wine stains from a white cotton tablecloth?"
+ },
+ {
+  "id": "chat32",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "Could you walk me through how to change a standard door lock cylinder?"
+ },
+ {
+  "id": "chat33",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "I need a quick guide on how to reseal a bathtub with silicone caulk—what's the order of steps?"
+ },
+ {
+  "id": "chat34",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "How do I defrost a freezer quickly without making a mess?"
+ },
+ {
+  "id": "chat35",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me the steps to clean a dishwasher filter and check the spray arms."
+ },
+ {
+  "id": "chat36",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "What's the proper method for replacing a washer in a leaky kitchen faucet?"
+ },
+ {
+  "id": "chat37",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "Can you explain how to hang a heavy mirror on drywall with anchors, step by step?"
+ },
+ {
+  "id": "chat38",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "I'm trying to descale a coffee maker with vinegar—what's the exact process and rinse cycle?"
+ },
+ {
+  "id": "chat39",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "Give me instructions for fixing a squeaky hinge on a wooden door without removing it."
+ },
+ {
+  "id": "chat40",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "Can you walk me through how to unclog a kitchen sink with baking soda and vinegar?"
+ },
+ {
+  "id": "chat41",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "What's the step-by-step way to remove red wine stains from a white cotton shirt?"
+ },
+ {
+  "id": "chat42",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "Could you give me simple instructions for changing a car tire in case I get stuck on the road?"
+ },
+ {
+  "id": "chat43",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "How do I properly clean a coffee maker with descaling solution?"
+ },
+ {
+  "id": "chat44",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "I need to know the best method for folding a fitted sheet neatly—can you break it down?"
+ },
+ {
+  "id": "chat45",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "What's the quickest way to fix a squeaky door hinge without taking it off the frame?"
+ },
+ {
+  "id": "chat46",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "Can you explain how to hang a picture frame straight using a level and pencil?"
+ },
+ {
+  "id": "chat47",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "How do I safely defrost a freezer without making a huge mess?"
+ },
+ {
+  "id": "chat48",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "What are the steps to remove pet hair from a couch using a rubber glove?"
+ },
+ {
+  "id": "chat49",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "Tell me how to fix a running toilet by adjusting the flapper valve."
+ },
+ {
+  "id": "chat50",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Comment déboucher une canalisation avec du bicarbonate et du vinaigre ?"
+ },
+ {
+  "id": "chat51",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Tu peux me dire comment enlever une tache de vin rouge sur un canapé en tissu ?"
+ },
+ {
+  "id": "chat52",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quelle est la méthode pour détartrer une machine à café avec du citron ?"
+ },
+ {
+  "id": "chat53",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Je dois nettoyer mon four très sale, donne-moi la marche à suivre avec du bicarbonate."
+ },
+ {
+  "id": "chat54",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Comment réparer un robinet qui fuit sans faire venir un plombier ?"
+ },
+ {
+  "id": "chat55",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Explique-moi comment laver mes rideaux sans les abîmer en machine."
+ },
+ {
+  "id": "chat56",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quelle est la procédure pour dégivrer un congélateur rapidement ?"
+ },
+ {
+  "id": "chat57",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Comment faire pour enlever de la moisissure sur les joints de la douche ?"
+ },
+ {
+  "id": "chat58",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Donne-moi les étapes pour polir un évier en inox avec des produits maison."
+ },
+ {
+  "id": "chat59",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Comment changer une ampoule dans un plafonnier difficile d'accès ?"
+ },
+ {
+  "id": "chat60",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Подскажи, как быстро убрать пятно от красного вина с белой скатерти?"
+ },
+ {
+  "id": "chat61",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Можешь объяснить по шагам, как разморозить холодильник, если нет автоматической системы?"
+ },
+ {
+  "id": "chat62",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что делать, если стиральная машина не сливает воду, а фильтр я уже почистил?"
+ },
+ {
+  "id": "chat63",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как правильно заменить прокладку в смесителе на кухне, чтобы не капало?"
+ },
+ {
+  "id": "chat64",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Дайте инструкцию, как вывести накипь из чайника лимонной кислотой."
+ },
+ {
+  "id": "chat65",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Расскажи, как починить скрипящую дверь без снятия с петель."
+ },
+ {
+  "id": "chat66",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как быстро убрать запах из микроволновки после сгоревшей еды?"
+ },
+ {
+  "id": "chat67",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Подскажи, как повесить полку на гипсокартон, чтобы она выдержала вес книг."
+ },
+ {
+  "id": "chat68",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Объясни, как почистить духовку от жира содой и уксусом пошагово."
+ },
+ {
+  "id": "chat69",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что нужно сделать, чтобы разобрать засор в раковине с помощью вантуза и соды?"
+ },
+ {
+  "id": "chat70",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Tu peux me comparer le métro et le bus pour aller au travail à Paris, et me dire lequel est le plus fiable le matin ?"
+ },
+ {
+  "id": "chat71",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Entre une liseuse et un livre papier, laquelle me conseilles-tu pour lire dans le train tous les jours ?"
+ },
+ {
+  "id": "chat72",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Je hésite entre Spotify et Deezer pour mes playlists de course, tu peux me les comparer vite fait et me recommander ?"
+ },
+ {
+  "id": "chat73",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quelle est la meilleure option entre un lave-vaisselle encastrable et un modèle sur pied pour une petite cuisine ?"
+ },
+ {
+  "id": "chat74",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Compare-moi les deux marques de yaourts bio du supermarché, laquelle a le meilleur rapport qualité-prix selon toi ?"
+ },
+ {
+  "id": "chat75",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Je dois choisir entre un smartphone avec grosse batterie et un avec meilleur appareil photo, tu me conseilles quoi pour un usage quotidien ?"
+ },
+ {
+  "id": "chat76",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Entre le vélo électrique et le scooter pour mes trajets de 10 km, lequel est plus pratique pour éviter les embouteillages ?"
+ },
+ {
+  "id": "chat77",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Peux-tu comparer les forfaits mobiles de SFR et de Bouygues pour 20 Go, et me dire lequel est le plus avantageux ?"
+ },
+ {
+  "id": "chat78",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Je balance entre une cafetière à capsules et une machine à expresso classique, laquelle est plus simple à entretenir au quotidien ?"
+ },
+ {
+  "id": "chat79",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Entre un abonnement à la salle de sport et des cours en ligne à domicile, lequel me recommandes-tu pour rester motivé ?"
+ },
+ {
+  "id": "chat80",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel est le meilleur entre le métro et le vélo pour aller au travail à Paris en hiver ? Je dois choisir, aide-moi."
+ },
+ {
+  "id": "chat81",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Je compare deux forfaits mobiles : l'un à 20 euros avec 50 Go, l'autre à 25 euros avec 100 Go et appels illimités. Tu me recommandes lequel pour quelqu'un qui regarde beaucoup de vidéos ?"
+ },
+ {
+  "id": "chat82",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Entre une machine à laver frontale et une top load, laquelle est plus économe en eau et en énergie pour une famille de quatre ? Donne-moi ton avis."
+ },
+ {
+  "id": "chat83",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Je hésite entre un four micro-ondes combiné et un four vapeur pour cuisiner rapidement. Lequel est plus polyvalent au quotidien ?"
+ },
+ {
+  "id": "chat84",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Comparaison : un abonnement salle de sport à 40 euros par mois sans engagement contre un à 50 euros avec cours collectifs inclus. Pour un débutant, lequel vaut mieux ?"
+ },
+ {
+  "id": "chat85",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Entre une trottinette électrique pliable à 300 euros et une autre à 450 euros avec meilleure autonomie, laquelle est plus rentable pour des trajets de 5 km ?"
+ },
+ {
+  "id": "chat86",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Je choisis entre un canapé en cuir et un en tissu microfibre. Quel est le plus durable et facile à nettoyer avec un chat à la maison ?"
+ },
+ {
+  "id": "chat87",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Pour un petit studio, laquelle est préférable : une clim mobile ou un ventilateur sur pied ? Je veux un avis pratique pour les étés chauds."
+ },
+ {
+  "id": "chat88",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Entre acheter un lave-vaisselle compact ou un modèle standard, lequel est plus adapté pour une cuisine de 2 mètres de large ? Recommande-moi une option."
+ },
+ {
+  "id": "chat89",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Je dois décider entre un frigo avec congélateur en bas et un avec congélateur en haut. Pour l'accès fréquent aux aliments frais, lequel est plus ergonomique ?"
+ },
+ {
+  "id": "chat90",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Перепиши этот текст короче: «Сегодня утром я опоздал на автобус, потому что проспал, потом пришлось ждать следующий двадцать минут, и в итоге я чуть не опоздал на встречу с клиентом»."
+ },
+ {
+  "id": "chat91",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сократи, пожалуйста, вот это: «Мама просила купить молоко, хлеб, сыр, масло, яблоки, и ещё не забыть про корм для кота, но в магазине я вспомнил только про молоко и хлеб»."
+ },
+ {
+  "id": "chat92",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Можешь перефразировать этот текст для чата с коллегой: «Я не успеваю сдать отчёт до пятницы, так как у меня ещё два созвона и надо проверить данные, но постараюсь к вечеру»."
+ },
+ {
+  "id": "chat93",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сделай из этого короткую заметку: «На выходных планировали поехать на дачу, но погода испортилась, дождь, поэтому решили остаться дома и посмотреть фильмы»."
+ },
+ {
+  "id": "chat94",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Перескажи своими словами, но кратко: «В ресторане заказали пасту и салат, но паста оказалась пересоленной, попросили заменить, принесли новую, но уже без соуса, в итоге ушли разочарованные»."
+ },
+ {
+  "id": "chat95",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Объясни в двух фразах, что хотел сказать автор: «Хотя я обычно не люблю спорт, сегодня попробовал бег по утрам и почувствовал прилив энергии, теперь думаю продолжить»."
+ },
+ {
+  "id": "chat96",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Упрости этот текст для ребёнка: «Из-за сильного ветра отменили запуск воздушного шара, но организаторы обещали перенести праздник на следующую субботу, если погода наладится»."
+ },
+ {
+  "id": "chat97",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сожми до одного предложения: «Вчера в аптеке забыл забрать рецепт, пришлось возвращаться, но аптека уже закрылась, а сегодня утром рецепт нашёлся в куртке»."
+ },
+ {
+  "id": "chat98",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Переформулируй вежливее, чтобы не обидеть: «Твой ответ в чате был непонятным, и я потратил час, чтобы разобраться, лучше объясни нормально»."
+ },
+ {
+  "id": "chat99",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сделай из этого списка дел короткое напоминание: «Купить подарок Маше на день рождения, позвонить в банк по поводу карты, записаться к стоматологу на среду, вынести мусор вечером»."
+ },
+ {
+  "id": "chat100",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "Can you explain why the sky looks blue in simple terms?"
+ },
+ {
+  "id": "chat101",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "Could you break down how a microwave actually heats food?"
+ },
+ {
+  "id": "chat102",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "Why does ice float on water, and what's the simple reason for that?"
+ },
+ {
+  "id": "chat103",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "Can you tell me in plain language how a car engine starts?"
+ },
+ {
+  "id": "chat104",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "Help me understand why we yawn, but keep it really basic."
+ },
+ {
+  "id": "chat105",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "What's the easiest way to explain how a battery works?"
+ },
+ {
+  "id": "chat106",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "Can you clarify how rain forms without getting too technical?"
+ },
+ {
+  "id": "chat107",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "Explain how a refrigerator keeps things cold, just the simple idea."
+ },
+ {
+  "id": "chat108",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "Why does my phone battery drain faster in winter? Keep it simple."
+ },
+ {
+  "id": "chat109",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "Can you describe how a solar panel turns sunlight into electricity, in everyday words?"
+ },
+ {
+  "id": "chat110",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Peux-tu m'écrire un petit mot pour remercier ma collègue de son cadeau ?"
+ },
+ {
+  "id": "chat111",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Je dois envoyer un e-mail à mon prof pour reporter mon rendez-vous, tu peux m'aider à le rédiger ?"
+ },
+ {
+  "id": "chat112",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris-moi un message court pour dire à mon voisin que je suis en retard pour notre apéro."
+ },
+ {
+  "id": "chat113",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Tu peux me composer une phrase d'anniversaire pour ma sœur, quelque chose de sympa mais pas trop long ?"
+ },
+ {
+  "id": "chat114",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Rédige un petit texte pour prévenir les parents que la réunion est annulée demain."
+ },
+ {
+  "id": "chat115",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Je veux un message poli pour refuser une invitation à dîner ce week-end, tu me le fais ?"
+ },
+ {
+  "id": "chat116",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Donne-moi un exemple de message pour demander à un ami de me prêter sa voiture demain."
+ },
+ {
+  "id": "chat117",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un e-mail bref pour confirmer ma réservation à l'hôtel, avec la date et le nom."
+ },
+ {
+  "id": "chat118",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Tu peux me faire une petite annonce pour dire que le café est fermé lundi prochain ?"
+ },
+ {
+  "id": "chat119",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Rédige un message de félicitations pour mon cousin qui vient d'avoir un bébé."
+ },
+ {
+  "id": "chat120",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сравни Xiaomi и Samsung в среднем ценовом сегменте — что лучше для повседневного использования?"
+ },
+ {
+  "id": "chat121",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Подскажи, что выбрать: фитнес-браслет или умные часы, если я занимаюсь спортом 3 раза в неделю?"
+ },
+ {
+  "id": "chat122",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что выгоднее брать в аренду — квартиру или комнату, если я работаю из дома и много готовлю?"
+ },
+ {
+  "id": "chat123",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сравни, пожалуйста, электрическую зубную щётку и обычную — какая практичнее для чувствительных дёсен?"
+ },
+ {
+  "id": "chat124",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что лучше для поездок на природу: тент-палатка или гамак с москитной сеткой — по весу и удобству?"
+ },
+ {
+  "id": "chat125",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Не могу решиться: купить велосипед или самокат для городских поездок на работу — что быстрее и безопаснее?"
+ },
+ {
+  "id": "chat126",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сравни доставку продуктов из двух сервисов — какой надёжнее по срокам и качеству овощей?"
+ },
+ {
+  "id": "chat127",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой вариант отпуска выбрать: тур в Турцию или самостоятельное путешествие по Грузии — по бюджету и впечатлениям?"
+ },
+ {
+  "id": "chat128",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Посоветуй, что лучше для домашнего офиса: ноутбук или моноблок — для работы с таблицами и видеозвонками?"
+ },
+ {
+  "id": "chat129",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сравни кофеварку капельного типа и рожковую — что проще в уходе и вкуснее для ежедневного утра?"
+ },
+ {
+  "id": "chat130",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Подскажи, что лучше взять для бега: кроссовки с мягкой подошвой или с жёсткой? Мне нужна рекомендация для ежедневных пробежек по асфальту."
+ },
+ {
+  "id": "chat131",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сравни, пожалуйста, электрический чайник и термопот для дома — какой вариант удобнее, если я пью чай пять раз в день?"
+ },
+ {
+  "id": "chat132",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что выбрать для просмотра фильмов на ноутбуке: наушники с шумоподавлением или обычные открытые? Интересует, какой вариант меньше утомляет уши."
+ },
+ {
+  "id": "chat133",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Помоги определиться: фитнес-браслет или умные часы для контроля сна и шагов — что точнее и проще в уходе?"
+ },
+ {
+  "id": "chat134",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Скажи, что лучше купить для маленькой кухни: мультиварку или скороварку, если я готовлю только каши и супы?"
+ },
+ {
+  "id": "chat135",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сравни два способа оплаты в транспорте: карта «Тройка» или банковская карта с NFC — какой быстрее проходит на турникете?"
+ },
+ {
+  "id": "chat136",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что практичнее для зимы: пуховик с капюшоном или пальто с шарфом, если я часто хожу пешком по 20 минут?"
+ },
+ {
+  "id": "chat137",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Рекомендуй, что лучше для частых поездок на дачу: бензиновый генератор или аккумуляторная станция, если нужно заряжать телефон и холодильник?"
+ },
+ {
+  "id": "chat138",
+  "bench": "chat",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Посоветуй, какой вариант выгоднее для кофе дома: капсульная кофемашина или обычная рожковая, если пью 2 чашки в день?"
+ },
+ {
+  "id": "chat139",
+  "bench": "chat",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сравни, что удобнее для хранения продуктов: пластиковые контейнеры или стеклянные банки — с точки зрения запаха и мытья, и что выбрать?"
+ },
+ {
+  "id": "chat140",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Peux-tu reformuler ce message de ma collègue : « Bonjour, je ne pourrai pas assister à la réunion de demain, pouvez-vous envoyer les notes à tout le monde ? » en quelque chose de plus poli ?"
+ },
+ {
+  "id": "chat141",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Tu peux résumer ce mail que j'ai reçu : « Suite à votre demande, veuillez trouver ci-joint le devis actualisé, valable jusqu'à fin du mois. Merci de confirmer votre accord. » en deux phrases max ?"
+ },
+ {
+  "id": "chat142",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Reformule ce texte de ma sœur : « Maman dit qu'on vient dimanche, mais moi je peux pas, j'ai du travail. Tu peux lui dire ? » de façon plus diplomatique, s'il te plaît."
+ },
+ {
+  "id": "chat143",
+  "bench": "chat",
+  "lang": "fr",
+  "think": true,
+  "prompt": "J'ai ce message d'un ami : « On annule le resto ce soir, la baby-sitter est malade. » Peux-tu me le reformuler en version très courte pour que je le transmette à un autre ami ?"
+ },
+ {
+  "id": "chat144",
+  "bench": "chat",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Peux-tu me dire en une phrase l'essentiel de ce paragraphe : « Le rendez-vous chez le médecin est reporté au jeudi 15 à 10h30, veuillez apporter votre carte vitale et un justificatif de domicile récent. » ?"
+ },
+ {
+  "id": "chat145",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "I'm struggling to focus on my studies lately—any tips on how to build a better study routine?"
+ },
+ {
+  "id": "chat146",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "I keep waking up tired even after 8 hours of sleep. What can I do to improve my sleep quality?"
+ },
+ {
+  "id": "chat147",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "I need to save up for a trip next summer, but I'm always broke by the end of the month. Any budgeting advice?"
+ },
+ {
+  "id": "chat148",
+  "bench": "chat",
+  "lang": "en",
+  "think": false,
+  "prompt": "I'm trying to cook more at home but everything I make tastes bland. What are some easy ways to add flavor?"
+ },
+ {
+  "id": "chat149",
+  "bench": "chat",
+  "lang": "en",
+  "think": true,
+  "prompt": "I'm planning a weekend trip to a city I've never visited. What should I keep in mind for packing and itinerary?"
+ }
+]

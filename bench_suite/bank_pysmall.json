@@ -1,0 +1,8798 @@
+[
+ {
+  "id": "pysmall0",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию count_vowels(s), которая принимает строку s и возвращает количество гласных букв (а, е, ё, и, о, у, ы, э, ю, я) в ней (без учёта регистра).",
+  "func": "count_vowels",
+  "ref_code": "def count_vowels(s):\n    vowels = set('аеёиоуыэюя')\n    return sum(1 for ch in s.lower() if ch in vowels)",
+  "tests": [
+   [
+    [
+     "привет"
+    ],
+    2
+   ],
+   [
+    [
+     "Ааа"
+    ],
+    3
+   ],
+   [
+    [
+     ""
+    ],
+    0
+   ],
+   [
+    [
+     "Бррр"
+    ],
+    0
+   ],
+   [
+    [
+     "Программирование"
+    ],
+    7
+   ]
+  ]
+ },
+ {
+  "id": "pysmall1",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию is_prime(n), которая принимает целое число n (n >= 2) и возвращает True, если n — простое число, иначе False.",
+  "func": "is_prime",
+  "ref_code": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True",
+  "tests": [
+   [
+    [
+     2
+    ],
+    true
+   ],
+   [
+    [
+     17
+    ],
+    true
+   ],
+   [
+    [
+     18
+    ],
+    false
+   ],
+   [
+    [
+     97
+    ],
+    true
+   ],
+   [
+    [
+     100
+    ],
+    false
+   ]
+  ]
+ },
+ {
+  "id": "pysmall2",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию sum_digits(n), которая принимает целое неотрицательное число n и возвращает сумму его цифр.",
+  "func": "sum_digits",
+  "ref_code": "def sum_digits(n):\n    return sum(int(d) for d in str(n))",
+  "tests": [
+   [
+    [
+     123
+    ],
+    6
+   ],
+   [
+    [
+     0
+    ],
+    0
+   ],
+   [
+    [
+     999
+    ],
+    27
+   ],
+   [
+    [
+     100001
+    ],
+    2
+   ],
+   [
+    [
+     4567
+    ],
+    22
+   ]
+  ]
+ },
+ {
+  "id": "pysmall3",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию gcd(a, b), которая принимает два целых положительных числа a и b и возвращает их наибольший общий делитель.",
+  "func": "gcd",
+  "ref_code": "def gcd(a, b):\n    while b:\n        a, b = b, a % b\n    return a",
+  "tests": [
+   [
+    [
+     12,
+     8
+    ],
+    4
+   ],
+   [
+    [
+     17,
+     13
+    ],
+    1
+   ],
+   [
+    [
+     100,
+     25
+    ],
+    25
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    1
+   ],
+   [
+    [
+     48,
+     36
+    ],
+    12
+   ]
+  ]
+ },
+ {
+  "id": "pysmall4",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию unique_elements(lst), которая принимает список lst и возвращает новый список, содержащий только уникальные элементы из lst в порядке их первого появления.",
+  "func": "unique_elements",
+  "ref_code": "def unique_elements(lst):\n    seen = set()\n    result = []\n    for x in lst:\n        if x not in seen:\n            seen.add(x)\n            result.append(x)\n    return result",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      2,
+      3
+     ]
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      "a",
+      "b",
+      "a"
+     ]
+    ],
+    [
+     "a",
+     "b"
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      5,
+      5,
+      5
+     ]
+    ],
+    [
+     5
+    ]
+   ],
+   [
+    [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall5",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию count_occurrences(lst), которая принимает список строк и возвращает словарь, где ключи — строки, а значения — количество их вхождений в список.",
+  "func": "count_occurrences",
+  "ref_code": "def count_occurrences(lst):\n    result = {}\n    for item in lst:\n        result[item] = result.get(item, 0) + 1\n    return result",
+  "tests": [
+   [
+    [
+     [
+      "a",
+      "b",
+      "a"
+     ]
+    ],
+    {
+     "a": 2,
+     "b": 1
+    }
+   ],
+   [
+    [
+     []
+    ],
+    {}
+   ],
+   [
+    [
+     [
+      "x",
+      "x",
+      "x"
+     ]
+    ],
+    {
+     "x": 3
+    }
+   ],
+   [
+    [
+     [
+      "a",
+      "b",
+      "c"
+     ]
+    ],
+    {
+     "a": 1,
+     "b": 1,
+     "c": 1
+    }
+   ],
+   [
+    [
+     [
+      "a",
+      "a",
+      "b",
+      "b",
+      "b"
+     ]
+    ],
+    {
+     "a": 2,
+     "b": 3
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall6",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию filter_even(numbers), которая принимает список целых чисел и возвращает новый список, содержащий только четные числа в том же порядке.",
+  "func": "filter_even",
+  "ref_code": "def filter_even(numbers):\n    return [n for n in numbers if n % 2 == 0]",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   [
+    [
+     [
+      1,
+      3,
+      5
+     ]
+    ],
+    []
+   ],
+   [
+    [
+     [
+      2,
+      4,
+      6
+     ]
+    ],
+    [
+     2,
+     4,
+     6
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      0,
+      1,
+      -2,
+      3
+     ]
+    ],
+    [
+     0,
+     -2
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall7",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию merge_dicts(d1, d2), которая принимает два словаря (строковые ключи, числовые значения) и возвращает новый словарь, где ключи объединены, а значения суммируются (если ключ есть в обоих словарях).",
+  "func": "merge_dicts",
+  "ref_code": "def merge_dicts(d1, d2):\n    result = d1.copy()\n    for key, value in d2.items():\n        result[key] = result.get(key, 0) + value\n    return result",
+  "tests": [
+   [
+    [
+     {
+      "a": 1
+     },
+     {
+      "b": 2
+     }
+    ],
+    {
+     "a": 1,
+     "b": 2
+    }
+   ],
+   [
+    [
+     {
+      "a": 1
+     },
+     {
+      "a": 2
+     }
+    ],
+    {
+     "a": 3
+    }
+   ],
+   [
+    [
+     {},
+     {
+      "x": 5
+     }
+    ],
+    {
+     "x": 5
+    }
+   ],
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     },
+     {
+      "b": 3,
+      "c": 4
+     }
+    ],
+    {
+     "a": 1,
+     "b": 5,
+     "c": 4
+    }
+   ],
+   [
+    [
+     {
+      "a": 0
+     },
+     {
+      "a": 0
+     }
+    ],
+    {
+     "a": 0
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall8",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию longest_word(words), которая принимает список строк и возвращает самую длинную строку. Если есть несколько с одинаковой длиной, верните первую встреченную.",
+  "func": "longest_word",
+  "ref_code": "def longest_word(words):\n    if not words:\n        return \"\"\n    longest = words[0]\n    for word in words:\n        if len(word) > len(longest):\n            longest = word\n    return longest",
+  "tests": [
+   [
+    [
+     [
+      "apple",
+      "banana",
+      "cherry"
+     ]
+    ],
+    "banana"
+   ],
+   [
+    [
+     [
+      "a",
+      "bb",
+      "ccc"
+     ]
+    ],
+    "ccc"
+   ],
+   [
+    [
+     [
+      "same",
+      "same"
+     ]
+    ],
+    "same"
+   ],
+   [
+    [
+     []
+    ],
+    ""
+   ],
+   [
+    [
+     [
+      "long",
+      "short",
+      "tiny"
+     ]
+    ],
+    "short"
+   ]
+  ]
+ },
+ {
+  "id": "pysmall9",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию sum_of_squares(numbers), которая принимает список чисел и возвращает сумму квадратов всех элементов списка.",
+  "func": "sum_of_squares",
+  "ref_code": "def sum_of_squares(numbers):\n    total = 0\n    for n in numbers:\n        total += n * n\n    return total",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    14
+   ],
+   [
+    [
+     []
+    ],
+    0
+   ],
+   [
+    [
+     [
+      0,
+      0
+     ]
+    ],
+    0
+   ],
+   [
+    [
+     [
+      -1,
+      2
+     ]
+    ],
+    5
+   ],
+   [
+    [
+     [
+      5
+     ]
+    ],
+    25
+   ]
+  ]
+ },
+ {
+  "id": "pysmall10",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a function is_strong_password(pwd) that takes a string pwd and returns True if it is at least 8 characters long, contains at least one uppercase letter, one lowercase letter, and one digit, and False otherwise.",
+  "func": "is_strong_password",
+  "ref_code": "def is_strong_password(pwd):\n    if len(pwd) < 8:\n        return False\n    has_upper = any(c.isupper() for c in pwd)\n    has_lower = any(c.islower() for c in pwd)\n    has_digit = any(c.isdigit() for c in pwd)\n    return has_upper and has_lower and has_digit",
+  "tests": [
+   [
+    [
+     "Abcdef12"
+    ],
+    true
+   ],
+   [
+    [
+     "abcdef12"
+    ],
+    false
+   ],
+   [
+    [
+     "ABCDEF12"
+    ],
+    false
+   ],
+   [
+    [
+     "Abcdefg"
+    ],
+    false
+   ],
+   [
+    [
+     "Ab1"
+    ],
+    false
+   ]
+  ]
+ },
+ {
+  "id": "pysmall11",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a function is_valid_email(email) that takes a string email and returns True if it contains exactly one '@' and at least one '.' after the '@', and the local part (before '@') is non-empty, and False otherwise.",
+  "func": "is_valid_email",
+  "ref_code": "def is_valid_email(email):\n    if email.count('@') != 1:\n        return False\n    local, domain = email.split('@')\n    if not local:\n        return False\n    return '.' in domain",
+  "tests": [
+   [
+    [
+     "user@example.com"
+    ],
+    true
+   ],
+   [
+    [
+     "user@example"
+    ],
+    false
+   ],
+   [
+    [
+     "@example.com"
+    ],
+    false
+   ],
+   [
+    [
+     "user@exa.mple.com"
+    ],
+    true
+   ],
+   [
+    [
+     "user@@example.com"
+    ],
+    false
+   ]
+  ]
+ },
+ {
+  "id": "pysmall12",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a function is_balanced(s) that takes a string s containing only parentheses '(' and ')' and returns True if the parentheses are balanced (every opening has a closing in the correct order), and False otherwise.",
+  "func": "is_balanced",
+  "ref_code": "def is_balanced(s):\n    stack = []\n    for ch in s:\n        if ch == '(':\n            stack.append(ch)\n        elif ch == ')':\n            if not stack:\n                return False\n            stack.pop()\n    return not stack",
+  "tests": [
+   [
+    [
+     "()"
+    ],
+    true
+   ],
+   [
+    [
+     "(())"
+    ],
+    true
+   ],
+   [
+    [
+     "())"
+    ],
+    false
+   ],
+   [
+    [
+     "(()"
+    ],
+    false
+   ],
+   [
+    [
+     ""
+    ],
+    true
+   ]
+  ]
+ },
+ {
+  "id": "pysmall13",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a function merge_dicts(d1, d2) that takes two dictionaries d1 and d2 (with string keys and integer values) and returns a new dictionary where keys from both are combined; for keys that appear in both, the sum of their values is used.",
+  "func": "merge_dicts",
+  "ref_code": "def merge_dicts(d1, d2):\n    result = dict(d1)\n    for key, value in d2.items():\n        if key in result:\n            result[key] += value\n        else:\n            result[key] = value\n    return result",
+  "tests": [
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     },
+     {
+      "b": 3,
+      "c": 4
+     }
+    ],
+    {
+     "a": 1,
+     "b": 5,
+     "c": 4
+    }
+   ],
+   [
+    [
+     {
+      "x": 10
+     },
+     {
+      "x": 5
+     }
+    ],
+    {
+     "x": 15
+    }
+   ],
+   [
+    [
+     {},
+     {
+      "a": 1
+     }
+    ],
+    {
+     "a": 1
+    }
+   ],
+   [
+    [
+     {
+      "a": 1
+     },
+     {}
+    ],
+    {
+     "a": 1
+    }
+   ],
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     },
+     {
+      "a": 2,
+      "b": 2
+     }
+    ],
+    {
+     "a": 3,
+     "b": 4
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall14",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a function remove_duplicates(lst) that takes a list lst of integers and returns a new list with duplicate values removed, preserving the original order of first occurrence.",
+  "func": "remove_duplicates",
+  "ref_code": "def remove_duplicates(lst):\n    seen = set()\n    result = []\n    for x in lst:\n        if x not in seen:\n            seen.add(x)\n            result.append(x)\n    return result",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      2,
+      3,
+      1
+     ]
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      1,
+      1,
+      1
+     ]
+    ],
+    [
+     1
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      5,
+      4,
+      5,
+      3,
+      4,
+      2
+     ]
+    ],
+    [
+     5,
+     4,
+     3,
+     2
+    ]
+   ],
+   [
+    [
+     [
+      7,
+      7,
+      7,
+      8,
+      8
+     ]
+    ],
+    [
+     7,
+     8
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall15",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a function filter_positive(nums) that takes a list of numbers and returns a new list containing only the positive numbers (greater than 0) from the original list, preserving the order.",
+  "func": "filter_positive",
+  "ref_code": "def filter_positive(nums):\n    return [n for n in nums if n > 0]",
+  "tests": [
+   [
+    [
+     [
+      1,
+      -2,
+      3,
+      -4,
+      5
+     ]
+    ],
+    [
+     1,
+     3,
+     5
+    ]
+   ],
+   [
+    [
+     [
+      0,
+      0,
+      -1,
+      2
+     ]
+    ],
+    [
+     2
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      -5,
+      -3,
+      -1
+     ]
+    ],
+    []
+   ],
+   [
+    [
+     [
+      10,
+      0,
+      -10,
+      20
+     ]
+    ],
+    [
+     10,
+     20
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall16",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a function sort_by_length(words) that takes a list of strings and returns a new list sorted by the length of each string, from shortest to longest. If two strings have the same length, keep their original relative order (stable sort).",
+  "func": "sort_by_length",
+  "ref_code": "def sort_by_length(words):\n    return sorted(words, key=len)",
+  "tests": [
+   [
+    [
+     [
+      "a",
+      "ccc",
+      "bb"
+     ]
+    ],
+    [
+     "a",
+     "bb",
+     "ccc"
+    ]
+   ],
+   [
+    [
+     [
+      "long",
+      "sh",
+      "medium"
+     ]
+    ],
+    [
+     "sh",
+     "long",
+     "medium"
+    ]
+   ],
+   [
+    [
+     [
+      "",
+      "a",
+      "bb"
+     ]
+    ],
+    [
+     "",
+     "a",
+     "bb"
+    ]
+   ],
+   [
+    [
+     [
+      "same",
+      "size",
+      "word"
+     ]
+    ],
+    [
+     "same",
+     "size",
+     "word"
+    ]
+   ],
+   [
+    [
+     [
+      "z",
+      "yy",
+      "x"
+     ]
+    ],
+    [
+     "z",
+     "x",
+     "yy"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall17",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a function count_word_frequencies(text) that takes a string and returns a dictionary where keys are unique words (lowercased, preserving only letters and spaces, split by whitespace) and values are the number of times each word appears. Punctuation is not present in the input.",
+  "func": "count_word_frequencies",
+  "ref_code": "def count_word_frequencies(text):\n    freq = {}\n    for word in text.lower().split():\n        freq[word] = freq.get(word, 0) + 1\n    return freq",
+  "tests": [
+   [
+    [
+     "hello world hello"
+    ],
+    {
+     "hello": 2,
+     "world": 1
+    }
+   ],
+   [
+    [
+     ""
+    ],
+    {}
+   ],
+   [
+    [
+     "one two three"
+    ],
+    {
+     "one": 1,
+     "two": 1,
+     "three": 1
+    }
+   ],
+   [
+    [
+     "a b a b a"
+    ],
+    {
+     "a": 3,
+     "b": 2
+    }
+   ],
+   [
+    [
+     "X x Y y x"
+    ],
+    {
+     "x": 3,
+     "y": 2
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall18",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a function remove_duplicates(nums) that takes a list of numbers and returns a new list with duplicates removed, preserving the order of first appearance.",
+  "func": "remove_duplicates",
+  "ref_code": "def remove_duplicates(nums):\n    seen = set()\n    result = []\n    for n in nums:\n        if n not in seen:\n            seen.add(n)\n            result.append(n)\n    return result",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      2,
+      3,
+      3,
+      3
+     ]
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      5,
+      5,
+      5
+     ]
+    ],
+    [
+     5
+    ]
+   ],
+   [
+    [
+     [
+      1,
+      1,
+      2,
+      1,
+      3
+     ]
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      0,
+      0,
+      0,
+      1
+     ]
+    ],
+    [
+     0,
+     1
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall19",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a function max_pair_sum(nums) that takes a list of numbers and returns the maximum sum you can get by adding any two distinct numbers from the list. Assume the list has at least two elements.",
+  "func": "max_pair_sum",
+  "ref_code": "def max_pair_sum(nums):\n    sorted_nums = sorted(nums)\n    return sorted_nums[-1] + sorted_nums[-2]",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    5
+   ],
+   [
+    [
+     [
+      -1,
+      -2,
+      -3
+     ]
+    ],
+    -3
+   ],
+   [
+    [
+     [
+      10,
+      20,
+      30,
+      40
+     ]
+    ],
+    70
+   ],
+   [
+    [
+     [
+      0,
+      0,
+      5
+     ]
+    ],
+    5
+   ],
+   [
+    [
+     [
+      100,
+      1,
+      2,
+      90
+     ]
+    ],
+    190
+   ]
+  ]
+ },
+ {
+  "id": "pysmall20",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écrire une fonction `compter_paires_impaires(liste)` qui prend une liste d'entiers en paramètre et retourne un dictionnaire avec deux clés `'pairs'` et `'impairs'` contenant le nombre d'entiers pairs et impairs dans la liste.",
+  "func": "compter_paires_impaires",
+  "ref_code": "def compter_paires_impaires(liste):\n    pairs = sum(1 for x in liste if x % 2 == 0)\n    impairs = len(liste) - pairs\n    return {'pairs': pairs, 'impairs': impairs}",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    ],
+    {
+     "pairs": 2,
+     "impairs": 3
+    }
+   ],
+   [
+    [
+     [
+      2,
+      4,
+      6
+     ]
+    ],
+    {
+     "pairs": 3,
+     "impairs": 0
+    }
+   ],
+   [
+    [
+     [
+      1,
+      3,
+      5
+     ]
+    ],
+    {
+     "pairs": 0,
+     "impairs": 3
+    }
+   ],
+   [
+    [
+     []
+    ],
+    {
+     "pairs": 0,
+     "impairs": 0
+    }
+   ],
+   [
+    [
+     [
+      0,
+      -1,
+      -2
+     ]
+    ],
+    {
+     "pairs": 2,
+     "impairs": 1
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall21",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écrire une fonction `verifier_mot_de_passe(mdp)` qui prend une chaîne de caractères en paramètre et retourne `True` si le mot de passe a au moins 8 caractères, contient au moins une lettre majuscule, une lettre minuscule et un chiffre, sinon `False`.",
+  "func": "verifier_mot_de_passe",
+  "ref_code": "def verifier_mot_de_passe(mdp):\n    if len(mdp) < 8:\n        return False\n    has_maj = any(c.isupper() for c in mdp)\n    has_min = any(c.islower() for c in mdp)\n    has_digit = any(c.isdigit() for c in mdp)\n    return has_maj and has_min and has_digit",
+  "tests": [
+   [
+    [
+     "Abcdef1"
+    ],
+    false
+   ],
+   [
+    [
+     "Abcdef12"
+    ],
+    true
+   ],
+   [
+    [
+     "abcdef12"
+    ],
+    false
+   ],
+   [
+    [
+     "ABCDEF12"
+    ],
+    false
+   ],
+   [
+    [
+     "Abcdefgh"
+    ],
+    false
+   ]
+  ]
+ },
+ {
+  "id": "pysmall22",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écrire une fonction `brackets_equilibres(chaine)` qui prend une chaîne de caractères contenant uniquement des parenthèses `'('` et `')'` et retourne `True` si les parenthèses sont correctement équilibrées (chaque parenthèse ouvrante a une fermante correspondante dans le bon ordre), sinon `False`.",
+  "func": "brackets_equilibres",
+  "ref_code": "def brackets_equilibres(chaine):\n    compteur = 0\n    for c in chaine:\n        if c == '(':\n            compteur += 1\n        elif c == ')':\n            compteur -= 1\n            if compteur < 0:\n                return False\n    return compteur == 0",
+  "tests": [
+   [
+    [
+     "()()"
+    ],
+    true
+   ],
+   [
+    [
+     "(())"
+    ],
+    true
+   ],
+   [
+    [
+     "(()"
+    ],
+    false
+   ],
+   [
+    [
+     "())"
+    ],
+    false
+   ],
+   [
+    [
+     ""
+    ],
+    true
+   ]
+  ]
+ },
+ {
+  "id": "pysmall23",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écrire une fonction `fusionner_dicts(d1, d2)` qui prend deux dictionnaires en paramètres, où les clés sont des chaînes et les valeurs sont des entiers, et retourne un nouveau dictionnaire contenant toutes les clés des deux dictionnaires. Si une clé apparaît dans les deux, la valeur est la somme des deux valeurs. Pour les clés uniques, la valeur est la valeur du dictionnaire d'origine.",
+  "func": "fusionner_dicts",
+  "ref_code": "def fusionner_dicts(d1, d2):\n    resultat = dict(d1)\n    for cle, valeur in d2.items():\n        if cle in resultat:\n            resultat[cle] += valeur\n        else:\n            resultat[cle] = valeur\n    return resultat",
+  "tests": [
+   [
+    [
+     {
+      "a": 1
+     },
+     {
+      "b": 2
+     }
+    ],
+    {
+     "a": 1,
+     "b": 2
+    }
+   ],
+   [
+    [
+     {
+      "a": 1
+     },
+     {
+      "a": 2
+     }
+    ],
+    {
+     "a": 3
+    }
+   ],
+   [
+    [
+     {},
+     {
+      "x": 5
+     }
+    ],
+    {
+     "x": 5
+    }
+   ],
+   [
+    [
+     {
+      "y": 3
+     },
+     {}
+    ],
+    {
+     "y": 3
+    }
+   ],
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     },
+     {
+      "b": 3,
+      "c": 4
+     }
+    ],
+    {
+     "a": 1,
+     "b": 5,
+     "c": 4
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall24",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию count_vowels(s), которая принимает строку s и возвращает количество гласных букв (a, e, i, o, u, а также их заглавные варианты) в этой строке.",
+  "func": "count_vowels",
+  "ref_code": "def count_vowels(s):\n    vowels = 'aeiouAEIOU'\n    return sum(1 for c in s if c in vowels)",
+  "tests": [
+   [
+    [
+     "hello"
+    ],
+    2
+   ],
+   [
+    [
+     "AEIOU"
+    ],
+    5
+   ],
+   [
+    [
+     "Python"
+    ],
+    1
+   ],
+   [
+    [
+     ""
+    ],
+    0
+   ],
+   [
+    [
+     "XYZ"
+    ],
+    0
+   ]
+  ]
+ },
+ {
+  "id": "pysmall25",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию first_last(nums), которая принимает список чисел nums и возвращает новый список, содержащий первый и последний элементы исходного списка. Если список пуст, верните пустой список.",
+  "func": "first_last",
+  "ref_code": "def first_last(nums):\n    if not nums:\n        return []\n    return [nums[0], nums[-1]]",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      5
+     ]
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      0,
+      -1,
+      2
+     ]
+    ],
+    [
+     0,
+     2
+    ]
+   ],
+   [
+    [
+     [
+      10,
+      20,
+      30,
+      40
+     ]
+    ],
+    [
+     10,
+     40
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall26",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию count_evens(nums), которая принимает список целых чисел nums и возвращает количество четных чисел в нем.",
+  "func": "count_evens",
+  "ref_code": "def count_evens(nums):\n    return sum(1 for n in nums if n % 2 == 0)",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     [
+      2,
+      4,
+      6
+     ]
+    ],
+    3
+   ],
+   [
+    [
+     [
+      1,
+      3,
+      5
+     ]
+    ],
+    0
+   ],
+   [
+    [
+     []
+    ],
+    0
+   ],
+   [
+    [
+     [
+      0,
+      -2,
+      3
+     ]
+    ],
+    2
+   ]
+  ]
+ },
+ {
+  "id": "pysmall27",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию get_value(d, key), которая принимает словарь d и строку key, и возвращает значение по этому ключу, если ключ существует, иначе возвращает строку 'Not found'.",
+  "func": "get_value",
+  "ref_code": "def get_value(d, key):\n    return d.get(key, 'Not found')",
+  "tests": [
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     },
+     "a"
+    ],
+    1
+   ],
+   [
+    [
+     {
+      "x": "hello"
+     },
+     "y"
+    ],
+    "Not found"
+   ],
+   [
+    [
+     {},
+     "key"
+    ],
+    "Not found"
+   ],
+   [
+    [
+     {
+      "name": "Alice",
+      "age": 30
+     },
+     "name"
+    ],
+    "Alice"
+   ],
+   [
+    [
+     {
+      "1": 10
+     },
+     "1"
+    ],
+    10
+   ]
+  ]
+ },
+ {
+  "id": "pysmall28",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию string_lengths(words), которая принимает список строк words и возвращает новый список, содержащий длины каждой строки в том же порядке.",
+  "func": "string_lengths",
+  "ref_code": "def string_lengths(words):\n    return [len(w) for w in words]",
+  "tests": [
+   [
+    [
+     [
+      "cat",
+      "dog"
+     ]
+    ],
+    [
+     3,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      "hello",
+      "world!"
+     ]
+    ],
+    [
+     5,
+     6
+    ]
+   ],
+   [
+    [
+     [
+      ""
+     ]
+    ],
+    [
+     0
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      "a",
+      "ab",
+      "abc"
+     ]
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall29",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écrivez une fonction `est_mot_de_passe_fort(p)` qui prend une chaîne `p` et retourne `True` si elle contient au moins 8 caractères, au moins une lettre minuscule, au moins une lettre majuscule, et au moins un chiffre. Sinon, retourne `False`.",
+  "func": "est_mot_de_passe_fort",
+  "ref_code": "def est_mot_de_passe_fort(p):\n    if len(p) < 8:\n        return False\n    has_lower = any(c.islower() for c in p)\n    has_upper = any(c.isupper() for c in p)\n    has_digit = any(c.isdigit() for c in p)\n    return has_lower and has_upper and has_digit",
+  "tests": [
+   [
+    [
+     "Abc12345"
+    ],
+    true
+   ],
+   [
+    [
+     "abcdefgh"
+    ],
+    false
+   ],
+   [
+    [
+     "ABC12345"
+    ],
+    false
+   ],
+   [
+    [
+     "Abcdef12"
+    ],
+    true
+   ],
+   [
+    [
+     "A1b"
+    ],
+    false
+   ]
+  ]
+ },
+ {
+  "id": "pysmall30",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écrivez une fonction `fusionne_dicts(d1, d2)` qui prend deux dictionnaires `d1` et `d2` (avec des clés de type chaîne) et retourne un nouveau dictionnaire contenant toutes les clés de `d1` et `d2`. Pour les clés communes, la valeur de `d2` doit être additionnée à celle de `d1` (les valeurs sont des nombres).",
+  "func": "fusionne_dicts",
+  "ref_code": "def fusionne_dicts(d1, d2):\n    result = dict(d1)\n    for k, v in d2.items():\n        if k in result:\n            result[k] += v\n        else:\n            result[k] = v\n    return result",
+  "tests": [
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     },
+     {
+      "b": 3,
+      "c": 4
+     }
+    ],
+    {
+     "a": 1,
+     "b": 5,
+     "c": 4
+    }
+   ],
+   [
+    [
+     {
+      "x": 10
+     },
+     {
+      "y": 20
+     }
+    ],
+    {
+     "x": 10,
+     "y": 20
+    }
+   ],
+   [
+    [
+     {},
+     {
+      "a": 1
+     }
+    ],
+    {
+     "a": 1
+    }
+   ],
+   [
+    [
+     {
+      "a": 1
+     },
+     {}
+    ],
+    {
+     "a": 1
+    }
+   ],
+   [
+    [
+     {
+      "a": 2,
+      "b": 3
+     },
+     {
+      "a": 1,
+      "b": 4
+     }
+    ],
+    {
+     "a": 3,
+     "b": 7
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall31",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écrivez une fonction `verifie_parentheses(s)` qui prend une chaîne `s` contenant uniquement les caractères '(' et ')', et retourne `True` si les parenthèses sont correctement équilibrées (chaque ouvrante a une fermante correspondante, et aucune fermante ne précède une ouvrante). Sinon, retourne `False`.",
+  "func": "verifie_parentheses",
+  "ref_code": "def verifie_parentheses(s):\n    balance = 0\n    for c in s:\n        if c == '(':\n            balance += 1\n        elif c == ')':\n            balance -= 1\n            if balance < 0:\n                return False\n    return balance == 0",
+  "tests": [
+   [
+    [
+     "()"
+    ],
+    true
+   ],
+   [
+    [
+     "(())"
+    ],
+    true
+   ],
+   [
+    [
+     "())"
+    ],
+    false
+   ],
+   [
+    [
+     "((("
+    ],
+    false
+   ],
+   [
+    [
+     ""
+    ],
+    true
+   ]
+  ]
+ },
+ {
+  "id": "pysmall32",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écrivez une fonction `moyenne(liste)` qui prend une liste de nombres `liste` (peut être vide) et retourne la moyenne arithmétique des éléments. Si la liste est vide, retournez `0`.",
+  "func": "moyenne",
+  "ref_code": "def moyenne(liste):\n    if not liste:\n        return 0\n    return sum(liste) / len(liste)",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ],
+    2.5
+   ],
+   [
+    [
+     [
+      10
+     ]
+    ],
+    10.0
+   ],
+   [
+    [
+     []
+    ],
+    0
+   ],
+   [
+    [
+     [
+      5,
+      5,
+      5
+     ]
+    ],
+    5.0
+   ],
+   [
+    [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    0.0
+   ]
+  ]
+ },
+ {
+  "id": "pysmall33",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écrivez une fonction `filtrer_positifs(liste)` qui prend une liste d'entiers et retourne une nouvelle liste ne contenant que les nombres positifs (strictement supérieurs à zéro), dans le même ordre.",
+  "func": "filtrer_positifs",
+  "ref_code": "def filtrer_positifs(liste):\n    return [x for x in liste if x > 0]",
+  "tests": [
+   [
+    [
+     [
+      1,
+      -2,
+      3,
+      -4,
+      5
+     ]
+    ],
+    [
+     1,
+     3,
+     5
+    ]
+   ],
+   [
+    [
+     [
+      -1,
+      -2,
+      -3
+     ]
+    ],
+    []
+   ],
+   [
+    [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    []
+   ],
+   [
+    [
+     [
+      7,
+      -1,
+      0,
+      2
+     ]
+    ],
+    [
+     7,
+     2
+    ]
+   ],
+   [
+    [
+     [
+      10,
+      20,
+      30
+     ]
+    ],
+    [
+     10,
+     20,
+     30
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall34",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écrivez une fonction `trier_inverse(liste)` qui prend une liste d'entiers et retourne une nouvelle liste triée en ordre décroissant (du plus grand au plus petit).",
+  "func": "trier_inverse",
+  "ref_code": "def trier_inverse(liste):\n    return sorted(liste, reverse=True)",
+  "tests": [
+   [
+    [
+     [
+      3,
+      1,
+      2
+     ]
+    ],
+    [
+     3,
+     2,
+     1
+    ]
+   ],
+   [
+    [
+     [
+      5,
+      5,
+      2,
+      7
+     ]
+    ],
+    [
+     7,
+     5,
+     5,
+     2
+    ]
+   ],
+   [
+    [
+     [
+      1
+     ]
+    ],
+    [
+     1
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      -2,
+      -5,
+      -1
+     ]
+    ],
+    [
+     -1,
+     -2,
+     -5
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall35",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écrivez une fonction `doubler_impairs(liste)` qui prend une liste d'entiers et retourne une nouvelle liste où chaque entier impair est multiplié par 2, les pairs restent inchangés.",
+  "func": "doubler_impairs",
+  "ref_code": "def doubler_impairs(liste):\n    return [x * 2 if x % 2 != 0 else x for x in liste]",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ],
+    [
+     2,
+     2,
+     6,
+     4
+    ]
+   ],
+   [
+    [
+     [
+      2,
+      4,
+      6
+     ]
+    ],
+    [
+     2,
+     4,
+     6
+    ]
+   ],
+   [
+    [
+     [
+      1,
+      3,
+      5
+     ]
+    ],
+    [
+     2,
+     6,
+     10
+    ]
+   ],
+   [
+    [
+     [
+      0,
+      -1,
+      -2
+     ]
+    ],
+    [
+     0,
+     -2,
+     -2
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ]
+  ]
+ },
+ {
+  "id": "pysmall36",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию count_vowels(s), которая принимает строку s и возвращает количество гласных букв (a, e, i, o, u) в ней, игнорируя регистр.",
+  "func": "count_vowels",
+  "ref_code": "def count_vowels(s):\n    vowels = set('aeiou')\n    return sum(1 for c in s.lower() if c in vowels)",
+  "tests": [
+   [
+    [
+     "hello"
+    ],
+    2
+   ],
+   [
+    [
+     "AEIOU"
+    ],
+    5
+   ],
+   [
+    [
+     "xyz"
+    ],
+    0
+   ],
+   [
+    [
+     ""
+    ],
+    0
+   ],
+   [
+    [
+     "Python Programming"
+    ],
+    4
+   ]
+  ]
+ },
+ {
+  "id": "pysmall37",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию is_valid_password(p), которая принимает строку p и возвращает True, если она содержит хотя бы одну заглавную букву, хотя бы одну цифру и длину не менее 8 символов, иначе False.",
+  "func": "is_valid_password",
+  "ref_code": "def is_valid_password(p):\n    if len(p) < 8:\n        return False\n    has_upper = any(c.isupper() for c in p)\n    has_digit = any(c.isdigit() for c in p)\n    return has_upper and has_digit",
+  "tests": [
+   [
+    [
+     "Password1"
+    ],
+    true
+   ],
+   [
+    [
+     "password1"
+    ],
+    false
+   ],
+   [
+    [
+     "PASSWORD"
+    ],
+    false
+   ],
+   [
+    [
+     "Pass1"
+    ],
+    false
+   ],
+   [
+    [
+     "ValidPass123"
+    ],
+    true
+   ]
+  ]
+ },
+ {
+  "id": "pysmall38",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию is_balanced(s), которая принимает строку s, содержащую только символы '(', ')', '[', ']', '{', '}', и возвращает True, если скобки в строке правильно сбалансированы, иначе False.",
+  "func": "is_balanced",
+  "ref_code": "def is_balanced(s):\n    stack = []\n    pairs = {')': '(', ']': '[', '}': '{'}\n    for ch in s:\n        if ch in '([{':\n            stack.append(ch)\n        else:\n            if not stack or stack.pop() != pairs[ch]:\n                return False\n    return not stack",
+  "tests": [
+   [
+    [
+     "()"
+    ],
+    true
+   ],
+   [
+    [
+     "([])"
+    ],
+    true
+   ],
+   [
+    [
+     "{[()]}"
+    ],
+    true
+   ],
+   [
+    [
+     "([)]"
+    ],
+    false
+   ],
+   [
+    [
+     ""
+    ],
+    true
+   ]
+  ]
+ },
+ {
+  "id": "pysmall39",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию filter_even_numbers(numbers), которая принимает список целых чисел и возвращает новый список, содержащий только четные числа в том же порядке.",
+  "func": "filter_even_numbers",
+  "ref_code": "def filter_even_numbers(numbers):\n    return [x for x in numbers if x % 2 == 0]",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      2,
+      4,
+      6
+     ]
+    ],
+    [
+     2,
+     4,
+     6
+    ]
+   ],
+   [
+    [
+     [
+      1,
+      3,
+      5
+     ]
+    ],
+    []
+   ],
+   [
+    [
+     [
+      0,
+      -2,
+      3,
+      -4
+     ]
+    ],
+    [
+     0,
+     -2,
+     -4
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall40",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию get_keys_with_value(d, value), которая принимает словарь d и произвольное значение value, и возвращает список ключей, для которых значение в словаре равно value.",
+  "func": "get_keys_with_value",
+  "ref_code": "def get_keys_with_value(d, value):\n    return [k for k, v in d.items() if v == value]",
+  "tests": [
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     },
+     2
+    ],
+    [
+     "b"
+    ]
+   ],
+   [
+    [
+     {
+      "x": "apple",
+      "y": "banana"
+     },
+     "apple"
+    ],
+    [
+     "x"
+    ]
+   ],
+   [
+    [
+     {
+      "p": 1,
+      "q": 1
+     },
+     1
+    ],
+    [
+     "p",
+     "q"
+    ]
+   ],
+   [
+    [
+     {},
+     5
+    ],
+    []
+   ],
+   [
+    [
+     {
+      "a": [
+       1,
+       2
+      ],
+      "b": [
+       1,
+       2
+      ]
+     },
+     [
+      1,
+      2
+     ]
+    ],
+    [
+     "a",
+     "b"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall41",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a function `count_vowels(s)` that takes a string `s` and returns the number of vowels (a, e, i, o, u, case-insensitive) in it.",
+  "func": "count_vowels",
+  "ref_code": "def count_vowels(s):\n    vowels = set('aeiouAEIOU')\n    return sum(1 for ch in s if ch in vowels)",
+  "tests": [
+   [
+    [
+     "hello"
+    ],
+    2
+   ],
+   [
+    [
+     "AEIOU"
+    ],
+    5
+   ],
+   [
+    [
+     "xyz"
+    ],
+    0
+   ],
+   [
+    [
+     ""
+    ],
+    0
+   ],
+   [
+    [
+     "Python Programming"
+    ],
+    4
+   ]
+  ]
+ },
+ {
+  "id": "pysmall42",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a function `reverse_words(s)` that takes a string `s` and returns a new string with the order of words reversed, but the characters within each word in original order. Words are separated by single spaces.",
+  "func": "reverse_words",
+  "ref_code": "def reverse_words(s):\n    return ' '.join(s.split()[::-1])",
+  "tests": [
+   [
+    [
+     "hello world"
+    ],
+    "world hello"
+   ],
+   [
+    [
+     "a b c"
+    ],
+    "c b a"
+   ],
+   [
+    [
+     "single"
+    ],
+    "single"
+   ],
+   [
+    [
+     ""
+    ],
+    ""
+   ],
+   [
+    [
+     "one two three four"
+    ],
+    "four three two one"
+   ]
+  ]
+ },
+ {
+  "id": "pysmall43",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a function `list_to_dict(lst)` that takes a list of strings and returns a dictionary where keys are the strings and values are their lengths.",
+  "func": "list_to_dict",
+  "ref_code": "def list_to_dict(lst):\n    return {s: len(s) for s in lst}",
+  "tests": [
+   [
+    [
+     [
+      "apple",
+      "banana"
+     ]
+    ],
+    {
+     "apple": 5,
+     "banana": 6
+    }
+   ],
+   [
+    [
+     [
+      "a",
+      "bb",
+      "ccc"
+     ]
+    ],
+    {
+     "a": 1,
+     "bb": 2,
+     "ccc": 3
+    }
+   ],
+   [
+    [
+     []
+    ],
+    {}
+   ],
+   [
+    [
+     [
+      ""
+     ]
+    ],
+    {
+     "": 0
+    }
+   ],
+   [
+    [
+     [
+      "hello",
+      "world",
+      "hi"
+     ]
+    ],
+    {
+     "hello": 5,
+     "world": 5,
+     "hi": 2
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall44",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a function `sum_of_squares(numbers)` that takes a list of integers and returns the sum of the squares of all numbers in the list.",
+  "func": "sum_of_squares",
+  "ref_code": "def sum_of_squares(numbers):\n    return sum(x*x for x in numbers)",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    14
+   ],
+   [
+    [
+     [
+      -1,
+      -2
+     ]
+    ],
+    5
+   ],
+   [
+    [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    0
+   ],
+   [
+    [
+     []
+    ],
+    0
+   ],
+   [
+    [
+     [
+      5
+     ]
+    ],
+    25
+   ]
+  ]
+ },
+ {
+  "id": "pysmall45",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию count_vowels(s), которая принимает строку s и возвращает количество гласных букв (a, e, i, o, u) в ней, игнорируя регистр (то есть 'A' и 'a' считаются одинаково).",
+  "func": "count_vowels",
+  "ref_code": "def count_vowels(s):\n    vowels = set('aeiou')\n    return sum(1 for c in s.lower() if c in vowels)",
+  "tests": [
+   [
+    [
+     "hello"
+    ],
+    2
+   ],
+   [
+    [
+     "AEIOU"
+    ],
+    5
+   ],
+   [
+    [
+     "xyz"
+    ],
+    0
+   ],
+   [
+    [
+     "Python"
+    ],
+    1
+   ],
+   [
+    [
+     ""
+    ],
+    0
+   ]
+  ]
+ },
+ {
+  "id": "pysmall46",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию is_valid_password(p), которая принимает строку p и возвращает True, если пароль валиден: длина от 8 до 20 символов, содержит хотя бы одну цифру и хотя бы одну заглавную букву. Иначе возвращает False.",
+  "func": "is_valid_password",
+  "ref_code": "def is_valid_password(p):\n    if not 8 <= len(p) <= 20:\n        return False\n    has_digit = any(c.isdigit() for c in p)\n    has_upper = any(c.isupper() for c in p)\n    return has_digit and has_upper",
+  "tests": [
+   [
+    [
+     "Password1"
+    ],
+    true
+   ],
+   [
+    [
+     "short1A"
+    ],
+    false
+   ],
+   [
+    [
+     "alllower1"
+    ],
+    false
+   ],
+   [
+    [
+     "ALLUPPER1"
+    ],
+    true
+   ],
+   [
+    [
+     "NoDigitsHere"
+    ],
+    false
+   ]
+  ]
+ },
+ {
+  "id": "pysmall47",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию count_evens(lst), которая принимает список целых чисел lst и возвращает количество чётных чисел в нём.",
+  "func": "count_evens",
+  "ref_code": "def count_evens(lst):\n    return sum(1 for x in lst if x % 2 == 0)",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     [
+      0,
+      -2,
+      7,
+      8
+     ]
+    ],
+    3
+   ],
+   [
+    [
+     []
+    ],
+    0
+   ],
+   [
+    [
+     [
+      1,
+      3,
+      5
+     ]
+    ],
+    0
+   ],
+   [
+    [
+     [
+      2,
+      4,
+      6
+     ]
+    ],
+    3
+   ]
+  ]
+ },
+ {
+  "id": "pysmall48",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию merge_dicts(d1, d2), которая принимает два словаря d1 и d2 (ключи — строки, значения — числа) и возвращает новый словарь, где значения для одинаковых ключей складываются, а уникальные ключи просто копируются.",
+  "func": "merge_dicts",
+  "ref_code": "def merge_dicts(d1, d2):\n    result = d1.copy()\n    for key, value in d2.items():\n        result[key] = result.get(key, 0) + value\n    return result",
+  "tests": [
+   [
+    [
+     {
+      "a": 1
+     },
+     {
+      "b": 2
+     }
+    ],
+    {
+     "a": 1,
+     "b": 2
+    }
+   ],
+   [
+    [
+     {
+      "x": 1
+     },
+     {
+      "x": 2
+     }
+    ],
+    {
+     "x": 3
+    }
+   ],
+   [
+    [
+     {},
+     {
+      "a": 5
+     }
+    ],
+    {
+     "a": 5
+    }
+   ],
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     },
+     {
+      "b": 3,
+      "c": 4
+     }
+    ],
+    {
+     "a": 1,
+     "b": 5,
+     "c": 4
+    }
+   ],
+   [
+    [
+     {
+      "z": 0
+     },
+     {
+      "z": 0
+     }
+    ],
+    {
+     "z": 0
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall49",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию check_brackets(s), которая принимает строку s, состоящую только из символов '(', ')', '[', ']', и возвращает True, если скобки сбалансированы (каждая открытая скобка имеет соответствующую закрывающую в правильном порядке), иначе False. Пустая строка считается сбалансированной.",
+  "func": "check_brackets",
+  "ref_code": "def check_brackets(s):\n    stack = []\n    pairs = {')': '(', ']': '['}\n    for char in s:\n        if char in '([':\n            stack.append(char)\n        else:\n            if not stack or stack.pop() != pairs[char]:\n                return False\n    return not stack",
+  "tests": [
+   [
+    [
+     "()"
+    ],
+    true
+   ],
+   [
+    [
+     "()[]"
+    ],
+    true
+   ],
+   [
+    [
+     "([)]"
+    ],
+    false
+   ],
+   [
+    [
+     "(())"
+    ],
+    true
+   ],
+   [
+    [
+     "]["
+    ],
+    false
+   ]
+  ]
+ },
+ {
+  "id": "pysmall50",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию filter_positive(numbers), которая принимает список чисел и возвращает новый список, содержащий только положительные числа из исходного списка.",
+  "func": "filter_positive",
+  "ref_code": "def filter_positive(numbers):\n    return [x for x in numbers if x > 0]",
+  "tests": [
+   [
+    [
+     [
+      1,
+      -2,
+      3,
+      -4,
+      5
+     ]
+    ],
+    [
+     1,
+     3,
+     5
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      -1,
+      -2
+     ]
+    ],
+    []
+   ],
+   [
+    [
+     [
+      0,
+      0
+     ]
+    ],
+    []
+   ],
+   [
+    [
+     [
+      10,
+      -10,
+      0,
+      7
+     ]
+    ],
+    [
+     10,
+     7
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall51",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию word_lengths(words), которая принимает список строк и возвращает словарь, где ключом является слово, а значением — его длина.",
+  "func": "word_lengths",
+  "ref_code": "def word_lengths(words):\n    return {word: len(word) for word in words}",
+  "tests": [
+   [
+    [
+     [
+      "cat",
+      "dog"
+     ]
+    ],
+    {
+     "cat": 3,
+     "dog": 3
+    }
+   ],
+   [
+    [
+     [
+      "один",
+      "два"
+     ]
+    ],
+    {
+     "один": 4,
+     "два": 3
+    }
+   ],
+   [
+    [
+     []
+    ],
+    {}
+   ],
+   [
+    [
+     [
+      "a",
+      "bc",
+      "def"
+     ]
+    ],
+    {
+     "a": 1,
+     "bc": 2,
+     "def": 3
+    }
+   ],
+   [
+    [
+     [
+      "привет"
+     ]
+    ],
+    {
+     "привет": 6
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall52",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию sum_even(numbers), которая принимает список целых чисел и возвращает сумму всех четных чисел в этом списке.",
+  "func": "sum_even",
+  "ref_code": "def sum_even(numbers):\n    return sum(x for x in numbers if x % 2 == 0)",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ],
+    6
+   ],
+   [
+    [
+     []
+    ],
+    0
+   ],
+   [
+    [
+     [
+      2,
+      4,
+      6
+     ]
+    ],
+    12
+   ],
+   [
+    [
+     [
+      1,
+      3,
+      5
+     ]
+    ],
+    0
+   ],
+   [
+    [
+     [
+      0,
+      -2,
+      3
+     ]
+    ],
+    -2
+   ]
+  ]
+ },
+ {
+  "id": "pysmall53",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию capitalize_first(s), которая принимает строку s и возвращает новую строку, в которой первая буква каждого слова преобразована в заглавную, а остальные буквы оставлены как есть. Слова разделены пробелами.",
+  "func": "capitalize_first",
+  "ref_code": "def capitalize_first(s):\n    return ' '.join(word.capitalize() for word in s.split())",
+  "tests": [
+   [
+    [
+     "hello world"
+    ],
+    "Hello World"
+   ],
+   [
+    [
+     ""
+    ],
+    ""
+   ],
+   [
+    [
+     "привет мир"
+    ],
+    "Привет Мир"
+   ],
+   [
+    [
+     "one"
+    ],
+    "One"
+   ],
+   [
+    [
+     "  multiple   spaces  "
+    ],
+    "Multiple Spaces"
+   ]
+  ]
+ },
+ {
+  "id": "pysmall54",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию count_evens(nums), которая принимает список целых чисел и возвращает количество чётных чисел в нём.",
+  "func": "count_evens",
+  "ref_code": "def count_evens(nums):\n    return sum(1 for x in nums if x % 2 == 0)",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     [
+      2,
+      4,
+      6,
+      8
+     ]
+    ],
+    4
+   ],
+   [
+    [
+     [
+      1,
+      3,
+      5
+     ]
+    ],
+    0
+   ],
+   [
+    [
+     []
+    ],
+    0
+   ],
+   [
+    [
+     [
+      0,
+      -2,
+      3,
+      -4
+     ]
+    ],
+    3
+   ]
+  ]
+ },
+ {
+  "id": "pysmall55",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию sum_dict_values(d), которая принимает словарь, где значения — числа, и возвращает сумму всех значений.",
+  "func": "sum_dict_values",
+  "ref_code": "def sum_dict_values(d):\n    return sum(d.values())",
+  "tests": [
+   [
+    [
+     {
+      "a": 1,
+      "b": 2,
+      "c": 3
+     }
+    ],
+    6
+   ],
+   [
+    [
+     {}
+    ],
+    0
+   ],
+   [
+    [
+     {
+      "x": -5,
+      "y": 10
+     }
+    ],
+    5
+   ],
+   [
+    [
+     {
+      "a": 0,
+      "b": 0
+     }
+    ],
+    0
+   ],
+   [
+    [
+     {
+      "p": 100
+     }
+    ],
+    100
+   ]
+  ]
+ },
+ {
+  "id": "pysmall56",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию uniq_chars(s), которая принимает строку и возвращает True, если все символы в строке уникальны (без учёта регистра), иначе False. Пустая строка считается уникальной.",
+  "func": "uniq_chars",
+  "ref_code": "def uniq_chars(s):\n    s_lower = s.lower()\n    return len(set(s_lower)) == len(s_lower)",
+  "tests": [
+   [
+    [
+     "abc"
+    ],
+    true
+   ],
+   [
+    [
+     "aAb"
+    ],
+    false
+   ],
+   [
+    [
+     ""
+    ],
+    true
+   ],
+   [
+    [
+     "hello"
+    ],
+    false
+   ],
+   [
+    [
+     "123!@"
+    ],
+    true
+   ]
+  ]
+ },
+ {
+  "id": "pysmall57",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию days_in_month(month, year), которая принимает номер месяца (1-12) и год (целое число) и возвращает количество дней в этом месяце. Учитывайте високосные годы (делится на 4, но не на 100, или делится на 400).",
+  "func": "days_in_month",
+  "ref_code": "def days_in_month(month, year):\n    if month == 2:\n        if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):\n            return 29\n        else:\n            return 28\n    elif month in [4, 6, 9, 11]:\n        return 30\n    else:\n        return 31",
+  "tests": [
+   [
+    [
+     2,
+     2020
+    ],
+    29
+   ],
+   [
+    [
+     2,
+     2100
+    ],
+    28
+   ],
+   [
+    [
+     4,
+     2023
+    ],
+    30
+   ],
+   [
+    [
+     1,
+     2023
+    ],
+    31
+   ],
+   [
+    [
+     12,
+     2000
+    ],
+    31
+   ]
+  ]
+ },
+ {
+  "id": "pysmall58",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию reverse_words(s), которая принимает строку, состоящую из слов, разделённых пробелами, и возвращает строку, где слова идут в обратном порядке (порядок букв в словах сохраняется).",
+  "func": "reverse_words",
+  "ref_code": "def reverse_words(s):\n    return ' '.join(s.split()[::-1])",
+  "tests": [
+   [
+    [
+     "hello world"
+    ],
+    "world hello"
+   ],
+   [
+    [
+     "a b c"
+    ],
+    "c b a"
+   ],
+   [
+    [
+     "single"
+    ],
+    "single"
+   ],
+   [
+    [
+     ""
+    ],
+    ""
+   ],
+   [
+    [
+     "one two three"
+    ],
+    "three two one"
+   ]
+  ]
+ },
+ {
+  "id": "pysmall59",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию merge_dicts(d1, d2), которая принимает два словаря с строковыми ключами и целочисленными значениями и возвращает новый словарь, где ключи объединены. Если ключ есть в обоих словарях, значение должно быть суммой значений.",
+  "func": "merge_dicts",
+  "ref_code": "def merge_dicts(d1, d2):\n    result = d1.copy()\n    for k, v in d2.items():\n        result[k] = result.get(k, 0) + v\n    return result",
+  "tests": [
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     },
+     {
+      "b": 3,
+      "c": 4
+     }
+    ],
+    {
+     "a": 1,
+     "b": 5,
+     "c": 4
+    }
+   ],
+   [
+    [
+     {},
+     {
+      "x": 5
+     }
+    ],
+    {
+     "x": 5
+    }
+   ],
+   [
+    [
+     {
+      "a": 0
+     },
+     {
+      "a": 0
+     }
+    ],
+    {
+     "a": 0
+    }
+   ],
+   [
+    [
+     {
+      "k": 10
+     },
+     {}
+    ],
+    {
+     "k": 10
+    }
+   ],
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     },
+     {
+      "a": 3,
+      "b": 4
+     }
+    ],
+    {
+     "a": 4,
+     "b": 6
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall60",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию sort_by_length(words), которая принимает список строк и возвращает новый список, отсортированный по длине строки (от самой короткой к самой длинной). Если длины равны, сохраняйте исходный порядок.",
+  "func": "sort_by_length",
+  "ref_code": "def sort_by_length(words):\n    return sorted(words, key=len)",
+  "tests": [
+   [
+    [
+     [
+      "a",
+      "bb",
+      "ccc",
+      "d"
+     ]
+    ],
+    [
+     "a",
+     "d",
+     "bb",
+     "ccc"
+    ]
+   ],
+   [
+    [
+     [
+      "apple",
+      "pear",
+      "kiwi"
+     ]
+    ],
+    [
+     "pear",
+     "kiwi",
+     "apple"
+    ]
+   ],
+   [
+    [
+     [
+      "",
+      "a",
+      "bb"
+     ]
+    ],
+    [
+     "",
+     "a",
+     "bb"
+    ]
+   ],
+   [
+    [
+     [
+      "same",
+      "size"
+     ]
+    ],
+    [
+     "same",
+     "size"
+    ]
+   ],
+   [
+    [
+     [
+      "x",
+      "yz",
+      "abc",
+      "qw"
+     ]
+    ],
+    [
+     "x",
+     "yz",
+     "qw",
+     "abc"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall61",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию count_occurrences(lst, target), которая принимает список чисел и число target, и возвращает количество раз, которое target встречается в списке.",
+  "func": "count_occurrences",
+  "ref_code": "def count_occurrences(lst, target):\n    return lst.count(target)",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3,
+      2,
+      2
+     ],
+     2
+    ],
+    3
+   ],
+   [
+    [
+     [
+      5,
+      5,
+      5
+     ],
+     5
+    ],
+    3
+   ],
+   [
+    [
+     [],
+     1
+    ],
+    0
+   ],
+   [
+    [
+     [
+      1,
+      2,
+      3
+     ],
+     4
+    ],
+    0
+   ],
+   [
+    [
+     [
+      0,
+      -1,
+      0,
+      0
+     ],
+     0
+    ],
+    3
+   ]
+  ]
+ },
+ {
+  "id": "pysmall62",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию extract_vowels(word), которая принимает строку (только латинские буквы в нижнем регистре) и возвращает список гласных букв (a, e, i, o, u) в том порядке, в котором они встречаются в строке.",
+  "func": "extract_vowels",
+  "ref_code": "def extract_vowels(word):\n    vowels = 'aeiou'\n    return [ch for ch in word if ch in vowels]",
+  "tests": [
+   [
+    [
+     "hello"
+    ],
+    [
+     "e",
+     "o"
+    ]
+   ],
+   [
+    [
+     "sky"
+    ],
+    []
+   ],
+   [
+    [
+     "aeiou"
+    ],
+    [
+     "a",
+     "e",
+     "i",
+     "o",
+     "u"
+    ]
+   ],
+   [
+    [
+     "programming"
+    ],
+    [
+     "o",
+     "a",
+     "i"
+    ]
+   ],
+   [
+    [
+     "xyzzy"
+    ],
+    []
+   ]
+  ]
+ },
+ {
+  "id": "pysmall63",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris une fonction `compte_lettres(s)` qui prend une chaîne de caractères `s` et retourne un dictionnaire où chaque clé est une lettre (minuscule) et chaque valeur est le nombre d'occurrences de cette lettre dans la chaîne. Ignore tous les caractères qui ne sont pas des lettres (espaces, ponctuation, chiffres). Convertis les lettres majuscules en minuscules.",
+  "func": "compte_lettres",
+  "ref_code": "def compte_lettres(s):\n    d = {}\n    for c in s.lower():\n        if c.isalpha():\n            d[c] = d.get(c, 0) + 1\n    return d",
+  "tests": [
+   [
+    [
+     "Bonjour"
+    ],
+    {
+     "b": 1,
+     "o": 2,
+     "n": 1,
+     "j": 1,
+     "u": 1,
+     "r": 1
+    }
+   ],
+   [
+    [
+     "Hello World!"
+    ],
+    {
+     "h": 1,
+     "e": 1,
+     "l": 3,
+     "o": 2,
+     "w": 1,
+     "r": 1,
+     "d": 1
+    }
+   ],
+   [
+    [
+     "123 abc 456"
+    ],
+    {
+     "a": 1,
+     "b": 1,
+     "c": 1
+    }
+   ],
+   [
+    [
+     ""
+    ],
+    {}
+   ],
+   [
+    [
+     "A a A a"
+    ],
+    {
+     "a": 4
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall64",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris une fonction `fusionne_dicts(d1, d2)` qui prend deux dictionnaires `d1` et `d2` (avec des clés de type chaîne) et retourne un nouveau dictionnaire contenant toutes les clés des deux. Si une clé existe dans les deux, la valeur du deuxième dictionnaire écrase celle du premier. Les dictionnaires originaux ne doivent pas être modifiés.",
+  "func": "fusionne_dicts",
+  "ref_code": "def fusionne_dicts(d1, d2):\n    result = dict(d1)\n    result.update(d2)\n    return result",
+  "tests": [
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     },
+     {
+      "b": 3,
+      "c": 4
+     }
+    ],
+    {
+     "a": 1,
+     "b": 3,
+     "c": 4
+    }
+   ],
+   [
+    [
+     {},
+     {
+      "x": 1
+     }
+    ],
+    {
+     "x": 1
+    }
+   ],
+   [
+    [
+     {
+      "a": 1
+     },
+     {}
+    ],
+    {
+     "a": 1
+    }
+   ],
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     },
+     {
+      "a": 3
+     }
+    ],
+    {
+     "a": 3,
+     "b": 2
+    }
+   ],
+   [
+    [
+     {
+      "z": 0
+     },
+     {
+      "y": 5,
+      "z": 9
+     }
+    ],
+    {
+     "z": 9,
+     "y": 5
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall65",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris une fonction `sous_listes_croissantes(liste)` qui prend une liste d'entiers `liste` et retourne le nombre de sous-listes (séquences contiguës) qui sont strictement croissantes (chaque élément est strictement plus grand que le précédent). Une sous-liste de longueur 1 est considérée croissante. La liste vide retourne 0.",
+  "func": "sous_listes_croissantes",
+  "ref_code": "def sous_listes_croissantes(liste):\n    n = len(liste)\n    if n == 0:\n        return 0\n    count = n  # chaque élément seul\n    for i in range(n):\n        for j in range(i+1, n):\n            if liste[j] > liste[j-1]:\n                count += 1\n            else:\n                break\n    return count",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    6
+   ],
+   [
+    [
+     [
+      3,
+      2,
+      1
+     ]
+    ],
+    3
+   ],
+   [
+    [
+     [
+      1,
+      3,
+      2
+     ]
+    ],
+    4
+   ],
+   [
+    [
+     []
+    ],
+    0
+   ],
+   [
+    [
+     [
+      5
+     ]
+    ],
+    1
+   ]
+  ]
+ },
+ {
+  "id": "pysmall66",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris une fonction `enleve_espaces_et_trie(s)` qui prend une chaîne de caractères `s` contenant des mots séparés par des espaces (éventuellement multiples) et retourne une liste des mots, en ordre alphabétique (ordre lexicographique standard). La chaîne peut être vide ou ne contenir que des espaces ; dans ce cas, retourne une liste vide.",
+  "func": "enleve_espaces_et_trie",
+  "ref_code": "def enleve_espaces_et_trie(s):\n    mots = s.split()\n    return sorted(mots)",
+  "tests": [
+   [
+    [
+     "banane  pomme cerise"
+    ],
+    [
+     "banane",
+     "cerise",
+     "pomme"
+    ]
+   ],
+   [
+    [
+     "hello world"
+    ],
+    [
+     "hello",
+     "world"
+    ]
+   ],
+   [
+    [
+     "   "
+    ],
+    []
+   ],
+   [
+    [
+     ""
+    ],
+    []
+   ],
+   [
+    [
+     "z a m"
+    ],
+    [
+     "a",
+     "m",
+     "z"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall67",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris une fonction `somme_positifs(liste)` qui prend une liste de nombres entiers `liste` et retourne la somme de tous les éléments qui sont strictement positifs. Si aucun élément positif, retourne 0.",
+  "func": "somme_positifs",
+  "ref_code": "def somme_positifs(liste):\n    return sum(x for x in liste if x > 0)",
+  "tests": [
+   [
+    [
+     [
+      1,
+      -2,
+      3,
+      -4
+     ]
+    ],
+    4
+   ],
+   [
+    [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    0
+   ],
+   [
+    [
+     [
+      -1,
+      -2
+     ]
+    ],
+    0
+   ],
+   [
+    [
+     [
+      10,
+      20,
+      30
+     ]
+    ],
+    60
+   ],
+   [
+    [
+     []
+    ],
+    0
+   ]
+  ]
+ },
+ {
+  "id": "pysmall68",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию is_prime(n), которая принимает целое число n и возвращает True, если n простое число, и False в противном случае. Числа меньше 2 не считаются простыми.",
+  "func": "is_prime",
+  "ref_code": "def is_prime(n):\n    if n < 2:\n        return False\n    for i in range(2, int(n**0.5) + 1):\n        if n % i == 0:\n            return False\n    return True",
+  "tests": [
+   [
+    [
+     1
+    ],
+    false
+   ],
+   [
+    [
+     2
+    ],
+    true
+   ],
+   [
+    [
+     17
+    ],
+    true
+   ],
+   [
+    [
+     18
+    ],
+    false
+   ],
+   [
+    [
+     97
+    ],
+    true
+   ]
+  ]
+ },
+ {
+  "id": "pysmall69",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию count_vowels(s), которая принимает строку s и возвращает количество гласных букв (a, e, i, o, u, а также их заглавные варианты) в этой строке. Не учитывайте другие символы.",
+  "func": "count_vowels",
+  "ref_code": "def count_vowels(s):\n    vowels = set('aeiouAEIOU')\n    return sum(1 for ch in s if ch in vowels)",
+  "tests": [
+   [
+    [
+     "hello"
+    ],
+    2
+   ],
+   [
+    [
+     "AEIOU"
+    ],
+    5
+   ],
+   [
+    [
+     "xyz"
+    ],
+    0
+   ],
+   [
+    [
+     "Python"
+    ],
+    1
+   ],
+   [
+    [
+     "aEiOu"
+    ],
+    5
+   ]
+  ]
+ },
+ {
+  "id": "pysmall70",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию sum_digits(n), которая принимает целое число n (может быть отрицательным) и возвращает сумму абсолютных значений его цифр. Например, для -123 вернуть 6.",
+  "func": "sum_digits",
+  "ref_code": "def sum_digits(n):\n    n = abs(n)\n    total = 0\n    while n > 0:\n        total += n % 10\n        n //= 10\n    return total",
+  "tests": [
+   [
+    [
+     123
+    ],
+    6
+   ],
+   [
+    [
+     -456
+    ],
+    15
+   ],
+   [
+    [
+     0
+    ],
+    0
+   ],
+   [
+    [
+     1000
+    ],
+    1
+   ],
+   [
+    [
+     999
+    ],
+    27
+   ]
+  ]
+ },
+ {
+  "id": "pysmall71",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию gcd(a, b), которая принимает два целых числа a и b (могут быть отрицательными) и возвращает их наибольший общий делитель (положительное число). Используйте алгоритм Евклида.",
+  "func": "gcd",
+  "ref_code": "def gcd(a, b):\n    a, b = abs(a), abs(b)\n    while b:\n        a, b = b, a % b\n    return a",
+  "tests": [
+   [
+    [
+     12,
+     18
+    ],
+    6
+   ],
+   [
+    [
+     -12,
+     18
+    ],
+    6
+   ],
+   [
+    [
+     100,
+     0
+    ],
+    100
+   ],
+   [
+    [
+     17,
+     31
+    ],
+    1
+   ],
+   [
+    [
+     0,
+     0
+    ],
+    0
+   ]
+  ]
+ },
+ {
+  "id": "pysmall72",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écrire une fonction `brackets_equilibres(s)` qui retourne `True` si la chaîne `s` ne contient que des parenthèses `()`, crochets `[]` et accolades `{}` bien imbriqués, et `False` sinon. Ignorer les autres caractères (ne pas les considérer).",
+  "func": "brackets_equilibres",
+  "ref_code": "def brackets_equilibres(s):\n    stack = []\n    matching = {')': '(', ']': '[', '}': '{'}\n    for ch in s:\n        if ch in '([{':\n            stack.append(ch)\n        elif ch in ')]}':\n            if not stack or stack.pop() != matching[ch]:\n                return False\n    return not stack",
+  "tests": [
+   [
+    [
+     "()[]{}"
+    ],
+    true
+   ],
+   [
+    [
+     "(]"
+    ],
+    false
+   ],
+   [
+    [
+     "([{}])"
+    ],
+    true
+   ],
+   [
+    [
+     "{[}]"
+    ],
+    false
+   ],
+   [
+    [
+     "abc(def)ghi"
+    ],
+    true
+   ]
+  ]
+ },
+ {
+  "id": "pysmall73",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écrire une fonction `mots_frequents(texte)` qui prend une chaîne de caractères (texte) et retourne un dictionnaire associant chaque mot (en minuscules) à son nombre d'occurrences. Les mots sont séparés par des espaces. Ignorer la ponctuation (virgules, points, etc.) en les retirant avant le comptage.",
+  "func": "mots_frequents",
+  "ref_code": "def mots_frequents(texte):\n    # Nettoyer le texte : remplacer la ponctuation par des espaces\n    import re\n    texte_propre = re.sub(r'[^\\w\\s]', ' ', texte)\n    mots = texte_propre.lower().split()\n    freq = {}\n    for mot in mots:\n        freq[mot] = freq.get(mot, 0) + 1\n    return freq",
+  "tests": [
+   [
+    [
+     "Bonjour le monde, bonjour."
+    ],
+    {
+     "bonjour": 2,
+     "le": 1,
+     "monde": 1
+    }
+   ],
+   [
+    [
+     "abc def abc"
+    ],
+    {
+     "abc": 2,
+     "def": 1
+    }
+   ],
+   [
+    [
+     ""
+    ],
+    {}
+   ],
+   [
+    [
+     "un, deux, trois!"
+    ],
+    {
+     "un": 1,
+     "deux": 1,
+     "trois": 1
+    }
+   ],
+   [
+    [
+     "A a A"
+    ],
+    {
+     "a": 3
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall74",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écrire une fonction `moyenne_ponderee(notes, coefficients)` qui prend deux listes de nombres de même longueur (notes et coefficients) et retourne la moyenne pondérée (somme des notes multipliées par coefficients, divisée par la somme des coefficients). Si la liste est vide, retourner 0.",
+  "func": "moyenne_ponderee",
+  "ref_code": "def moyenne_ponderee(notes, coefficients):\n    if not notes or not coefficients:\n        return 0.0\n    total = sum(n * c for n, c in zip(notes, coefficients))\n    poids = sum(coefficients)\n    if poids == 0:\n        return 0.0\n    return total / poids",
+  "tests": [
+   [
+    [
+     [
+      10,
+      15,
+      20
+     ],
+     [
+      1,
+      2,
+      1
+     ]
+    ],
+    15.0
+   ],
+   [
+    [
+     [
+      8,
+      12
+     ],
+     [
+      1,
+      1
+     ]
+    ],
+    10.0
+   ],
+   [
+    [
+     [],
+     []
+    ],
+    0.0
+   ],
+   [
+    [
+     [
+      5
+     ],
+     [
+      3
+     ]
+    ],
+    5.0
+   ],
+   [
+    [
+     [
+      10,
+      10
+     ],
+     [
+      0,
+      0
+     ]
+    ],
+    0.0
+   ]
+  ]
+ },
+ {
+  "id": "pysmall75",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écrire une fonction `inverser_liste(liste)` qui retourne une nouvelle liste contenant les éléments de la liste d'entrée dans l'ordre inverse, mais sans utiliser la méthode `reverse()` ni la fonction `reversed()`.",
+  "func": "inverser_liste",
+  "ref_code": "def inverser_liste(liste):\n    return liste[::-1]",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    [
+     3,
+     2,
+     1
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      "a",
+      "b"
+     ]
+    ],
+    [
+     "b",
+     "a"
+    ]
+   ],
+   [
+    [
+     [
+      1
+     ]
+    ],
+    [
+     1
+    ]
+   ],
+   [
+    [
+     [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    ],
+    [
+     5,
+     4,
+     3,
+     2,
+     1
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall76",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a function count_vowels(s) that returns the number of vowels (a, e, i, o, u) in a given string s. The function should count both uppercase and lowercase vowels.",
+  "func": "count_vowels",
+  "ref_code": "def count_vowels(s):\n    vowels = 'aeiouAEIOU'\n    return sum(1 for ch in s if ch in vowels)",
+  "tests": [
+   [
+    [
+     "hello"
+    ],
+    2
+   ],
+   [
+    [
+     "AEIOU"
+    ],
+    5
+   ],
+   [
+    [
+     "Python"
+    ],
+    1
+   ],
+   [
+    [
+     ""
+    ],
+    0
+   ],
+   [
+    [
+     "rhythm"
+    ],
+    0
+   ]
+  ]
+ },
+ {
+  "id": "pysmall77",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a function remove_duplicates(lst) that returns a new list with duplicates removed, preserving the original order (first occurrence kept). Input is a list of numbers, output is a list of numbers.",
+  "func": "remove_duplicates",
+  "ref_code": "def remove_duplicates(lst):\n    seen = set()\n    result = []\n    for item in lst:\n        if item not in seen:\n            seen.add(item)\n            result.append(item)\n    return result",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      2,
+      3,
+      3,
+      3
+     ]
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      5,
+      5
+     ]
+    ],
+    [
+     5
+    ]
+   ],
+   [
+    [
+     [
+      1,
+      1,
+      2,
+      1
+     ]
+    ],
+    [
+     1,
+     2
+    ]
+   ],
+   [
+    [
+     [
+      3,
+      2,
+      1,
+      2,
+      3
+     ]
+    ],
+    [
+     3,
+     2,
+     1
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall78",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a function count_words(text) that takes a string text and returns a dictionary where keys are words (lowercase) and values are the number of times each word appears. Words are separated by spaces. Assume no punctuation and only lowercase letters.",
+  "func": "count_words",
+  "ref_code": "def count_words(text):\n    if not text:\n        return {}\n    word_list = text.split()\n    result = {}\n    for word in word_list:\n        result[word] = result.get(word, 0) + 1\n    return result",
+  "tests": [
+   [
+    [
+     "the cat and the dog"
+    ],
+    {
+     "the": 2,
+     "cat": 1,
+     "and": 1,
+     "dog": 1
+    }
+   ],
+   [
+    [
+     ""
+    ],
+    {}
+   ],
+   [
+    [
+     "hello"
+    ],
+    {
+     "hello": 1
+    }
+   ],
+   [
+    [
+     "a b a b a"
+    ],
+    {
+     "a": 3,
+     "b": 2
+    }
+   ],
+   [
+    [
+     "one two three"
+    ],
+    {
+     "one": 1,
+     "two": 1,
+     "three": 1
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall79",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a function multiply_list(numbers) that returns the product of all numbers in the list. If the list is empty, return 1. Input is a list of integers, output is an integer.",
+  "func": "multiply_list",
+  "ref_code": "def multiply_list(numbers):\n    result = 1\n    for num in numbers:\n        result *= num\n    return result",
+  "tests": [
+   [
+    [
+     [
+      2,
+      3,
+      4
+     ]
+    ],
+    24
+   ],
+   [
+    [
+     []
+    ],
+    1
+   ],
+   [
+    [
+     [
+      5
+     ]
+    ],
+    5
+   ],
+   [
+    [
+     [
+      1,
+      0,
+      5
+     ]
+    ],
+    0
+   ],
+   [
+    [
+     [
+      -1,
+      2
+     ]
+    ],
+    -2
+   ]
+  ]
+ },
+ {
+  "id": "pysmall80",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écrivez une fonction `compter_occurrences(mots)` qui prend une liste de mots (chaînes de caractères) et retourne un dictionnaire dont les clés sont les mots uniques et les valeurs sont le nombre de fois que chaque mot apparaît dans la liste.",
+  "func": "compter_occurrences",
+  "ref_code": "def compter_occurrences(mots):\n    d = {}\n    for mot in mots:\n        if mot in d:\n            d[mot] += 1\n        else:\n            d[mot] = 1\n    return d",
+  "tests": [
+   [
+    [
+     [
+      "a",
+      "b",
+      "a"
+     ]
+    ],
+    {
+     "a": 2,
+     "b": 1
+    }
+   ],
+   [
+    [
+     []
+    ],
+    {}
+   ],
+   [
+    [
+     [
+      "x"
+     ]
+    ],
+    {
+     "x": 1
+    }
+   ],
+   [
+    [
+     [
+      "a",
+      "a",
+      "a",
+      "b",
+      "b",
+      "c"
+     ]
+    ],
+    {
+     "a": 3,
+     "b": 2,
+     "c": 1
+    }
+   ],
+   [
+    [
+     [
+      "z",
+      "z",
+      "z"
+     ]
+    ],
+    {
+     "z": 3
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall81",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écrivez une fonction `somme_impairs(nombres)` qui prend une liste de nombres entiers et retourne la somme de tous les nombres impairs de la liste.",
+  "func": "somme_impairs",
+  "ref_code": "def somme_impairs(nombres):\n    total = 0\n    for n in nombres:\n        if n % 2 != 0:\n            total += n\n    return total",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    ],
+    9
+   ],
+   [
+    [
+     [
+      2,
+      4,
+      6
+     ]
+    ],
+    0
+   ],
+   [
+    [
+     []
+    ],
+    0
+   ],
+   [
+    [
+     [
+      7,
+      9,
+      11
+     ]
+    ],
+    27
+   ],
+   [
+    [
+     [
+      0,
+      1,
+      -1,
+      2
+     ]
+    ],
+    0
+   ]
+  ]
+ },
+ {
+  "id": "pysmall82",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écrivez une fonction `longueurs(chaines)` qui prend une liste de chaînes de caractères et retourne une liste d'entiers où chaque entier est la longueur de la chaîne correspondante dans la liste d'entrée.",
+  "func": "longueurs",
+  "ref_code": "def longueurs(chaines):\n    resultat = []\n    for s in chaines:\n        resultat.append(len(s))\n    return resultat",
+  "tests": [
+   [
+    [
+     [
+      "a",
+      "bb",
+      "ccc"
+     ]
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      ""
+     ]
+    ],
+    [
+     0
+    ]
+   ],
+   [
+    [
+     [
+      "hello",
+      "world"
+     ]
+    ],
+    [
+     5,
+     5
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      "x",
+      "ab",
+      "def"
+     ]
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall83",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écrivez une fonction `moyenne(liste)` qui prend une liste de nombres (entiers ou flottants) et retourne la moyenne (somme divisée par le nombre d'éléments) sous forme de nombre flottant. Si la liste est vide, retournez 0.0.",
+  "func": "moyenne",
+  "ref_code": "def moyenne(liste):\n    if not liste:\n        return 0.0\n    return sum(liste) / len(liste)",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    2.0
+   ],
+   [
+    [
+     [
+      10,
+      20,
+      30
+     ]
+    ],
+    20.0
+   ],
+   [
+    [
+     []
+    ],
+    0.0
+   ],
+   [
+    [
+     [
+      2.5,
+      3.5
+     ]
+    ],
+    3.0
+   ],
+   [
+    [
+     [
+      5
+     ]
+    ],
+    5.0
+   ]
+  ]
+ },
+ {
+  "id": "pysmall84",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écrivez une fonction `doubler_valeurs(dico)` qui prend un dictionnaire où les clés sont des chaînes et les valeurs sont des nombres, et retourne un nouveau dictionnaire avec les mêmes clés mais chaque valeur multipliée par 2.",
+  "func": "doubler_valeurs",
+  "ref_code": "def doubler_valeurs(dico):\n    resultat = {}\n    for cle, valeur in dico.items():\n        resultat[cle] = valeur * 2\n    return resultat",
+  "tests": [
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     }
+    ],
+    {
+     "a": 2,
+     "b": 4
+    }
+   ],
+   [
+    [
+     {}
+    ],
+    {}
+   ],
+   [
+    [
+     {
+      "x": 0
+     }
+    ],
+    {
+     "x": 0
+    }
+   ],
+   [
+    [
+     {
+      "p": -3
+     }
+    ],
+    {
+     "p": -6
+    }
+   ],
+   [
+    [
+     {
+      "a": 1.5,
+      "b": 2.5
+     }
+    ],
+    {
+     "a": 3.0,
+     "b": 5.0
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall85",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écrire une fonction `est_mot_de_passe_fort(mdp)` qui prend une chaîne de caractères `mdp` et retourne `True` si le mot de passe a au moins 8 caractères, contient au moins une lettre minuscule, une lettre majuscule et un chiffre, et `False` sinon.",
+  "func": "est_mot_de_passe_fort",
+  "ref_code": "def est_mot_de_passe_fort(mdp):\n    if len(mdp) < 8:\n        return False\n    a_min = any(c.islower() for c in mdp)\n    a_maj = any(c.isupper() for c in mdp)\n    a_chiffre = any(c.isdigit() for c in mdp)\n    return a_min and a_maj and a_chiffre",
+  "tests": [
+   [
+    [
+     "Abcdef12"
+    ],
+    true
+   ],
+   [
+    [
+     "abcdef12"
+    ],
+    false
+   ],
+   [
+    [
+     "ABCDEF12"
+    ],
+    false
+   ],
+   [
+    [
+     "Abcdefg"
+    ],
+    false
+   ],
+   [
+    [
+     "Abcdef123"
+    ],
+    true
+   ]
+  ]
+ },
+ {
+  "id": "pysmall86",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écrire une fonction `moyenne(liste)` qui prend une liste de nombres `liste` et retourne la moyenne arithmétique (float) de ses éléments. Si la liste est vide, retourner 0.0.",
+  "func": "moyenne",
+  "ref_code": "def moyenne(liste):\n    if not liste:\n        return 0.0\n    return sum(liste) / len(liste)",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ],
+    2.5
+   ],
+   [
+    [
+     [
+      10
+     ]
+    ],
+    10.0
+   ],
+   [
+    [
+     []
+    ],
+    0.0
+   ],
+   [
+    [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    0.0
+   ],
+   [
+    [
+     [
+      1.5,
+      2.5
+     ]
+    ],
+    2.0
+   ]
+  ]
+ },
+ {
+  "id": "pysmall87",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écrire une fonction `fusionne_dicts(d1, d2)` qui prend deux dictionnaires `d1` et `d2` (clés de type str, valeurs de type int) et retourne un nouveau dictionnaire contenant toutes les clés. Si une clé existe dans les deux, la valeur est la somme des deux valeurs, sinon la valeur est celle du dictionnaire où elle apparaît.",
+  "func": "fusionne_dicts",
+  "ref_code": "def fusionne_dicts(d1, d2):\n    resultat = {}\n    for d in (d1, d2):\n        for k, v in d.items():\n            if k in resultat:\n                resultat[k] += v\n            else:\n                resultat[k] = v\n    return resultat",
+  "tests": [
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     },
+     {
+      "b": 3,
+      "c": 4
+     }
+    ],
+    {
+     "a": 1,
+     "b": 5,
+     "c": 4
+    }
+   ],
+   [
+    [
+     {},
+     {}
+    ],
+    {}
+   ],
+   [
+    [
+     {
+      "x": 5
+     },
+     {}
+    ],
+    {
+     "x": 5
+    }
+   ],
+   [
+    [
+     {
+      "y": 0
+     },
+     {
+      "y": 0
+     }
+    ],
+    {
+     "y": 0
+    }
+   ],
+   [
+    [
+     {
+      "a": 1
+     },
+     {
+      "a": 2
+     }
+    ],
+    {
+     "a": 3
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall88",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écrivez une fonction `somme_des_carres(n)` qui prend un entier positif n et retourne la somme des carrés de tous les entiers de 1 à n inclus.",
+  "func": "somme_des_carres",
+  "ref_code": "def somme_des_carres(n):\n    return sum(i*i for i in range(1, n+1))",
+  "tests": [
+   [
+    [
+     3
+    ],
+    14
+   ],
+   [
+    [
+     1
+    ],
+    1
+   ],
+   [
+    [
+     0
+    ],
+    0
+   ],
+   [
+    [
+     5
+    ],
+    55
+   ],
+   [
+    [
+     10
+    ],
+    385
+   ]
+  ]
+ },
+ {
+  "id": "pysmall89",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écrivez une fonction `compte_paires(liste)` qui prend une liste d'entiers et retourne le nombre d'entiers pairs dans la liste.",
+  "func": "compte_paires",
+  "ref_code": "def compte_paires(liste):\n    return sum(1 for x in liste if x % 2 == 0)",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     [
+      5,
+      7,
+      9
+     ]
+    ],
+    0
+   ],
+   [
+    [
+     []
+    ],
+    0
+   ],
+   [
+    [
+     [
+      2,
+      4,
+      6
+     ]
+    ],
+    3
+   ],
+   [
+    [
+     [
+      0,
+      -2,
+      3
+     ]
+    ],
+    2
+   ]
+  ]
+ },
+ {
+  "id": "pysmall90",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écrivez une fonction `inverse_chaine(s)` qui prend une chaîne de caractères et retourne la chaîne inversée.",
+  "func": "inverse_chaine",
+  "ref_code": "def inverse_chaine(s):\n    return s[::-1]",
+  "tests": [
+   [
+    [
+     "abc"
+    ],
+    "cba"
+   ],
+   [
+    [
+     "bonjour"
+    ],
+    "ruojnob"
+   ],
+   [
+    [
+     ""
+    ],
+    ""
+   ],
+   [
+    [
+     "a"
+    ],
+    "a"
+   ],
+   [
+    [
+     "12345"
+    ],
+    "54321"
+   ]
+  ]
+ },
+ {
+  "id": "pysmall91",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écrivez une fonction `frequence_lettres(texte)` qui prend une chaîne de caractères et retourne un dictionnaire associant chaque lettre (minuscule, en ignorant la casse) à son nombre d'occurrences dans le texte. On ignorera les caractères non alphabétiques.",
+  "func": "frequence_lettres",
+  "ref_code": "def frequence_lettres(texte):\n    d = {}\n    for c in texte.lower():\n        if c.isalpha():\n            d[c] = d.get(c, 0) + 1\n    return d",
+  "tests": [
+   [
+    [
+     "abc abc"
+    ],
+    {
+     "a": 2,
+     "b": 2,
+     "c": 2
+    }
+   ],
+   [
+    [
+     "Bonjour"
+    ],
+    {
+     "b": 1,
+     "o": 2,
+     "n": 1,
+     "j": 1,
+     "u": 1,
+     "r": 1
+    }
+   ],
+   [
+    [
+     ""
+    ],
+    {}
+   ],
+   [
+    [
+     "Hello, World!"
+    ],
+    {
+     "h": 1,
+     "e": 1,
+     "l": 3,
+     "o": 2,
+     "w": 1,
+     "r": 1,
+     "d": 1
+    }
+   ],
+   [
+    [
+     "aaBBcc"
+    ],
+    {
+     "a": 2,
+     "b": 2,
+     "c": 2
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall92",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию count_words(s), которая принимает строку s и возвращает количество слов в ней. Слова разделяются одним или несколькими пробелами, знаками пунктуации (.,!?;:) и переносами строк.",
+  "func": "count_words",
+  "ref_code": "import re\n\ndef count_words(s):\n    return len(re.findall(r'[\\w]+', s))",
+  "tests": [
+   [
+    [
+     "Привет мир"
+    ],
+    2
+   ],
+   [
+    [
+     ""
+    ],
+    0
+   ],
+   [
+    [
+     "   "
+    ],
+    0
+   ],
+   [
+    [
+     "Hello, world! How are you?"
+    ],
+    5
+   ],
+   [
+    [
+     "один  два   три\nчетыре"
+    ],
+    4
+   ]
+  ]
+ },
+ {
+  "id": "pysmall93",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию count_sentences(s), которая принимает строку s и возвращает количество предложений. Предложение заканчивается на '.', '!', или '?'. Считайте, что эти знаки не встречаются внутри слов.",
+  "func": "count_sentences",
+  "ref_code": "def count_sentences(s):\n    count = 0\n    for ch in s:\n        if ch in '.!?':\n            count += 1\n    return count",
+  "tests": [
+   [
+    [
+     "Привет. Как дела?"
+    ],
+    2
+   ],
+   [
+    [
+     ""
+    ],
+    0
+   ],
+   [
+    [
+     "Это одно предложение"
+    ],
+    0
+   ],
+   [
+    [
+     "А. Б. В!"
+    ],
+    3
+   ],
+   [
+    [
+     "Что? Нет! Да."
+    ],
+    3
+   ]
+  ]
+ },
+ {
+  "id": "pysmall94",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию count_vowels(s), которая принимает строку s (только русские буквы) и возвращает количество гласных букв (а, е, ё, и, о, у, ы, э, ю, я) в ней, игнорируя регистр.",
+  "func": "count_vowels",
+  "ref_code": "def count_vowels(s):\n    vowels = set('аеёиоуыэюя')\n    count = 0\n    for ch in s.lower():\n        if ch in vowels:\n            count += 1\n    return count",
+  "tests": [
+   [
+    [
+     "Привет"
+    ],
+    2
+   ],
+   [
+    [
+     ""
+    ],
+    0
+   ],
+   [
+    [
+     "АаИи"
+    ],
+    4
+   ],
+   [
+    [
+     "Бррр"
+    ],
+    0
+   ],
+   [
+    [
+     "Ёлка"
+    ],
+    2
+   ]
+  ]
+ },
+ {
+  "id": "pysmall95",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию word_frequency(s), которая принимает строку s (слова разделены пробелами, все слова в нижнем регистре, без пунктуации) и возвращает словарь, где ключ — слово, а значение — количество его вхождений в строку.",
+  "func": "word_frequency",
+  "ref_code": "def word_frequency(s):\n    freq = {}\n    for word in s.split():\n        freq[word] = freq.get(word, 0) + 1\n    return freq",
+  "tests": [
+   [
+    [
+     "кот кот пёс"
+    ],
+    {
+     "кот": 2,
+     "пёс": 1
+    }
+   ],
+   [
+    [
+     ""
+    ],
+    {}
+   ],
+   [
+    [
+     "а б а б а"
+    ],
+    {
+     "а": 3,
+     "б": 2
+    }
+   ],
+   [
+    [
+     "один"
+    ],
+    {
+     "один": 1
+    }
+   ],
+   [
+    [
+     "x x x x"
+    ],
+    {
+     "x": 4
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall96",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию is_valid_email(email), которая принимает строку email и возвращает True, если она содержит ровно один символ '@', и до '@' есть хотя бы один символ, и после '@' есть точка '.', и точка не является первым или последним символом после '@'. Иначе возвращает False.",
+  "func": "is_valid_email",
+  "ref_code": "def is_valid_email(email):\n    if email.count('@') != 1:\n        return False\n    local, domain = email.split('@')\n    if not local:\n        return False\n    if '.' not in domain or domain.startswith('.') or domain.endswith('.'):\n        return False\n    return True",
+  "tests": [
+   [
+    [
+     "user@example.com"
+    ],
+    true
+   ],
+   [
+    [
+     "a@b.c"
+    ],
+    true
+   ],
+   [
+    [
+     "@example.com"
+    ],
+    false
+   ],
+   [
+    [
+     "user@.com"
+    ],
+    false
+   ],
+   [
+    [
+     "user@domain"
+    ],
+    false
+   ]
+  ]
+ },
+ {
+  "id": "pysmall97",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию has_balanced_brackets(s), которая принимает строку s, содержащую только символы '(', ')' и другие символы, и возвращает True, если круглые скобки в строке сбалансированы (каждая открывающая имеет соответствующую закрывающую в правильном порядке), иначе False.",
+  "func": "has_balanced_brackets",
+  "ref_code": "def has_balanced_brackets(s):\n    balance = 0\n    for ch in s:\n        if ch == '(':\n            balance += 1\n        elif ch == ')':\n            if balance == 0:\n                return False\n            balance -= 1\n    return balance == 0",
+  "tests": [
+   [
+    [
+     "(a+b)"
+    ],
+    true
+   ],
+   [
+    [
+     "()()"
+    ],
+    true
+   ],
+   [
+    [
+     ")("
+    ],
+    false
+   ],
+   [
+    [
+     "((()))"
+    ],
+    true
+   ],
+   [
+    [
+     "(()"
+    ],
+    false
+   ]
+  ]
+ },
+ {
+  "id": "pysmall98",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию merge_dicts(d1, d2), которая принимает два словаря d1 и d2 (ключи — строки, значения — числа) и возвращает новый словарь, где для ключей, присутствующих в обоих, значения складываются, а для остальных — берутся из соответствующего словаря.",
+  "func": "merge_dicts",
+  "ref_code": "def merge_dicts(d1, d2):\n    result = d1.copy()\n    for key, value in d2.items():\n        result[key] = result.get(key, 0) + value\n    return result",
+  "tests": [
+   [
+    [
+     {
+      "a": 1
+     },
+     {
+      "b": 2
+     }
+    ],
+    {
+     "a": 1,
+     "b": 2
+    }
+   ],
+   [
+    [
+     {
+      "a": 1
+     },
+     {
+      "a": 2
+     }
+    ],
+    {
+     "a": 3
+    }
+   ],
+   [
+    [
+     {},
+     {}
+    ],
+    {}
+   ],
+   [
+    [
+     {
+      "x": 5
+     },
+     {
+      "x": 5,
+      "y": 1
+     }
+    ],
+    {
+     "x": 10,
+     "y": 1
+    }
+   ],
+   [
+    [
+     {
+      "a": 0
+     },
+     {
+      "b": 0
+     }
+    ],
+    {
+     "a": 0,
+     "b": 0
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall99",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию is_password_strong(pwd), которая принимает строку pwd и возвращает True, если длина pwd не менее 8 символов, содержит хотя бы одну цифру и хотя бы одну заглавную латинскую букву, иначе False.",
+  "func": "is_password_strong",
+  "ref_code": "def is_password_strong(pwd):\n    if len(pwd) < 8:\n        return False\n    has_digit = any(ch.isdigit() for ch in pwd)\n    has_upper = any(ch.isupper() for ch in pwd)\n    return has_digit and has_upper",
+  "tests": [
+   [
+    [
+     "Password1"
+    ],
+    true
+   ],
+   [
+    [
+     "password"
+    ],
+    false
+   ],
+   [
+    [
+     "PASSWORD"
+    ],
+    false
+   ],
+   [
+    [
+     "Pass1"
+    ],
+    false
+   ],
+   [
+    [
+     "12345678"
+    ],
+    false
+   ]
+  ]
+ },
+ {
+  "id": "pysmall100",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию sum_of_digits(n), которая принимает целое число (может быть отрицательным) и возвращает сумму его цифр по модулю числа.",
+  "func": "sum_of_digits",
+  "ref_code": "def sum_of_digits(n):\n    n = abs(n)\n    return sum(int(d) for d in str(n))",
+  "tests": [
+   [
+    [
+     123
+    ],
+    6
+   ],
+   [
+    [
+     -456
+    ],
+    15
+   ],
+   [
+    [
+     0
+    ],
+    0
+   ],
+   [
+    [
+     1000
+    ],
+    1
+   ],
+   [
+    [
+     999
+    ],
+    27
+   ]
+  ]
+ },
+ {
+  "id": "pysmall101",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию unique_sorted(lst), которая принимает список чисел и возвращает новый список, содержащий только уникальные элементы, отсортированные по возрастанию.",
+  "func": "unique_sorted",
+  "ref_code": "def unique_sorted(lst):\n    return sorted(set(lst))",
+  "tests": [
+   [
+    [
+     [
+      3,
+      1,
+      2,
+      1,
+      3
+     ]
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      5,
+      5,
+      5
+     ]
+    ],
+    [
+     5
+    ]
+   ],
+   [
+    [
+     [
+      10,
+      -1,
+      0,
+      -1,
+      10
+     ]
+    ],
+    [
+     -1,
+     0,
+     10
+    ]
+   ],
+   [
+    [
+     [
+      1,
+      2,
+      3,
+      4
+     ]
+    ],
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall102",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию days_in_february(year), которая принимает год (целое число) и возвращает количество дней в феврале этого года (учитывая високосные годы).",
+  "func": "days_in_february",
+  "ref_code": "def days_in_february(year):\n    if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):\n        return 29\n    return 28",
+  "tests": [
+   [
+    [
+     2000
+    ],
+    29
+   ],
+   [
+    [
+     1900
+    ],
+    28
+   ],
+   [
+    [
+     2024
+    ],
+    29
+   ],
+   [
+    [
+     2023
+    ],
+    28
+   ],
+   [
+    [
+     2004
+    ],
+    29
+   ]
+  ]
+ },
+ {
+  "id": "pysmall103",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию word_lengths(words), которая принимает список слов (строк) и возвращает словарь, где ключи — это слова, а значения — их длины.",
+  "func": "word_lengths",
+  "ref_code": "def word_lengths(words):\n    return {word: len(word) for word in words}",
+  "tests": [
+   [
+    [
+     [
+      "я",
+      "мир",
+      "код"
+     ]
+    ],
+    {
+     "я": 1,
+     "мир": 3,
+     "код": 3
+    }
+   ],
+   [
+    [
+     []
+    ],
+    {}
+   ],
+   [
+    [
+     [
+      "a",
+      "bb",
+      "ccc"
+     ]
+    ],
+    {
+     "a": 1,
+     "bb": 2,
+     "ccc": 3
+    }
+   ],
+   [
+    [
+     [
+      "python"
+     ]
+    ],
+    {
+     "python": 6
+    }
+   ],
+   [
+    [
+     [
+      "",
+      "x"
+     ]
+    ],
+    {
+     "": 0,
+     "x": 1
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall104",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a function count_positive(nums) that takes a list of numbers and returns the count of positive numbers in the list.",
+  "func": "count_positive",
+  "ref_code": "def count_positive(nums):\n    return sum(1 for x in nums if x > 0)",
+  "tests": [
+   [
+    [
+     [
+      1,
+      -2,
+      3,
+      0,
+      5
+     ]
+    ],
+    3
+   ],
+   [
+    [
+     [
+      -1,
+      -2,
+      -3
+     ]
+    ],
+    0
+   ],
+   [
+    [
+     []
+    ],
+    0
+   ],
+   [
+    [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    0
+   ],
+   [
+    [
+     [
+      10,
+      20,
+      30
+     ]
+    ],
+    3
+   ]
+  ]
+ },
+ {
+  "id": "pysmall105",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a function get_keys_with_value(d, target) that takes a dictionary and a value, and returns a list of all keys that map to that value.",
+  "func": "get_keys_with_value",
+  "ref_code": "def get_keys_with_value(d, target):\n    return [k for k, v in d.items() if v == target]",
+  "tests": [
+   [
+    [
+     {},
+     5
+    ],
+    []
+   ],
+   [
+    [
+     {
+      "a": 1,
+      "b": 2,
+      "c": 1
+     },
+     1
+    ],
+    [
+     "a",
+     "c"
+    ]
+   ],
+   [
+    [
+     {
+      "x": 0
+     },
+     0
+    ],
+    [
+     "x"
+    ]
+   ],
+   [
+    [
+     {
+      "a": 2,
+      "b": 3
+     },
+     1
+    ],
+    []
+   ],
+   [
+    [
+     {
+      "p": "q",
+      "r": "q"
+     },
+     "q"
+    ],
+    [
+     "p",
+     "r"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall106",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a function remove_duplicates(lst) that takes a list and returns a new list with duplicate elements removed, preserving the original order.",
+  "func": "remove_duplicates",
+  "ref_code": "def remove_duplicates(lst):\n    result = []\n    for item in lst:\n        if item not in result:\n            result.append(item)\n    return result",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      2,
+      3
+     ]
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      "a",
+      "a",
+      "b"
+     ]
+    ],
+    [
+     "a",
+     "b"
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      5,
+      5,
+      5
+     ]
+    ],
+    [
+     5
+    ]
+   ],
+   [
+    [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall107",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a function sum_of_squares(n) that takes an integer n and returns the sum of squares from 1 to n (inclusive) as an integer.",
+  "func": "sum_of_squares",
+  "ref_code": "def sum_of_squares(n):\n    total = 0\n    for i in range(1, n+1):\n        total += i*i\n    return total",
+  "tests": [
+   [
+    [
+     1
+    ],
+    1
+   ],
+   [
+    [
+     2
+    ],
+    5
+   ],
+   [
+    [
+     3
+    ],
+    14
+   ],
+   [
+    [
+     0
+    ],
+    0
+   ],
+   [
+    [
+     5
+    ],
+    55
+   ]
+  ]
+ },
+ {
+  "id": "pysmall108",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a function reverse_words(s) that takes a string containing words separated by spaces and returns a string with the words in reverse order, but each word itself unchanged.",
+  "func": "reverse_words",
+  "ref_code": "def reverse_words(s):\n    words = s.split()\n    return ' '.join(words[::-1])",
+  "tests": [
+   [
+    [
+     "hello world"
+    ],
+    "world hello"
+   ],
+   [
+    [
+     "a"
+    ],
+    "a"
+   ],
+   [
+    [
+     "one two three"
+    ],
+    "three two one"
+   ],
+   [
+    [
+     "  spaced   words  "
+    ],
+    "words spaced"
+   ],
+   [
+    [
+     ""
+    ],
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "pysmall109",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию count_words(s), которая принимает строку s и возвращает количество слов в ней. Слова разделяются пробелами, знаками препинания (.,!?;:) и переводами строк. Пустая строка содержит 0 слов.",
+  "func": "count_words",
+  "ref_code": "import re\n\ndef count_words(s):\n    words = re.findall(r'[A-Za-zА-Яа-яЁё]+', s)\n    return len(words)",
+  "tests": [
+   [
+    [
+     "Hello world"
+    ],
+    2
+   ],
+   [
+    [
+     ""
+    ],
+    0
+   ],
+   [
+    [
+     "One, two! three?"
+    ],
+    3
+   ],
+   [
+    [
+     "Python is great"
+    ],
+    3
+   ],
+   [
+    [
+     "Привет, мир! Как дела?"
+    ],
+    4
+   ]
+  ]
+ },
+ {
+  "id": "pysmall110",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию word_frequency(s), которая принимает строку s и возвращает словарь, где ключи — слова (в нижнем регистре), а значения — количество их вхождений. Слова состоят из букв и разделяются пробелами и знаками препинания. Регистр не учитывается (например, 'Hello' и 'hello' — одно слово). Порядок ключей не важен.",
+  "func": "word_frequency",
+  "ref_code": "import re\n\ndef word_frequency(s):\n    words = re.findall(r'[A-Za-zА-Яа-яЁё]+', s.lower())\n    freq = {}\n    for w in words:\n        freq[w] = freq.get(w, 0) + 1\n    return freq",
+  "tests": [
+   [
+    [
+     "hello Hello HELLO"
+    ],
+    {
+     "hello": 3
+    }
+   ],
+   [
+    [
+     ""
+    ],
+    {}
+   ],
+   [
+    [
+     "a b a c b a"
+    ],
+    {
+     "a": 3,
+     "b": 2,
+     "c": 1
+    }
+   ],
+   [
+    [
+     "Python python PYTHON"
+    ],
+    {
+     "python": 3
+    }
+   ],
+   [
+    [
+     "One two one"
+    ],
+    {
+     "one": 2,
+     "two": 1
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall111",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris une fonction `filtrer_pairs_et_trier(nombres)` qui prend une liste d'entiers et retourne une liste contenant uniquement les nombres pairs, triée par ordre croissant.",
+  "func": "filtrer_pairs_et_trier",
+  "ref_code": "def filtrer_pairs_et_trier(nombres):\n    return sorted([n for n in nombres if n % 2 == 0])",
+  "tests": [
+   [
+    [
+     [
+      3,
+      1,
+      4,
+      1,
+      5,
+      9,
+      2,
+      6
+     ]
+    ],
+    [
+     2,
+     4,
+     6
+    ]
+   ],
+   [
+    [
+     [
+      7,
+      5,
+      3
+     ]
+    ],
+    []
+   ],
+   [
+    [
+     [
+      2,
+      2,
+      2
+     ]
+    ],
+    [
+     2,
+     2,
+     2
+    ]
+   ],
+   [
+    [
+     [
+      10,
+      -2,
+      8,
+      -4,
+      0
+     ]
+    ],
+    [
+     -4,
+     -2,
+     0,
+     8,
+     10
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ]
+  ]
+ },
+ {
+  "id": "pysmall112",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris une fonction `compter_occurrences(mots)` qui prend une liste de chaînes de caractères et retourne un dictionnaire où chaque clé est un mot unique et la valeur est le nombre de fois qu'il apparaît dans la liste.",
+  "func": "compter_occurrences",
+  "ref_code": "def compter_occurrences(mots):\n    d = {}\n    for m in mots:\n        d[m] = d.get(m, 0) + 1\n    return d",
+  "tests": [
+   [
+    [
+     [
+      "a",
+      "b",
+      "a",
+      "c",
+      "b",
+      "a"
+     ]
+    ],
+    {
+     "a": 3,
+     "b": 2,
+     "c": 1
+    }
+   ],
+   [
+    [
+     [
+      "x"
+     ]
+    ],
+    {
+     "x": 1
+    }
+   ],
+   [
+    [
+     []
+    ],
+    {}
+   ],
+   [
+    [
+     [
+      "pomme",
+      "poire",
+      "pomme"
+     ]
+    ],
+    {
+     "pomme": 2,
+     "poire": 1
+    }
+   ],
+   [
+    [
+     [
+      "z",
+      "z",
+      "z",
+      "z"
+     ]
+    ],
+    {
+     "z": 4
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall113",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris une fonction `inverser_mots(phrase)` qui prend une chaîne de caractères représentant une phrase (mots séparés par des espaces) et retourne une nouvelle chaîne où l'ordre des mots est inversé (le dernier mot en premier, etc.). Attention : il peut y avoir plusieurs espaces consécutifs.",
+  "func": "inverser_mots",
+  "ref_code": "def inverser_mots(phrase):\n    mots = [m for m in phrase.split(' ') if m]\n    return ' '.join(reversed(mots))",
+  "tests": [
+   [
+    [
+     "bonjour le monde"
+    ],
+    "monde le bonjour"
+   ],
+   [
+    [
+     "un deux trois"
+    ],
+    "trois deux un"
+   ],
+   [
+    [
+     "a  b   c"
+    ],
+    "c b a"
+   ],
+   [
+    [
+     "seul"
+    ],
+    "seul"
+   ],
+   [
+    [
+     "espace  double"
+    ],
+    "double espace"
+   ]
+  ]
+ },
+ {
+  "id": "pysmall114",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris une fonction `fusionner_dicts(d1, d2)` qui prend deux dictionnaires avec des clés de type chaîne et des valeurs entières. Elle doit retourner un nouveau dictionnaire qui contient toutes les clés de d1 et d2. Si une clé est présente dans les deux dictionnaires, la valeur doit être la somme des deux valeurs. Sinon, on garde la valeur existante.",
+  "func": "fusionner_dicts",
+  "ref_code": "def fusionner_dicts(d1, d2):\n    resultat = dict(d1)\n    for k, v in d2.items():\n        resultat[k] = resultat.get(k, 0) + v\n    return resultat",
+  "tests": [
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     },
+     {
+      "b": 3,
+      "c": 4
+     }
+    ],
+    {
+     "a": 1,
+     "b": 5,
+     "c": 4
+    }
+   ],
+   [
+    [
+     {},
+     {
+      "x": 5
+     }
+    ],
+    {
+     "x": 5
+    }
+   ],
+   [
+    [
+     {
+      "x": 1
+     },
+     {}
+    ],
+    {
+     "x": 1
+    }
+   ],
+   [
+    [
+     {},
+     {}
+    ],
+    {}
+   ],
+   [
+    [
+     {
+      "a": 10
+     },
+     {
+      "a": -3,
+      "b": 0
+     }
+    ],
+    {
+     "a": 7,
+     "b": 0
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall115",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris une fonction `longueurs_chaines(chaines)` qui prend une liste de chaînes de caractères et retourne une liste d'entiers contenant la longueur de chaque chaîne, mais uniquement pour les chaînes qui contiennent au moins une lettre 'e' (minuscule ou majuscule, par exemple 'e' ou 'E').",
+  "func": "longueurs_chaines",
+  "ref_code": "def longueurs_chaines(chaines):\n    return [len(c) for c in chaines if 'e' in c.lower()]",
+  "tests": [
+   [
+    [
+     [
+      "hello",
+      "world",
+      "test",
+      "eee"
+     ]
+    ],
+    [
+     5,
+     4,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      "abc",
+      "def",
+      "ghi"
+     ]
+    ],
+    [
+     3
+    ]
+   ],
+   [
+    [
+     [
+      "xyz",
+      "uvw"
+     ]
+    ],
+    []
+   ],
+   [
+    [
+     [
+      "E",
+      "e",
+      "a"
+     ]
+    ],
+    [
+     1,
+     1
+    ]
+   ],
+   [
+    [
+     [
+      "",
+      "e",
+      "longue"
+     ]
+    ],
+    [
+     1,
+     6
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall116",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris une fonction `filtrer_et_trier(nombres, borne)` qui prend une liste d'entiers `nombres` et un entier `borne`. Elle doit retourner une nouvelle liste contenant uniquement les nombres strictement supérieurs à `borne`, triés par ordre décroissant.",
+  "func": "filtrer_et_trier",
+  "ref_code": "def filtrer_et_trier(nombres, borne):\n    return sorted([n for n in nombres if n > borne], reverse=True)",
+  "tests": [
+   [
+    [
+     [
+      3,
+      1,
+      4,
+      1,
+      5,
+      9,
+      2,
+      6
+     ],
+     3
+    ],
+    [
+     9,
+     6,
+     5,
+     4
+    ]
+   ],
+   [
+    [
+     [
+      5,
+      5,
+      5
+     ],
+     5
+    ],
+    []
+   ],
+   [
+    [
+     [
+      -1,
+      0,
+      1
+     ],
+     -2
+    ],
+    [
+     1,
+     0,
+     -1
+    ]
+   ],
+   [
+    [
+     [
+      10
+     ],
+     9
+    ],
+    [
+     10
+    ]
+   ],
+   [
+    [
+     [],
+     0
+    ],
+    []
+   ]
+  ]
+ },
+ {
+  "id": "pysmall117",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris une fonction `compter_occurrences(mots, prefixe)` qui prend une liste de chaînes de caractères `mots` et une chaîne `prefixe`. Elle retourne un dictionnaire dont les clés sont les mots de la liste qui commencent par `prefixe`, et les valeurs sont le nombre de fois que chaque mot apparaît dans la liste (garder l'ordre d'apparition).",
+  "func": "compter_occurrences",
+  "ref_code": "def compter_occurrences(mots, prefixe):\n    result = {}\n    for mot in mots:\n        if mot.startswith(prefixe):\n            if mot in result:\n                result[mot] += 1\n            else:\n                result[mot] = 1\n    return result",
+  "tests": [
+   [
+    [
+     [
+      "chat",
+      "chien",
+      "cheval",
+      "chat"
+     ],
+     "ch"
+    ],
+    {
+     "chat": 2,
+     "chien": 1,
+     "cheval": 1
+    }
+   ],
+   [
+    [
+     [
+      "a",
+      "b",
+      "c"
+     ],
+     "x"
+    ],
+    {}
+   ],
+   [
+    [
+     [
+      "",
+      "abc",
+      "a"
+     ],
+     "a"
+    ],
+    {
+     "abc": 1,
+     "a": 1
+    }
+   ],
+   [
+    [
+     [
+      "chat",
+      "chat"
+     ],
+     "chat"
+    ],
+    {
+     "chat": 2
+    }
+   ],
+   [
+    [
+     [
+      "x",
+      "xy",
+      "xyz"
+     ],
+     "xy"
+    ],
+    {
+     "xy": 1,
+     "xyz": 1
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall118",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris une fonction `fusionner_dicts(d1, d2)` qui prend deux dictionnaires à clés et valeurs entières. Elle retourne un nouveau dictionnaire contenant toutes les clés des deux dictionnaires. Pour chaque clé présente dans les deux, la valeur doit être la somme des valeurs ; sinon, prendre la valeur existante.",
+  "func": "fusionner_dicts",
+  "ref_code": "def fusionner_dicts(d1, d2):\n    result = dict(d1)\n    for k, v in d2.items():\n        if k in result:\n            result[k] += v\n        else:\n            result[k] = v\n    return result",
+  "tests": [
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     },
+     {
+      "b": 3,
+      "c": 4
+     }
+    ],
+    {
+     "a": 1,
+     "b": 5,
+     "c": 4
+    }
+   ],
+   [
+    [
+     {
+      "x": 0
+     },
+     {}
+    ],
+    {
+     "x": 0
+    }
+   ],
+   [
+    [
+     {},
+     {
+      "y": 5
+     }
+    ],
+    {
+     "y": 5
+    }
+   ],
+   [
+    [
+     {
+      "a": -1
+     },
+     {
+      "a": 1
+     }
+    ],
+    {
+     "a": 0
+    }
+   ],
+   [
+    [
+     {
+      "p": 10,
+      "q": 20
+     },
+     {
+      "q": 5,
+      "r": 1
+     }
+    ],
+    {
+     "p": 10,
+     "q": 25,
+     "r": 1
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall119",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris une fonction `longueurs_moyennes(phrases)` qui prend une liste de chaînes de caractères `phrases`. Elle retourne une liste d'entiers, où chaque entier est le nombre moyen de caractères par mot dans la phrase correspondante (arrondi à l'entier le plus proche). Si une phrase est vide, mettre 0.",
+  "func": "longueurs_moyennes",
+  "ref_code": "def longueurs_moyennes(phrases):\n    result = []\n    for phrase in phrases:\n        if not phrase:\n            result.append(0)\n        else:\n            mots = phrase.split()\n            total = sum(len(mot) for mot in mots)\n            result.append(round(total / len(mots)))\n    return result",
+  "tests": [
+   [
+    [
+     [
+      "bonjour le monde",
+      "a b",
+      ""
+     ]
+    ],
+    [
+     5,
+     1,
+     0
+    ]
+   ],
+   [
+    [
+     [
+      "un",
+      "deux trois"
+     ]
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   [
+    [
+     [
+      "abc de",
+      "x y z"
+     ]
+    ],
+    [
+     2,
+     1
+    ]
+   ],
+   [
+    [
+     [
+      ""
+     ]
+    ],
+    [
+     0
+    ]
+   ],
+   [
+    [
+     [
+      "a",
+      "bb",
+      "ccc"
+     ]
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall120",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris une fonction `transposer_grille(grille)` qui prend une liste de listes d'entiers (matrice rectangulaire). Elle retourne une nouvelle liste de listes représentant la transposée de la matrice (lignes deviennent colonnes). Si la grille est vide, retourner []. Si la grille contient des lignes vides, les ignorer.",
+  "func": "transposer_grille",
+  "ref_code": "def transposer_grille(grille):\n    if not grille:\n        return []\n    lignes = [l for l in grille if l]\n    if not lignes:\n        return []\n    return [list(ligne) for ligne in zip(*lignes)]",
+  "tests": [
+   [
+    [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    ],
+    [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       1,
+       2,
+       3
+      ]
+     ]
+    ],
+    [
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ]
+     ]
+    ],
+    [
+     [
+      1,
+      2,
+      3
+     ]
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      [
+       1,
+       2
+      ],
+      [],
+      [
+       3,
+       4
+      ]
+     ]
+    ],
+    [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall121",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию reverse_words(s), которая принимает строку s и возвращает строку, где порядок слов в строке изменён на противоположный (слова разделяются одним пробелом, лишние пробелы игнорируются).",
+  "func": "reverse_words",
+  "ref_code": "def reverse_words(s):\n    words = s.split()\n    return ' '.join(words[::-1])",
+  "tests": [
+   [
+    [
+     "hello world"
+    ],
+    "world hello"
+   ],
+   [
+    [
+     "one two three"
+    ],
+    "three two one"
+   ],
+   [
+    [
+     "  a  b  "
+    ],
+    "b a"
+   ],
+   [
+    [
+     "single"
+    ],
+    "single"
+   ],
+   [
+    [
+     ""
+    ],
+    ""
+   ]
+  ]
+ },
+ {
+  "id": "pysmall122",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию find_max(numbers), которая принимает список чисел numbers и возвращает максимальное число из списка. Если список пуст, вернуть None.",
+  "func": "find_max",
+  "ref_code": "def find_max(numbers):\n    if not numbers:\n        return None\n    return max(numbers)",
+  "tests": [
+   [
+    [
+     [
+      1,
+      5,
+      3
+     ]
+    ],
+    5
+   ],
+   [
+    [
+     [
+      -1,
+      -5,
+      -2
+     ]
+    ],
+    -1
+   ],
+   [
+    [
+     []
+    ],
+    null
+   ],
+   [
+    [
+     [
+      7
+     ]
+    ],
+    7
+   ],
+   [
+    [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    0
+   ]
+  ]
+ },
+ {
+  "id": "pysmall123",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию all_positive(nums), которая принимает список целых чисел nums и возвращает True, если все числа больше 0, и False в противном случае.",
+  "func": "all_positive",
+  "ref_code": "def all_positive(nums):\n    if not nums:\n        return False\n    return all(x > 0 for x in nums)",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    true
+   ],
+   [
+    [
+     [
+      -1,
+      2
+     ]
+    ],
+    false
+   ],
+   [
+    [
+     [
+      0
+     ]
+    ],
+    false
+   ],
+   [
+    [
+     [
+      5
+     ]
+    ],
+    true
+   ],
+   [
+    [
+     []
+    ],
+    false
+   ]
+  ]
+ },
+ {
+  "id": "pysmall124",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию `get_unique_even(numbers)`, которая принимает список целых чисел `numbers` и возвращает список уникальных чётных чисел в порядке их первого появления.",
+  "func": "get_unique_even",
+  "ref_code": "def get_unique_even(numbers):\n    seen = set()\n    result = []\n    for x in numbers:\n        if x % 2 == 0 and x not in seen:\n            seen.add(x)\n            result.append(x)\n    return result",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3,
+      4,
+      2,
+      4
+     ]
+    ],
+    [
+     2,
+     4
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      2,
+      2,
+      2
+     ]
+    ],
+    [
+     2
+    ]
+   ],
+   [
+    [
+     [
+      -3,
+      0,
+      0,
+      5
+     ]
+    ],
+    [
+     0
+    ]
+   ],
+   [
+    [
+     [
+      10,
+      20,
+      10,
+      20,
+      30
+     ]
+    ],
+    [
+     10,
+     20,
+     30
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall125",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию `merge_dicts(d1, d2)`, которая принимает два словаря `d1` и `d2` и возвращает новый словарь, содержащий все ключи из обоих. Если ключ есть в обоих, значение берётся из `d2`.",
+  "func": "merge_dicts",
+  "ref_code": "def merge_dicts(d1, d2):\n    result = dict(d1)\n    result.update(d2)\n    return result",
+  "tests": [
+   [
+    [
+     {
+      "a": 1
+     },
+     {
+      "b": 2
+     }
+    ],
+    {
+     "a": 1,
+     "b": 2
+    }
+   ],
+   [
+    [
+     {
+      "a": 1
+     },
+     {
+      "a": 3
+     }
+    ],
+    {
+     "a": 3
+    }
+   ],
+   [
+    [
+     {},
+     {}
+    ],
+    {}
+   ],
+   [
+    [
+     {
+      "x": 10,
+      "y": 20
+     },
+     {
+      "y": 30,
+      "z": 40
+     }
+    ],
+    {
+     "x": 10,
+     "y": 30,
+     "z": 40
+    }
+   ],
+   [
+    [
+     {
+      "a": 1
+     },
+     {
+      "a": 2,
+      "b": 3
+     }
+    ],
+    {
+     "a": 2,
+     "b": 3
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall126",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию `sum_non_negative(numbers)`, которая принимает список чисел `numbers` и возвращает сумму всех неотрицательных элементов (>= 0).",
+  "func": "sum_non_negative",
+  "ref_code": "def sum_non_negative(numbers):\n    return sum(x for x in numbers if x >= 0)",
+  "tests": [
+   [
+    [
+     [
+      1,
+      -2,
+      3,
+      -4
+     ]
+    ],
+    4
+   ],
+   [
+    [
+     []
+    ],
+    0
+   ],
+   [
+    [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    0
+   ],
+   [
+    [
+     [
+      -1,
+      -2
+     ]
+    ],
+    0
+   ],
+   [
+    [
+     [
+      5,
+      5,
+      5
+     ]
+    ],
+    15
+   ]
+  ]
+ },
+ {
+  "id": "pysmall127",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию `first_longer_than(lst, n)`, которая принимает список строк `lst` и целое число `n` и возвращает первый элемент списка, длина которого больше `n`. Если такого нет, вернуть `None`.",
+  "func": "first_longer_than",
+  "ref_code": "def first_longer_than(lst, n):\n    for s in lst:\n        if len(s) > n:\n            return s\n    return None",
+  "tests": [
+   [
+    [
+     [
+      "cat",
+      "dog",
+      "elephant"
+     ],
+     5
+    ],
+    "elephant"
+   ],
+   [
+    [
+     [
+      "a",
+      "bb",
+      "ccc"
+     ],
+     2
+    ],
+    "ccc"
+   ],
+   [
+    [
+     [
+      "short"
+     ],
+     10
+    ],
+    null
+   ],
+   [
+    [
+     [],
+     0
+    ],
+    null
+   ],
+   [
+    [
+     [
+      "hello",
+      "world"
+     ],
+     4
+    ],
+    "hello"
+   ]
+  ]
+ },
+ {
+  "id": "pysmall128",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию sum_of_digits(n), которая принимает целое число n и возвращает сумму его цифр. Например, для n = 123 функция должна вернуть 6.",
+  "func": "sum_of_digits",
+  "ref_code": "def sum_of_digits(n):\n    n = abs(n)\n    total = 0\n    while n > 0:\n        total += n % 10\n        n //= 10\n    return total",
+  "tests": [
+   [
+    [
+     123
+    ],
+    6
+   ],
+   [
+    [
+     0
+    ],
+    0
+   ],
+   [
+    [
+     -456
+    ],
+    15
+   ],
+   [
+    [
+     100000
+    ],
+    1
+   ],
+   [
+    [
+     999
+    ],
+    27
+   ]
+  ]
+ },
+ {
+  "id": "pysmall129",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию count_vowels(s), которая принимает строку s и возвращает количество гласных букв (a, e, i, o, u) в ней без учёта регистра. Например, для s = 'Hello World' функция должна вернуть 3.",
+  "func": "count_vowels",
+  "ref_code": "def count_vowels(s):\n    vowels = set('aeiouAEIOU')\n    return sum(1 for ch in s if ch in vowels)",
+  "tests": [
+   [
+    [
+     "Hello World"
+    ],
+    3
+   ],
+   [
+    [
+     "Python"
+    ],
+    1
+   ],
+   [
+    [
+     "AEIOUaeiou"
+    ],
+    10
+   ],
+   [
+    [
+     ""
+    ],
+    0
+   ],
+   [
+    [
+     "Rhythm"
+    ],
+    0
+   ]
+  ]
+ },
+ {
+  "id": "pysmall130",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию transpose_matrix(matrix), которая принимает матрицу (список списков чисел) и возвращает транспонированную матрицу. Например, для matrix = [[1, 2, 3], [4, 5, 6]] функция должна вернуть [[1, 4], [2, 5], [3, 6]].",
+  "func": "transpose_matrix",
+  "ref_code": "def transpose_matrix(matrix):\n    if not matrix:\n        return []\n    rows = len(matrix)\n    cols = len(matrix[0])\n    return [[matrix[i][j] for i in range(rows)] for j in range(cols)]",
+  "tests": [
+   [
+    [
+     [
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       4,
+       5,
+       6
+      ]
+     ]
+    ],
+    [
+     [
+      1,
+      4
+     ],
+     [
+      2,
+      5
+     ],
+     [
+      3,
+      6
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    ],
+    [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       1
+      ]
+     ]
+    ],
+    [
+     [
+      1
+     ]
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       5,
+       6
+      ]
+     ]
+    ],
+    [
+     [
+      1,
+      3,
+      5
+     ],
+     [
+      2,
+      4,
+      6
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall131",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напишите функцию merge_dicts(d1, d2), которая принимает два словаря и возвращает новый словарь, содержащий все ключи из обоих словарей. Если ключ есть в обоих, значение берётся из d2. Например, для d1 = {'a': 1, 'b': 2} и d2 = {'b': 3, 'c': 4} функция должна вернуть {'a': 1, 'b': 3, 'c': 4}.",
+  "func": "merge_dicts",
+  "ref_code": "def merge_dicts(d1, d2):\n    result = d1.copy()\n    result.update(d2)\n    return result",
+  "tests": [
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     },
+     {
+      "b": 3,
+      "c": 4
+     }
+    ],
+    {
+     "a": 1,
+     "b": 3,
+     "c": 4
+    }
+   ],
+   [
+    [
+     {},
+     {
+      "x": 10
+     }
+    ],
+    {
+     "x": 10
+    }
+   ],
+   [
+    [
+     {
+      "a": 1
+     },
+     {}
+    ],
+    {
+     "a": 1
+    }
+   ],
+   [
+    [
+     {
+      "a": 1
+     },
+     {
+      "a": 2,
+      "b": 3
+     }
+    ],
+    {
+     "a": 2,
+     "b": 3
+    }
+   ],
+   [
+    [
+     {
+      "x": 0
+     },
+     {
+      "y": 0
+     }
+    ],
+    {
+     "x": 0,
+     "y": 0
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall132",
+  "bench": "pysmall",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напишите функцию filter_positive(lst), которая принимает список целых чисел и возвращает новый список, содержащий только положительные числа (больше нуля) в том же порядке. Например, для lst = [1, -2, 3, 0, -1] функция должна вернуть [1, 3].",
+  "func": "filter_positive",
+  "ref_code": "def filter_positive(lst):\n    return [x for x in lst if x > 0]",
+  "tests": [
+   [
+    [
+     [
+      1,
+      -2,
+      3,
+      0,
+      -1
+     ]
+    ],
+    [
+     1,
+     3
+    ]
+   ],
+   [
+    [
+     [
+      -5,
+      -4,
+      -3
+     ]
+    ],
+    []
+   ],
+   [
+    [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    []
+   ],
+   [
+    [
+     [
+      2,
+      4,
+      6
+     ]
+    ],
+    [
+     2,
+     4,
+     6
+    ]
+   ],
+   [
+    [
+     [
+      7,
+      -7,
+      8,
+      -8,
+      9
+     ]
+    ],
+    [
+     7,
+     8,
+     9
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall133",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a function count_evens(numbers) that takes a list of integers and returns the count of even numbers in the list.",
+  "func": "count_evens",
+  "ref_code": "def count_evens(numbers):\n    return sum(1 for x in numbers if x % 2 == 0)",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    ],
+    2
+   ],
+   [
+    [
+     [
+      2,
+      4,
+      6
+     ]
+    ],
+    3
+   ],
+   [
+    [
+     []
+    ],
+    0
+   ],
+   [
+    [
+     [
+      1,
+      3,
+      5
+     ]
+    ],
+    0
+   ],
+   [
+    [
+     [
+      0,
+      -2,
+      3,
+      8
+     ]
+    ],
+    3
+   ]
+  ]
+ },
+ {
+  "id": "pysmall134",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a function transpose(matrix) that takes a matrix as a list of lists (all rows same length) and returns the transposed matrix (list of lists).",
+  "func": "transpose",
+  "ref_code": "def transpose(matrix):\n    if not matrix:\n        return []\n    return [list(row) for row in zip(*matrix)]",
+  "tests": [
+   [
+    [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    ],
+    [
+     [
+      1,
+      3
+     ],
+     [
+      2,
+      4
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       1,
+       2,
+       3
+      ]
+     ]
+    ],
+    [
+     [
+      1
+     ],
+     [
+      2
+     ],
+     [
+      3
+     ]
+    ]
+   ],
+   [
+    [
+     [
+      [
+       1
+      ],
+      [
+       2
+      ],
+      [
+       3
+      ]
+     ]
+    ],
+    [
+     [
+      1,
+      2,
+      3
+     ]
+    ]
+   ],
+   [
+    [
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      [
+       5
+      ]
+     ]
+    ],
+    [
+     [
+      5
+     ]
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall135",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a function merge_dicts(d1, d2) that takes two dictionaries with string keys and integer values, and returns a new dictionary combining both. If a key appears in both, the value should be the sum of the two values.",
+  "func": "merge_dicts",
+  "ref_code": "def merge_dicts(d1, d2):\n    result = d1.copy()\n    for k, v in d2.items():\n        result[k] = result.get(k, 0) + v\n    return result",
+  "tests": [
+   [
+    [
+     {
+      "a": 1
+     },
+     {
+      "b": 2
+     }
+    ],
+    {
+     "a": 1,
+     "b": 2
+    }
+   ],
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     },
+     {
+      "b": 3,
+      "c": 4
+     }
+    ],
+    {
+     "a": 1,
+     "b": 5,
+     "c": 4
+    }
+   ],
+   [
+    [
+     {},
+     {}
+    ],
+    {}
+   ],
+   [
+    [
+     {
+      "x": 10
+     },
+     {
+      "x": 5
+     }
+    ],
+    {
+     "x": 15
+    }
+   ],
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     },
+     {}
+    ],
+    {
+     "a": 1,
+     "b": 2
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall136",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a function longest_word(words) that takes a list of strings and returns the longest string. If there are multiple with the same max length, return the first one. If the list is empty, return an empty string.",
+  "func": "longest_word",
+  "ref_code": "def longest_word(words):\n    if not words:\n        return \"\"\n    longest = words[0]\n    for w in words[1:]:\n        if len(w) > len(longest):\n            longest = w\n    return longest",
+  "tests": [
+   [
+    [
+     [
+      "apple",
+      "banana",
+      "cherry"
+     ]
+    ],
+    "banana"
+   ],
+   [
+    [
+     [
+      "cat",
+      "dog",
+      "elephant"
+     ]
+    ],
+    "elephant"
+   ],
+   [
+    [
+     [
+      "a",
+      "bb",
+      "ccc",
+      "bb"
+     ]
+    ],
+    "ccc"
+   ],
+   [
+    [
+     []
+    ],
+    ""
+   ],
+   [
+    [
+     [
+      "same",
+      "size",
+      "word"
+     ]
+    ],
+    "same"
+   ]
+  ]
+ },
+ {
+  "id": "pysmall137",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a function sum_diagonal(matrix) that takes a square matrix (list of lists) and returns the sum of the elements on the main diagonal (top-left to bottom-right). Assume the matrix is non-empty and square.",
+  "func": "sum_diagonal",
+  "ref_code": "def sum_diagonal(matrix):\n    total = 0\n    for i in range(len(matrix)):\n        total += matrix[i][i]\n    return total",
+  "tests": [
+   [
+    [
+     [
+      [
+       1,
+       2
+      ],
+      [
+       3,
+       4
+      ]
+     ]
+    ],
+    5
+   ],
+   [
+    [
+     [
+      [
+       5
+      ]
+     ]
+    ],
+    5
+   ],
+   [
+    [
+     [
+      [
+       1,
+       0,
+       0
+      ],
+      [
+       0,
+       2,
+       0
+      ],
+      [
+       0,
+       0,
+       3
+      ]
+     ]
+    ],
+    6
+   ],
+   [
+    [
+     [
+      [
+       2,
+       1
+      ],
+      [
+       1,
+       2
+      ]
+     ]
+    ],
+    4
+   ],
+   [
+    [
+     [
+      [
+       1,
+       2,
+       3
+      ],
+      [
+       4,
+       5,
+       6
+      ],
+      [
+       7,
+       8,
+       9
+      ]
+     ]
+    ],
+    15
+   ]
+  ]
+ },
+ {
+  "id": "pysmall138",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a function count_vowels(s) that takes a string s and returns the number of vowels (a, e, i, o, u) in it, case-insensitively.",
+  "func": "count_vowels",
+  "ref_code": "def count_vowels(s):\n    return sum(1 for c in s.lower() if c in 'aeiou')",
+  "tests": [
+   [
+    [
+     "hello"
+    ],
+    2
+   ],
+   [
+    [
+     "AEIOU"
+    ],
+    5
+   ],
+   [
+    [
+     "xyz"
+    ],
+    0
+   ],
+   [
+    [
+     "Python Programming"
+    ],
+    4
+   ],
+   [
+    [
+     ""
+    ],
+    0
+   ]
+  ]
+ },
+ {
+  "id": "pysmall139",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a function max_consecutive_ones(nums) that takes a list of integers (0s and 1s) and returns the maximum number of consecutive 1s in the list.",
+  "func": "max_consecutive_ones",
+  "ref_code": "def max_consecutive_ones(nums):\n    max_count = 0\n    current = 0\n    for num in nums:\n        if num == 1:\n            current += 1\n            max_count = max(max_count, current)\n        else:\n            current = 0\n    return max_count",
+  "tests": [
+   [
+    [
+     [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+     ]
+    ],
+    3
+   ],
+   [
+    [
+     [
+      0,
+      0,
+      0
+     ]
+    ],
+    0
+   ],
+   [
+    [
+     [
+      1,
+      1,
+      1,
+      1
+     ]
+    ],
+    4
+   ],
+   [
+    [
+     [
+      1,
+      0,
+      1,
+      0,
+      1
+     ]
+    ],
+    1
+   ],
+   [
+    [
+     []
+    ],
+    0
+   ]
+  ]
+ },
+ {
+  "id": "pysmall140",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a function days_in_month(month, year) that takes an integer month (1-12) and an integer year, and returns the number of days in that month. Assume leap years: divisible by 4, but not by 100 unless also by 400.",
+  "func": "days_in_month",
+  "ref_code": "def days_in_month(month, year):\n    if month in {1,3,5,7,8,10,12}:\n        return 31\n    elif month in {4,6,9,11}:\n        return 30\n    elif month == 2:\n        if (year % 4 == 0 and year % 100 != 0) or (year % 400 == 0):\n            return 29\n        else:\n            return 28\n    return 0",
+  "tests": [
+   [
+    [
+     2,
+     2020
+    ],
+    29
+   ],
+   [
+    [
+     2,
+     1900
+    ],
+    28
+   ],
+   [
+    [
+     2,
+     2000
+    ],
+    29
+   ],
+   [
+    [
+     4,
+     2023
+    ],
+    30
+   ],
+   [
+    [
+     12,
+     2024
+    ],
+    31
+   ]
+  ]
+ },
+ {
+  "id": "pysmall141",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a function word_frequency(words) that takes a list of strings and returns a dictionary where keys are unique words (case-sensitive) and values are their counts in the list.",
+  "func": "word_frequency",
+  "ref_code": "def word_frequency(words):\n    freq = {}\n    for word in words:\n        freq[word] = freq.get(word, 0) + 1\n    return freq",
+  "tests": [
+   [
+    [
+     [
+      "a",
+      "b",
+      "a"
+     ]
+    ],
+    {
+     "a": 2,
+     "b": 1
+    }
+   ],
+   [
+    [
+     [
+      "x",
+      "y",
+      "z"
+     ]
+    ],
+    {
+     "x": 1,
+     "y": 1,
+     "z": 1
+    }
+   ],
+   [
+    [
+     []
+    ],
+    {}
+   ],
+   [
+    [
+     [
+      "cat",
+      "dog",
+      "cat",
+      "bird"
+     ]
+    ],
+    {
+     "cat": 2,
+     "dog": 1,
+     "bird": 1
+    }
+   ],
+   [
+    [
+     [
+      "A",
+      "a",
+      "A"
+     ]
+    ],
+    {
+     "A": 2,
+     "a": 1
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall142",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a function is_palindrome_number(n) that takes a non-negative integer n and returns True if it reads the same forwards and backwards (as a number), False otherwise.",
+  "func": "is_palindrome_number",
+  "ref_code": "def is_palindrome_number(n):\n    s = str(n)\n    return s == s[::-1]",
+  "tests": [
+   [
+    [
+     121
+    ],
+    true
+   ],
+   [
+    [
+     12321
+    ],
+    true
+   ],
+   [
+    [
+     123
+    ],
+    false
+   ],
+   [
+    [
+     0
+    ],
+    true
+   ],
+   [
+    [
+     1001
+    ],
+    true
+   ]
+  ]
+ },
+ {
+  "id": "pysmall143",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écrire une fonction `brackets_equilibres(expression)` qui prend une chaîne contenant des parenthèses `()`, crochets `[]` et accolades `{}` et retourne `True` si toutes les paires sont correctement imbriquées et équilibrées, sinon `False`.",
+  "func": "brackets_equilibres",
+  "ref_code": "def brackets_equilibres(expression):\n    stack = []\n    matching = {')': '(', ']': '[', '}': '{'}\n    for char in expression:\n        if char in '([{':\n            stack.append(char)\n        elif char in ')]}':\n            if not stack or stack.pop() != matching[char]:\n                return False\n    return len(stack) == 0",
+  "tests": [
+   [
+    [
+     "(a+b)"
+    ],
+    true
+   ],
+   [
+    [
+     "{[()]}"
+    ],
+    true
+   ],
+   [
+    [
+     "([)]"
+    ],
+    false
+   ],
+   [
+    [
+     "((()))"
+    ],
+    true
+   ],
+   [
+    [
+     "())("
+    ],
+    false
+   ]
+  ]
+ },
+ {
+  "id": "pysmall144",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écrire une fonction `inverser_dictionnaire(d)` qui prend un dictionnaire (clés et valeurs uniques) et retourne un nouveau dictionnaire où les clés et valeurs sont échangées. Les valeurs doivent être converties en chaînes de caractères pour être utilisées comme clés.",
+  "func": "inverser_dictionnaire",
+  "ref_code": "def inverser_dictionnaire(d):\n    return {str(v): k for k, v in d.items()}",
+  "tests": [
+   [
+    [
+     {
+      "a": 1,
+      "b": 2
+     }
+    ],
+    {
+     "1": "a",
+     "2": "b"
+    }
+   ],
+   [
+    [
+     {
+      "x": "hello"
+     }
+    ],
+    {
+     "hello": "x"
+    }
+   ],
+   [
+    [
+     {}
+    ],
+    {}
+   ],
+   [
+    [
+     {
+      "a": true
+     }
+    ],
+    {
+     "True": "a"
+    }
+   ],
+   [
+    [
+     {
+      "a": "z",
+      "b": "y"
+     }
+    ],
+    {
+     "z": "a",
+     "y": "b"
+    }
+   ]
+  ]
+ },
+ {
+  "id": "pysmall145",
+  "bench": "pysmall",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écrire une fonction `fusionner_listes(liste1, liste2)` qui prend deux listes d'entiers et retourne une nouvelle liste contenant tous les éléments des deux listes, triée en ordre croissant, sans doublons.",
+  "func": "fusionner_listes",
+  "ref_code": "def fusionner_listes(liste1, liste2):\n    combined = set(liste1 + liste2)\n    return sorted(combined)",
+  "tests": [
+   [
+    [
+     [
+      1,
+      2
+     ],
+     [
+      3,
+      4
+     ]
+    ],
+    [
+     1,
+     2,
+     3,
+     4
+    ]
+   ],
+   [
+    [
+     [
+      3,
+      1
+     ],
+     [
+      2,
+      3
+     ]
+    ],
+    [
+     1,
+     2,
+     3
+    ]
+   ],
+   [
+    [
+     [],
+     []
+    ],
+    []
+   ],
+   [
+    [
+     [
+      5,
+      5
+     ],
+     [
+      5
+     ]
+    ],
+    [
+     5
+    ]
+   ],
+   [
+    [
+     [
+      -1,
+      0
+     ],
+     [
+      1,
+      -2
+     ]
+    ],
+    [
+     -2,
+     -1,
+     0,
+     1
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "pysmall146",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a function count_primes_in_range(a, b) that takes two integers a and b (a <= b) and returns the number of prime numbers in the closed interval [a, b].",
+  "func": "count_primes_in_range",
+  "ref_code": "def count_primes_in_range(a, b):\n    def is_prime(n):\n        if n < 2:\n            return False\n        for i in range(2, int(n**0.5) + 1):\n            if n % i == 0:\n                return False\n        return True\n    return sum(1 for n in range(a, b+1) if is_prime(n))",
+  "tests": [
+   [
+    [
+     1,
+     10
+    ],
+    4
+   ],
+   [
+    [
+     11,
+     11
+    ],
+    1
+   ],
+   [
+    [
+     2,
+     2
+    ],
+    1
+   ],
+   [
+    [
+     1,
+     1
+    ],
+    0
+   ],
+   [
+    [
+     20,
+     30
+    ],
+    2
+   ]
+  ]
+ },
+ {
+  "id": "pysmall147",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a function sum_of_digits(n) that takes a non-negative integer n and returns the sum of its decimal digits.",
+  "func": "sum_of_digits",
+  "ref_code": "def sum_of_digits(n):\n    return sum(int(d) for d in str(n))",
+  "tests": [
+   [
+    [
+     123
+    ],
+    6
+   ],
+   [
+    [
+     0
+    ],
+    0
+   ],
+   [
+    [
+     999
+    ],
+    27
+   ],
+   [
+    [
+     1001
+    ],
+    2
+   ],
+   [
+    [
+     7
+    ],
+    7
+   ]
+  ]
+ },
+ {
+  "id": "pysmall148",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a function gcd_of_list(nums) that takes a list of positive integers nums and returns the greatest common divisor (GCD) of all numbers in the list. Use the Euclidean algorithm.",
+  "func": "gcd_of_list",
+  "ref_code": "def gcd_of_list(nums):\n    import math\n    result = nums[0]\n    for n in nums[1:]:\n        result = math.gcd(result, n)\n    return result",
+  "tests": [
+   [
+    [
+     [
+      12,
+      18,
+      24
+     ]
+    ],
+    6
+   ],
+   [
+    [
+     [
+      7,
+      7,
+      7
+     ]
+    ],
+    7
+   ],
+   [
+    [
+     [
+      100,
+      50,
+      25
+     ]
+    ],
+    25
+   ],
+   [
+    [
+     [
+      13,
+      17,
+      19
+     ]
+    ],
+    1
+   ],
+   [
+    [
+     [
+      1,
+      2,
+      3
+     ]
+    ],
+    1
+   ]
+  ]
+ },
+ {
+  "id": "pysmall149",
+  "bench": "pysmall",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a function count_occurrences(words) that takes a list of strings words and returns a dictionary where keys are the unique strings and values are the number of times each string appears in the list.",
+  "func": "count_occurrences",
+  "ref_code": "def count_occurrences(words):\n    result = {}\n    for w in words:\n        result[w] = result.get(w, 0) + 1\n    return result",
+  "tests": [
+   [
+    [
+     [
+      "a",
+      "b",
+      "a"
+     ]
+    ],
+    {
+     "a": 2,
+     "b": 1
+    }
+   ],
+   [
+    [
+     [
+      "x"
+     ]
+    ],
+    {
+     "x": 1
+    }
+   ],
+   [
+    [
+     []
+    ],
+    {}
+   ],
+   [
+    [
+     [
+      "hi",
+      "hi",
+      "hi"
+     ]
+    ],
+    {
+     "hi": 3
+    }
+   ],
+   [
+    [
+     [
+      "one",
+      "two",
+      "one",
+      "two",
+      "one"
+     ]
+    ],
+    {
+     "one": 3,
+     "two": 2
+    }
+   ]
+  ]
+ }
+]

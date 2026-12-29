@@ -1,0 +1,3602 @@
+[
+ {
+  "id": "knowledge0",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the name of the closest star to Earth?",
+  "ref": "The Sun is the closest star to Earth, at about 150 million kilometers away.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge1",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Who was the first person to walk on the Moon?",
+  "ref": "Neil Armstrong was the first person to walk on the Moon, on July 20, 1969, during the Apollo 11 mission.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge2",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Why do planets stay in orbit around the Sun?",
+  "ref": "Planets stay in orbit because the Sun's gravity pulls them inward, while their forward motion balances that pull, creating a stable curved path.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge3",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "When does a solar eclipse occur?",
+  "ref": "A solar eclipse occurs when the Moon passes directly between Earth and the Sun, blocking part or all of the Sun's light.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge4",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "How does a telescope help astronomers see distant objects?",
+  "ref": "A telescope collects and focuses more light than the naked eye, making faint and distant objects appear brighter and larger.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge5",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the largest planet in our solar system?",
+  "ref": "Jupiter is the largest planet in our solar system, with a diameter more than 11 times Earth's.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge6",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Why does the Moon appear to change shape over a month?",
+  "ref": "The Moon appears to change shape because we see different amounts of its sunlit half as it orbits Earth.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge7",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "What causes the seasons on Earth?",
+  "ref": "Seasons are caused by Earth's tilt on its axis (about 23.5 degrees), which changes the angle and duration of sunlight reaching each hemisphere during the year.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge8",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Who proposed the heliocentric model, placing the Sun at the center?",
+  "ref": "Nicolaus Copernicus proposed the heliocentric model in the 16th century, though earlier Greek astronomers like Aristarchus had suggested it.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge9",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "How does a black hole form?",
+  "ref": "A black hole forms when a massive star runs out of fuel and its core collapses under gravity, creating an object with gravity so strong that not even light can escape.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge10",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что измеряет динамометр?",
+  "ref": "Динамометр измеряет силу.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge11",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто сформулировал закон всемирного тяготения?",
+  "ref": "Исаак Ньютон сформулировал закон всемирного тяготения.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge12",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Когда тело плавает в жидкости, если его плотность равна плотности жидкости?",
+  "ref": "Тело плавает (находится в равновесии) внутри жидкости, если его средняя плотность равна плотности жидкости.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge13",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Почему зимой при резком торможении автомобиля его колёса могут заблокироваться, и он скользит?",
+  "ref": "Из-за уменьшения силы трения между шинами и обледенелой дорогой.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge14",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называется явление сохранения скорости тела при отсутствии внешних воздействий?",
+  "ref": "Инерция.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge15",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что такое амплитуда колебаний маятника?",
+  "ref": "Амплитуда — это максимальное отклонение тела от положения равновесия.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge16",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто открыл явление электромагнитной индукции?",
+  "ref": "Майкл Фарадей открыл явление электромагнитной индукции.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge17",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Когда происходит полное внутреннее отражение света?",
+  "ref": "Полное внутреннее отражение происходит при переходе света из более плотной среды в менее плотную, когда угол падения превышает предельный угол.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge18",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Почему в вакууме звук не распространяется?",
+  "ref": "Звук — это механическая волна, которой нужна упругая среда (вещество), а в вакууме вещества нет.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge19",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как изменится период математического маятника, если увеличить длину нити в 4 раза?",
+  "ref": "Период увеличится в 2 раза, так как период пропорционален квадратному корню из длины нити.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge20",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the process by which plants make their own food using sunlight?",
+  "ref": "Photosynthesis is the process where plants use sunlight, water, and carbon dioxide to produce glucose and oxygen.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge21",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Who is known as the father of modern genetics for his pea plant experiments?",
+  "ref": "Gregor Mendel is known as the father of modern genetics for his experiments with pea plants in the 19th century.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge22",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "When do cells undergo mitosis?",
+  "ref": "Cells undergo mitosis during growth, repair, or replacement of damaged or old cells in multicellular organisms.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge23",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Why do red blood cells lack a nucleus?",
+  "ref": "Red blood cells lack a nucleus to maximize space for hemoglobin, allowing more oxygen to be carried per cell.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge24",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "How does a vaccine help protect against a disease?",
+  "ref": "A vaccine introduces a harmless part of a pathogen, triggering the immune system to produce memory cells that fight the real pathogen later.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge25",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the main function of the mitochondria in a cell?",
+  "ref": "The mitochondria produce energy in the form of ATP through cellular respiration, powering the cell's activities.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge26",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Who proposed the theory of natural selection?",
+  "ref": "Charles Darwin proposed the theory of natural selection in his 1859 book 'On the Origin of Species'.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge27",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "When does DNA replication occur in the cell cycle?",
+  "ref": "DNA replication occurs during the S (synthesis) phase of interphase, before cell division.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge28",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Why do leaves appear green?",
+  "ref": "Leaves appear green because chlorophyll, the pigment used in photosynthesis, reflects green light and absorbs red and blue light.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge29",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "How do enzymes speed up chemical reactions in the body?",
+  "ref": "Enzymes lower the activation energy of a reaction by binding to substrates at their active site, making reactions occur faster.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge30",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel est le symbole chimique de l'eau ?",
+  "ref": "Le symbole chimique de l'eau est H2O, car elle est composée de deux atomes d'hydrogène et un atome d'oxygène.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge31",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Qui a découvert la radioactivité en 1896 ?",
+  "ref": "Henri Becquerel a découvert la radioactivité en 1896, en observant que des sels d'uranium impressionnaient des plaques photographiques.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge32",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quand l'oxygène a-t-il été isolé pour la première fois ?",
+  "ref": "L'oxygène a été isolé pour la première fois par Joseph Priestley en 1774, même si Carl Wilhelm Scheele l'avait aussi préparé indépendamment.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge33",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Pourquoi le fer rouille-t-il ?",
+  "ref": "Le fer rouille car il réagit avec l'oxygène et l'eau de l'air pour former de l'oxyde de fer hydraté, un processus appelé corrosion.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge34",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Comment appelle-t-on la transformation d'un gaz en liquide ?",
+  "ref": "La transformation d'un gaz en liquide s'appelle la condensation, qui se produit lorsque le gaz refroidit et perd de l'énergie.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge35",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel est le nom de la particule chargée négativement dans un atome ?",
+  "ref": "Cette particule est l'électron, qui orbite autour du noyau de l'atome et possède une charge électrique négative.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge36",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quelle est la formule chimique du dioxyde de carbone ?",
+  "ref": "La formule chimique du dioxyde de carbone est CO2, car il contient un atome de carbone et deux atomes d'oxygène.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge37",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Qui a proposé le premier modèle atomique moderne avec un noyau central ?",
+  "ref": "Ernest Rutherford a proposé en 1911 un modèle où l'atome possède un noyau central chargé positivement, autour duquel tournent les électrons.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge38",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quand les protons ont-ils été découverts ?",
+  "ref": "Les protons ont été découverts par Ernest Rutherford en 1919, lors d'expériences de bombardement de l'azote avec des particules alpha.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge39",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Comment mesure-t-on le pH d'une solution ?",
+  "ref": "On mesure le pH d'une solution avec du papier indicateur de pH ou un pH-mètre, qui indique son acidité ou sa basicité sur une échelle de 0 à 14.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge40",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что является основной функцией красных кровяных клеток?",
+  "ref": "Красные кровяные клетки (эритроциты) переносят кислород от лёгких ко всем тканям организма.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge41",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто открыл вакцину против оспы?",
+  "ref": "Эдвард Дженнер в 1796 году разработал первую вакцину против оспы, используя коровью оспу.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge42",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Когда у человека наиболее интенсивно растёт скелет?",
+  "ref": "Скелет наиболее интенсивно растёт в подростковом возрасте (примерно с 10 до 15 лет), когда происходит скачок роста.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge43",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Почему нельзя долго смотреть на яркое солнце без защиты?",
+  "ref": "Яркий ультрафиолетовый свет может повредить сетчатку глаза, вызывая ожог и снижение зрения.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge44",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называется процесс расщепления пищи на простые вещества в организме?",
+  "ref": "Этот процесс называется пищеварением, он начинается в ротовой полости и продолжается в желудке и кишечнике.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge45",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что измеряет тонометр?",
+  "ref": "Тонометр измеряет артериальное давление, то есть силу давления крови на стенки сосудов.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge46",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто является главным органом, очищающим кровь от токсинов?",
+  "ref": "Печень выполняет главную функцию обезвреживания токсинов, фильтруя кровь и преобразуя вредные вещества.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge47",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Когда лучше всего проводить профилактическую прививку от гриппа?",
+  "ref": "Прививку от гриппа лучше делать осенью (октябрь-ноябрь), до начала сезона эпидемии.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge48",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Почему при высокой температуре тела нужно пить больше воды?",
+  "ref": "При лихорадке организм теряет больше жидкости через потоотделение, поэтому вода необходима для поддержания водного баланса.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge49",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как называется способность организма поддерживать постоянную температуру тела?",
+  "ref": "Эта способность называется терморегуляцией, она обеспечивается работой гипоталамуса и потоотделением.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge50",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Qui a inventé l’ampoule électrique à incandescence pratique et commercialisable en 1879 ?",
+  "ref": "Thomas Edison a inventé l’ampoule électrique à incandescence pratique, brevetée en 1879.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge51",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel est le nom du premier satellite artificiel lancé par l’URSS en 1957 ?",
+  "ref": "Spoutnik 1 (ou simplement Spoutnik) a été le premier satellite artificiel, lancé le 4 octobre 1957.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge52",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Pourquoi le téléphone a-t-il été inventé par Alexander Graham Bell ?",
+  "ref": "Bell cherchait à transmettre la voix humaine par courant électrique pour améliorer la communication à distance.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge53",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quand a été construit le premier ordinateur électronique programmable, l’ENIAC ?",
+  "ref": "L’ENIAC a été construit entre 1943 et 1945, et mis en service en 1946.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge54",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Comment fonctionne une machine à vapeur de James Watt ?",
+  "ref": "Elle utilise la pression de la vapeur d’eau chauffée pour pousser un piston, transformant la chaleur en mouvement mécanique.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge55",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Qui a créé le premier moteur à essence à quatre temps, utilisé dans les automobiles ?",
+  "ref": "Nikolaus Otto a inventé le moteur à quatre temps en 1876.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge56",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quelle invention de Gutenberg, vers 1440, a permis la diffusion des livres en Europe ?",
+  "ref": "L’imprimerie à caractères métalliques mobiles a été inventée par Johannes Gutenberg.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge57",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel est le nom de la première machine à écrire pratique, brevetée en 1868 ?",
+  "ref": "La machine à écrire de Christopher Latham Sholes, brevetée en 1868, est considérée comme la première pratique.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge58",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Pourquoi le radar a-t-il été développé pendant la Seconde Guerre mondiale ?",
+  "ref": "Le radar a été développé pour détecter les avions et les navires ennemis à distance, améliorant la défense militaire.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge59",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Qui a inventé le premier avion motorisé et contrôlé en 1903 ?",
+  "ref": "Les frères Orville et Wilbur Wright ont fait voler leur premier avion motorisé le 17 décembre 1903.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge60",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel est le gaz que les plantes absorbent pendant la photosynthèse ?",
+  "ref": "Le dioxyde de carbone (CO₂).",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge61",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Qui a proposé le modèle atomique avec un noyau central et des électrons qui tournent autour ?",
+  "ref": "Ernest Rutherford (en 1911).",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge62",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quand l'eau passe-t-elle de l'état liquide à l'état gazeux ?",
+  "ref": "Elle s'évapore (ou bout) lorsque sa température atteint 100 °C à pression atmosphérique normale.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge63",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Comment appelle-t-on une substance qui accélère une réaction chimique sans être consommée ?",
+  "ref": "Un catalyseur.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge64",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel est le symbole chimique de l'or ?",
+  "ref": "Au (du latin 'aurum').",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge65",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quelle est la formule chimique de l'eau ?",
+  "ref": "H₂O (deux atomes d'hydrogène et un atome d'oxygène).",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge66",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quelle particule subatomique a une charge négative ?",
+  "ref": "L'électron.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge67",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel est le pH d'une solution neutre à 25 °C ?",
+  "ref": "Le pH est égal à 7.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge68",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel élément chimique est le plus abondant dans l'Univers (en masse) ?",
+  "ref": "L'hydrogène (environ 75 % de la matière ordinaire).",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge69",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что такое спрос в экономике?",
+  "ref": "Спрос — это желание и возможность покупателя приобрести товар или услугу по определённой цене в данный период времени.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge70",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто в России подписывает федеральные законы после их принятия Государственной Думой и одобрения Советом Федерации?",
+  "ref": "Президент Российской Федерации подписывает и обнародует федеральные законы.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge71",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Когда в России отмечается День Конституции?",
+  "ref": "День Конституции Российской Федерации отмечается 12 декабря.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge72",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Почему в условиях рыночной экономики цены могут расти при увеличении спроса на товар?",
+  "ref": "При росте спроса и неизменном предложении возникает дефицит, и продавцы повышают цены, чтобы уравновесить спрос и предложение.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge73",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как называется основной документ, удостоверяющий личность гражданина России?",
+  "ref": "Основным документом является паспорт гражданина Российской Федерации.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge74",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что является главным источником доходов государственного бюджета в большинстве стран?",
+  "ref": "Главным источником доходов бюджета являются налоги, собираемые с граждан и организаций.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge75",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто в России осуществляет денежную эмиссию (выпуск наличных денег)?",
+  "ref": "Центральный банк Российской Федерации (Банк России) осуществляет эмиссию наличных денег.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge76",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Когда в России была принята действующая Конституция?",
+  "ref": "Действующая Конституция России была принята всенародным голосованием 12 декабря 1993 года.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge77",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Почему государство устанавливает минимальный размер оплаты труда (МРОТ)?",
+  "ref": "МРОТ устанавливается для защиты работников от чрезмерно низкой заработной платы и обеспечения минимального уровня дохода.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge78",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называется форма правления, при которой глава государства избирается гражданами на определённый срок?",
+  "ref": "Это республика (в Российской Федерации — президентская республика).",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge79",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как называется самая длинная река в России?",
+  "ref": "Река Обь с притоком Иртышом считается самой длинной рекой России, её длина около 5410 км.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge80",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто открыл Антарктиду в 1820 году?",
+  "ref": "Антарктиду открыла русская экспедиция под руководством Фаддея Беллинсгаузена и Михаила Лазарева.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge81",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Когда происходит полярный день за Северным полярным кругом?",
+  "ref": "Полярный день происходит летом, примерно с июня по июль, когда Солнце не опускается за горизонт.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge82",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Почему в тропиках жарче, чем в умеренных широтах?",
+  "ref": "В тропиках солнечные лучи падают почти отвесно круглый год, поэтому поверхность получает больше тепла на единицу площади.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge83",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как называется процесс разрушения горных пород под действием ветра, воды и температуры?",
+  "ref": "Это выветривание — совокупность физических, химических и биологических процессов разрушения горных пород.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge84",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что является столицей Австралии?",
+  "ref": "Столица Австралии — город Канберра.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge85",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой океан является самым большим по площади?",
+  "ref": "Тихий океан — самый большой океан Земли, его площадь около 178 миллионов квадратных километров.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge86",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто первым совершил кругосветное плавание (экспедиция завершилась в 1522 году)?",
+  "ref": "Первое кругосветное плавание совершила экспедиция Фернана Магеллана, хотя сам он погиб в пути, а завершил её Хуан Себастьян Элькано.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge87",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как называется линия на карте, соединяющая точки с одинаковой высотой над уровнем моря?",
+  "ref": "Эта линия называется горизонталью (изогипсой).",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge88",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Почему в пустыне Сахара днём очень жарко, а ночью холодно?",
+  "ref": "Из-за сухого воздуха и отсутствия облаков нет задержки тепла, а песок быстро остывает ночью, поэтому суточные перепады температур велики.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge89",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что такое атом?",
+  "ref": "Атом — это наименьшая частица химического элемента, сохраняющая его химические свойства.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge90",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто открыл периодический закон химических элементов?",
+  "ref": "Периодический закон открыл Дмитрий Иванович Менделеев в 1869 году.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge91",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Когда происходит химическая реакция горения?",
+  "ref": "Горение происходит при быстром окислении вещества кислородом с выделением тепла и света.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge92",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Почему вода при замерзании расширяется?",
+  "ref": "При замерзании молекулы воды образуют кристаллическую решётку, в которой расстояние между молекулами больше, чем в жидкой воде.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge93",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как называется процесс перехода вещества из твёрдого состояния сразу в газообразное?",
+  "ref": "Этот процесс называется сублимацией (возгонкой).",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge94",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что такое кислота?",
+  "ref": "Кислота — это химическое соединение, которое при диссоциации в водном растворе отдаёт ионы водорода (H+).",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge95",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто впервые синтезировал органическое вещество из неорганического?",
+  "ref": "Фридрих Вёлер в 1828 году синтезировал мочевину из цианата аммония.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge96",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Когда образуется осадок при смешивании растворов?",
+  "ref": "Осадок образуется, когда в результате реакции образуется нерастворимое в воде соединение.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge97",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Почему железо ржавеет во влажном воздухе?",
+  "ref": "Железо ржавеет из-за электрохимической коррозии, которая требует присутствия кислорода и воды.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge98",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называется вещество, ускоряющее химическую реакцию, но не расходующееся в ней?",
+  "ref": "Такое вещество называется катализатором.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge99",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "En quelle année a eu lieu la Révolution française ?",
+  "ref": "La Révolution française a commencé en 1789 avec la prise de la Bastille le 14 juillet.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge100",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Qui a été le premier président des États-Unis ?",
+  "ref": "George Washington a été le premier président des États-Unis, en fonction de 1789 à 1797.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge101",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel empereur romain a ordonné la construction du Colisée ?",
+  "ref": "Vespasien a ordonné la construction du Colisée, achevée sous son fils Titus en 80 après J.-C.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge102",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Pourquoi la guerre de Cent Ans a-t-elle commencé ?",
+  "ref": "Elle a commencé principalement à cause d'un conflit dynastique sur la succession au trône de France, opposant les rois d'Angleterre aux Valois.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge103",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel événement marque le début de la Première Guerre mondiale en 1914 ?",
+  "ref": "L'assassinat de l'archiduc François-Ferdinand, héritier d'Autriche-Hongrie, à Sarajevo le 28 juin 1914 a déclenché la guerre.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge104",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Comment a été divisée l'Allemagne après la Seconde Guerre mondiale ?",
+  "ref": "L'Allemagne a été divisée en quatre zones d'occupation (américaine, britannique, française et soviétique), puis en deux États : RFA à l'ouest et RDA à l'est.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge105",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quand a eu lieu la chute du mur de Berlin ?",
+  "ref": "Le mur de Berlin est tombé le 9 novembre 1989, marquant la fin de la séparation entre l'Est et l'Ouest.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge106",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Qui était le pharaon égyptien célèbre pour la tombe découverte en 1922 ?",
+  "ref": "Toutânkhamon, dont la tombe presque intacte a été découverte par Howard Carter dans la Vallée des Rois.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge107",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel explorateur européen a atteint les Amériques en 1492 ?",
+  "ref": "Christophe Colomb, naviguant pour l'Espagne, a atteint les Caraïbes le 12 octobre 1492.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge108",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Pourquoi la Renaissance a-t-elle commencé en Italie ?",
+  "ref": "Elle a commencé en Italie grâce à la richesse des cités-États (comme Florence et Venise) et au mécénat des familles comme les Médicis.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge109",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the largest ocean on Earth?",
+  "ref": "The Pacific Ocean is the largest ocean, covering more than one-third of Earth's surface.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge110",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Which continent is the Sahara Desert located on?",
+  "ref": "The Sahara Desert is located in Africa, specifically in the northern part of the continent.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge111",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the capital city of Australia?",
+  "ref": "The capital of Australia is Canberra, not Sydney or Melbourne.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge112",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Which river flows through Egypt and is famous for its ancient civilizations?",
+  "ref": "The Nile River flows through Egypt and is historically known as the cradle of ancient Egyptian civilization.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge113",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the name of the imaginary line that divides the Earth into the Northern and Southern Hemispheres?",
+  "ref": "The Equator is the imaginary line at 0 degrees latitude that separates the Northern and Southern Hemispheres.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge114",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Which mountain range separates Europe from Asia?",
+  "ref": "The Ural Mountains run north-south through Russia and serve as the traditional boundary between Europe and Asia.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge115",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "When does the summer solstice occur in the Northern Hemisphere?",
+  "ref": "The summer solstice occurs around June 21 each year, marking the longest day of the year in the Northern Hemisphere.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge116",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "How are islands formed by volcanic activity?",
+  "ref": "Volcanic islands form when underwater volcanoes erupt and build up lava and ash above the ocean surface.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge117",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Why is the Amazon Rainforest important for the global climate?",
+  "ref": "The Amazon Rainforest absorbs large amounts of carbon dioxide and produces oxygen, acting as a major carbon sink that helps regulate Earth's climate.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge118",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the primary cause of the seasons on Earth?",
+  "ref": "The primary cause of the seasons is the 23.5-degree tilt of Earth's axis as it orbits the Sun, affecting the angle and duration of sunlight.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge119",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Who is credited with first proposing the theory of continental drift?",
+  "ref": "Alfred Wegener proposed the theory of continental drift in 1912, suggesting continents were once joined as Pangaea.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge120",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Why do deserts often form near 30 degrees latitude north and south?",
+  "ref": "Dry air descends at those latitudes, creating high-pressure zones that inhibit cloud formation and rainfall.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge121",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "How are igneous rocks formed?",
+  "ref": "Igneous rocks form from the cooling and solidification of magma or lava.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge122",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Who was the first person to reach the South Pole?",
+  "ref": "Roald Amundsen and his team reached the South Pole on December 14, 1911.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge123",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "When does the rainy season typically occur in tropical monsoon climates?",
+  "ref": "The rainy season usually occurs during the summer months when warm, moist winds bring heavy rainfall.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge124",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Why is the Earth's core believed to be partly liquid?",
+  "ref": "Seismic wave studies show that S-waves do not pass through the outer core, indicating it is liquid.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge125",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "How does a river delta form?",
+  "ref": "A delta forms when a river deposits sediment as it slows down upon entering a larger body of water, like a sea or lake.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge126",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the largest organ of the human body?",
+  "ref": "The skin is the largest organ, covering the entire body and serving as a protective barrier.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge127",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Who discovered the circulation of blood in the human body?",
+  "ref": "William Harvey is credited with describing the full circulation of blood through the heart and vessels in 1628.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge128",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "When does the human skeleton stop growing in length?",
+  "ref": "Most bones stop growing in length by the late teens to early twenties, when the growth plates close.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge129",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Why does the heart have valves?",
+  "ref": "Heart valves prevent backflow of blood, ensuring it flows in one direction through the heart and into the arteries.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge130",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "How does the body regulate its temperature when it gets too hot?",
+  "ref": "The body sweats and increases blood flow to the skin, allowing heat to escape through evaporation and radiation.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge131",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the main function of red blood cells?",
+  "ref": "Red blood cells carry oxygen from the lungs to all body tissues and help transport carbon dioxide back to the lungs.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge132",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Which organ filters waste from the blood to produce urine?",
+  "ref": "The kidneys filter blood, removing waste and excess water to form urine.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge133",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Who is known as the father of modern medicine for his oath?",
+  "ref": "Hippocrates, an ancient Greek physician, is often called the father of medicine, and the Hippocratic Oath is named after him.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge134",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "When does the human brain reach its full adult size?",
+  "ref": "The brain reaches its full adult size by around age 10–12, though it continues to develop connections into the twenties.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge135",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "How does a vaccine help protect the body from disease?",
+  "ref": "A vaccine introduces a harmless part of a germ, triggering the immune system to produce antibodies and memory cells without causing the disease.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge136",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the basic economic problem that all societies face?",
+  "ref": "The basic economic problem is scarcity, which means that people have unlimited wants but limited resources to satisfy them.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge137",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Who is known as the 'father of modern economics' for writing 'The Wealth of Nations'?",
+  "ref": "Adam Smith is known as the father of modern economics; he published 'The Wealth of Nations' in 1776.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge138",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "When does a market experience a surplus?",
+  "ref": "A surplus occurs when the quantity supplied of a good exceeds the quantity demanded at the current price.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge139",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Why do governments typically provide public goods like national defense?",
+  "ref": "Governments provide public goods because they are non-excludable and non-rivalrous, so private markets would underprovide them.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge140",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "How does an increase in interest rates generally affect consumer borrowing?",
+  "ref": "Higher interest rates make borrowing more expensive, so consumers tend to borrow less and spend less on big-ticket items.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge141",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the main function of money in an economy?",
+  "ref": "Money serves as a medium of exchange, a unit of account, and a store of value, facilitating trade instead of barter.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge142",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Who sets the federal funds rate in the United States?",
+  "ref": "The Federal Reserve (the central bank) sets the federal funds rate through its monetary policy decisions.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge143",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "When does inflation typically become a problem for an economy?",
+  "ref": "Inflation becomes a problem when it is high and unpredictable, eroding purchasing power and reducing the real value of savings.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge144",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Why do countries specialize in producing certain goods and trade with others?",
+  "ref": "Countries specialize based on comparative advantage, meaning they produce goods at a lower opportunity cost, leading to higher overall efficiency and mutual gains from trade.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge145",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "How is gross domestic product (GDP) usually defined?",
+  "ref": "GDP is the total market value of all final goods and services produced within a country's borders in a specific time period, usually a year.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge146",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the main function of red blood cells in the human body?",
+  "ref": "Red blood cells carry oxygen from the lungs to all body tissues and help transport carbon dioxide back to the lungs for removal.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge147",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which organ in the human body produces insulin?",
+  "ref": "The pancreas produces insulin, a hormone that regulates blood sugar levels by helping cells absorb glucose.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge148",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Who is credited with discovering the structure of DNA in 1953?",
+  "ref": "James Watson and Francis Crick are credited with discovering the double-helix structure of DNA in 1953.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge149",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "When does the human body typically start to lose bone density more rapidly?",
+  "ref": "Bone density loss accelerates after about age 30, especially in women after menopause, due to hormonal changes.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge150",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Why does the heart beat faster during exercise?",
+  "ref": "The heart beats faster during exercise to pump more oxygen-rich blood to muscles that need extra energy and to remove waste products like carbon dioxide.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge151",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "How does the body most effectively cool itself down when overheated?",
+  "ref": "The body cools itself primarily through sweating, as evaporation of sweat from the skin surface removes heat.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge152",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the primary role of the small intestine in digestion?",
+  "ref": "The small intestine is the main site where nutrients from digested food are absorbed into the bloodstream.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge153",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which vitamin is made by the skin when exposed to sunlight?",
+  "ref": "Vitamin D is produced in the skin upon exposure to ultraviolet B (UVB) rays from sunlight.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge154",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the function of white blood cells in the immune system?",
+  "ref": "White blood cells defend the body against infections by identifying, attacking, and destroying pathogens like bacteria and viruses.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge155",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Why is it important to drink water regularly even when not feeling thirsty?",
+  "ref": "Regular water intake is needed to maintain proper hydration for organ function, temperature regulation, and nutrient transport, because thirst is not always an early indicator of dehydration.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge156",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто был первым императором Рима?",
+  "ref": "Октавиан Август, который правил с 27 года до н.э. и до своей смерти в 14 году н.э.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge157",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "В каком году началась Вторая мировая война?",
+  "ref": "1 сентября 1939 года, когда Германия напала на Польшу.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge158",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что стало причиной начала Великой Французской революции?",
+  "ref": "Глубокий социальный и экономический кризис, включая налоговое неравенство и неурожаи, привёл к восстанию в 1789 году.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge159",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто открыл Америку в 1492 году?",
+  "ref": "Христофор Колумб, который высадился на Багамских островах, думая, что достиг Азии.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge160",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Когда пала Византийская империя?",
+  "ref": "В 1453 году, когда Константинополь был захвачен османами под предводительством Мехмеда II.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge161",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как назывался древний торговый путь, соединявший Китай и Средиземноморье?",
+  "ref": "Великий шёлковый путь, который использовался для перевозки шёлка, пряностей и других товаров.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge162",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто был лидером большевиков во время Октябрьской революции 1917 года?",
+  "ref": "Владимир Ленин, который возглавил захват власти в Петрограде.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge163",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Почему в Древнем Египте строили пирамиды?",
+  "ref": "Их строили как гробницы для фараонов, чтобы обеспечить им вечную жизнь в загробном мире.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge164",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой город был столицей Российской империи в XIX веке?",
+  "ref": "Санкт-Петербург, который был столицей с 1712 года до 1918 года.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge165",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Когда была принята Декларация независимости США?",
+  "ref": "4 июля 1776 года, когда тринадцать колоний провозгласили отделение от Великобритании.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge166",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel organe du corps humain pompe le sang dans tout le corps ?",
+  "ref": "Le cœur est l'organe qui pompe le sang dans tout le corps.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge167",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Qui a découvert le premier vaccin contre la rage ?",
+  "ref": "Louis Pasteur a mis au point le premier vaccin contre la rage en 1885.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge168",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quand le corps humain produit-il de la vitamine D naturellement ?",
+  "ref": "Le corps produit de la vitamine D lorsque la peau est exposée aux rayons du soleil.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge169",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Pourquoi faut-il boire de l'eau régulièrement ?",
+  "ref": "L'eau est essentielle pour hydrater les cellules, transporter les nutriments et réguler la température du corps.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge170",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Comment s'appelle le processus par lequel les aliments sont décomposés dans le corps ?",
+  "ref": "Ce processus s'appelle la digestion.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge171",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel est le rôle principal des globules rouges dans le sang ?",
+  "ref": "Les globules rouges transportent l'oxygène des poumons vers toutes les cellules du corps.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge172",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel est le plus grand organe du corps humain ?",
+  "ref": "La peau est le plus grand organe du corps humain.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge173",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Combien de dents de lait un enfant a-t-il en moyenne ?",
+  "ref": "Un enfant a 20 dents de lait.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge174",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel organe filtre les déchets du sang pour produire l'urine ?",
+  "ref": "Les reins filtrent le sang et produisent l'urine.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge175",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Pourquoi faut-il se laver les mains avant de manger ?",
+  "ref": "Se laver les mains élimine les germes et bactéries, réduisant le risque de maladies infectieuses.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge176",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что изучает раздел физики «механика»?",
+  "ref": "Механика изучает движение тел и взаимодействия между ними, приводящие к изменению движения.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge177",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Почему лёд плавает в воде?",
+  "ref": "Потому что плотность льда меньше плотности жидкой воды, поэтому выталкивающая сила больше силы тяжести льда.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge178",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называется единица измерения силы тока в системе СИ?",
+  "ref": "Единица измерения силы тока — ампер (А).",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge179",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что показывает удельная теплоёмкость вещества?",
+  "ref": "Удельная теплоёмкость показывает, какое количество теплоты нужно передать 1 кг вещества, чтобы нагреть его на 1 градус Цельсия.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge180",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Когда возникает электрическое сопротивление в проводнике?",
+  "ref": "Сопротивление возникает из-за столкновений движущихся электронов с ионами кристаллической решётки проводника.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge181",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как изменяется давление газа при увеличении его температуры при постоянном объёме?",
+  "ref": "При постоянном объёме давление газа увеличивается, так как растёт средняя кинетическая энергия молекул.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge182",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Почему звук не распространяется в вакууме?",
+  "ref": "Звук — это механическая волна, для распространения которой нужна упругая среда (газ, жидкость или твёрдое тело), а в вакууме среды нет.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge183",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто был первым президентом США?",
+  "ref": "Первым президентом США был Джордж Вашингтон, вступивший в должность в 1789 году.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge184",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что такое Великая хартия вольностей?",
+  "ref": "Великая хартия вольностей — это документ 1215 года, ограничивавший власть английского короля и дававший определённые права знати и церкви.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge185",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Когда пала Западная Римская империя?",
+  "ref": "Западная Римская империя пала в 476 году н.э., когда последний император Ромул Август был свергнут Одоакром.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge186",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Почему началась Столетняя война?",
+  "ref": "Столетняя война началась из-за спора об английских владениях во Франции и претензий английских королей на французский престол.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge187",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто открыл морской путь в Индию вокруг Африки?",
+  "ref": "Морской путь в Индию вокруг Африки открыл португальский мореплаватель Васко да Гама в 1498 году.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge188",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называлась первая цивилизация в Месопотамии?",
+  "ref": "Первой цивилизацией в Месопотамии были шумеры, создавшие города-государства около 3000 года до н.э.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge189",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "В каком году был подписан Версальский мирный договор, завершивший Первую мировую войну?",
+  "ref": "Версальский договор был подписан 28 июня 1919 года.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge190",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто был лидером движения за независимость Индии в XX веке?",
+  "ref": "Лидером движения за независимость Индии был Махатма Ганди, выступавший за ненасильственное сопротивление.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge191",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что послужило поводом к началу Первой мировой войны?",
+  "ref": "Поводом к началу Первой мировой войны стало убийство австрийского эрцгерцога Франца Фердинанда в Сараево 28 июня 1914 года.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge192",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что обозначает символ 'O' в таблице Менделеева?",
+  "ref": "Символ 'O' обозначает химический элемент кислород (лат. Oxygenium).",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge193",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто сформулировал периодический закон химических элементов?",
+  "ref": "Периодический закон был сформулирован Дмитрием Ивановичем Менделеевым в 1869 году.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge194",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Когда происходит переход вещества из твердого состояния в жидкое?",
+  "ref": "Переход из твердого состояния в жидкое называется плавлением и происходит при температуре плавления, когда вещество поглощает теплоту.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge195",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Почему соляная кислота (HCl) относится к кислотам?",
+  "ref": "Соляная кислота относится к кислотам, потому что при диссоциации в воде она образует катионы водорода (H+) и анионы хлора (Cl-).",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge196",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называется процесс распада электролита на ионы в растворе?",
+  "ref": "Этот процесс называется электролитической диссоциацией.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge197",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что такое моль в химии?",
+  "ref": "Моль — это количество вещества, содержащее столько же структурных единиц (атомов, молекул, ионов), сколько атомов содержится в 12 граммах углерода-12 (число Авогадро).",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge198",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто открыл электрон?",
+  "ref": "Электрон был открыт Джозефом Джоном Томсоном в 1897 году.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge199",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Почему молекула воды (H2O) является полярной?",
+  "ref": "Молекула воды полярна, потому что атом кислорода более электроотрицателен, чем водород, и создает частичный отрицательный заряд, а водороды — частичный положительный, что приводит к дипольному моменту.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge200",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как определить, что раствор является щелочным с помощью индикатора?",
+  "ref": "Щелочной раствор можно определить с помощью индикатора, например, фенолфталеина, который в щелочной среде окрашивается в малиновый цвет.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge201",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто был первым императором Древнего Рима?",
+  "ref": "Первым императором Древнего Рима был Октавиан Август, правивший с 27 года до н.э. до 14 года н.э.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge202",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "В каком году началась Первая мировая война?",
+  "ref": "Первая мировая война началась в 1914 году после убийства эрцгерцога Франца Фердинанда в Сараево.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge203",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что стало главной причиной падения Западной Римской империи в 476 году?",
+  "ref": "Главной причиной падения Западной Римской империи стало нашествие варварских племён, в частности захват Рима остготами под предводительством Одоакра.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge204",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто был лидером Великой французской революции на её раннем этапе?",
+  "ref": "На раннем этапе Великой французской революции одним из ключевых лидеров был Максимилиан Робеспьер, возглавивший якобинцев.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge205",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Почему в Средневековье крестовые походы называли «священными»?",
+  "ref": "Крестовые походы называли «священными», потому что они объявлялись Папой Римским как военные экспедиции для освобождения Святой земли от мусульманского владычества.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge206",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какой город был столицей Византийской империи?",
+  "ref": "Столицей Византийской империи был Константинополь, основанный императором Константином Великим в 330 году.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge207",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто открыл морской путь из Европы в Индию в конце XV века?",
+  "ref": "Морской путь из Европы в Индию открыл португальский мореплаватель Васко да Гама в 1498 году.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge208",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Когда была отменена крепостное право в России?",
+  "ref": "Крепостное право в России было отменено в 1861 году императором Александром II.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge209",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что такое «Холодная война» и когда она закончилась?",
+  "ref": "Холодная война — это период геополитического противостояния между СССР и США и их союзниками после Второй мировой войны, завершившийся в 1991 году с распадом СССР.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge210",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что является основной единицей строения и функции всех живых организмов?",
+  "ref": "Клетка. Все ткани и органы человеческого тела состоят из клеток.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge211",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто впервые описал систему кровообращения человека в её современном виде?",
+  "ref": "Уильям Гарвей. В 1628 году он опубликовал труд, где доказал, что кровь движется по замкнутому кругу.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge212",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Когда происходит наибольшая скорость роста костей у подростков?",
+  "ref": "В период полового созревания (обычно в 11–15 лет у девочек и 13–17 у мальчиков). Это так называемый скачок роста.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge213",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Почему кровь из артерий ярко-красная, а из вен — тёмно-красная?",
+  "ref": "Артериальная кровь насыщена кислородом (оксигемоглобин), а венозная содержит меньше кислорода и больше углекислого газа.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge214",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называется процесс расщепления сложных углеводов в пищеварительном тракте до простых сахаров?",
+  "ref": "Гидролиз. Под действием ферментов, например амилазы, крахмал расщепляется до глюкозы.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge215",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что защищает лёгкие от попадания мелких частиц пыли при дыхании?",
+  "ref": "Мерцательный эпителий дыхательных путей и слизь. Реснички выталкивают частицы вместе со слизью наружу.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge216",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто отвечает за координацию движений и равновесие тела в головном мозге?",
+  "ref": "Мозжечок. Он получает сигналы от мышц и вестибулярного аппарата и корректирует движения.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge217",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как называется процесс поддержания постоянной температуры тела у человека?",
+  "ref": "Терморегуляция. Она осуществляется через теплообразование и теплоотдачу, контролируется гипоталамусом.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge218",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Когда у ребёнка начинает формироваться постоянный прикус (смена молочных зубов на коренные)?",
+  "ref": "Обычно в возрасте 6–7 лет. Первыми меняются центральные резцы нижней челюсти.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge219",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Почему при переливании крови важно учитывать группу крови и резус-фактор?",
+  "ref": "Наличие антигенов в эритроцитах и антител в плазме может вызвать агглютинацию (склеивание) эритроцитов, опасную для жизни.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge220",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "What ancient civilization built the pyramids of Giza?",
+  "ref": "The ancient Egyptians built the pyramids of Giza around 2560 BCE.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge221",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Who was the first President of the United States?",
+  "ref": "George Washington was the first President of the United States, serving from 1789 to 1797.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge222",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "When did World War II end in Europe?",
+  "ref": "World War II ended in Europe on May 8, 1945, known as Victory in Europe (VE) Day.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge223",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Why did the Roman Empire split into two parts in 395 CE?",
+  "ref": "The Roman Empire split into Eastern and Western halves to make administration easier, as the territory was too large to govern effectively from one center.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge224",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "How did the printing press, invented by Gutenberg, change Europe in the 15th century?",
+  "ref": "It made books cheaper and faster to produce, which spread literacy and ideas, fueling the Renaissance and Reformation.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge225",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "What was the main cause of the American Civil War?",
+  "ref": "The main cause was the disagreement over slavery, especially its expansion into new western territories.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge226",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Who wrote the Declaration of Independence in 1776?",
+  "ref": "Thomas Jefferson was the primary author of the Declaration of Independence.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge227",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "When did the French Revolution begin?",
+  "ref": "The French Revolution began in 1789 with the storming of the Bastille on July 14.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge228",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Why did the Berlin Wall fall in 1989?",
+  "ref": "The fall happened after months of protests and the East German government's decision to allow citizens to cross the border freely, ending Cold War division.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge229",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "How did the Silk Road contribute to world history?",
+  "ref": "It connected China with the Middle East and Europe, enabling trade of goods, ideas, religions, and technologies across continents for over 1,500 years.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge230",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Qui a découvert les groupes sanguins ABO ?",
+  "ref": "Karl Landsteiner, un médecin autrichien, a découvert les groupes sanguins ABO en 1900.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge231",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Combien de dents de lait un enfant a-t-il en général ?",
+  "ref": "Un enfant a généralement 20 dents de lait, qui commencent à tomber vers l'âge de 6 ans.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge232",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quand le squelette humain atteint-il sa taille définitive ?",
+  "ref": "La croissance osseuse s'arrête généralement entre 18 et 25 ans, selon les individus.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge233",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Comment s'appelle le processus par lequel les aliments sont transformés en nutriments ?",
+  "ref": "Ce processus s'appelle la digestion, qui se déroule principalement dans l'estomac et l'intestin grêle.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge234",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Which blood cells help fight infections in the body?",
+  "ref": "White blood cells (leukocytes) are part of the immune system and defend against pathogens like bacteria and viruses.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge235",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "What organ pumps blood through the circulatory system?",
+  "ref": "The heart is a muscular organ that pumps blood to all parts of the body through arteries and veins.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge236",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Why do we breathe in oxygen?",
+  "ref": "Oxygen is needed by cells to produce energy through cellular respiration, a process that releases ATP.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge237",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "How many chambers does the human heart have?",
+  "ref": "The human heart has four chambers: two atria and two ventricles.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge238",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the main function of the skeleton?",
+  "ref": "The skeleton provides support, protects internal organs, and enables movement by serving as attachment points for muscles.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge239",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Which vitamin is produced when skin is exposed to sunlight?",
+  "ref": "Vitamin D is synthesized in the skin upon exposure to ultraviolet B (UVB) rays from sunlight.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge240",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the normal resting heart rate for an adult in beats per minute?",
+  "ref": "A normal resting heart rate for adults is typically 60 to 100 beats per minute.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge241",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Why is water essential for human health?",
+  "ref": "Water regulates body temperature, transports nutrients, removes waste, and is involved in most chemical reactions in the body.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge242",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "What part of the brain controls balance and coordination?",
+  "ref": "The cerebellum, located at the back of the brain, coordinates voluntary movements, balance, and posture.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge243",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто изобрёл лампу накаливания, которая стала коммерчески успешной?",
+  "ref": "Томас Эдисон. Он получил патент на лампу накаливания в 1879 году и создал систему электрического освещения, которая получила широкое распространение.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge244",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Когда был запущен первый искусственный спутник Земли?",
+  "ref": "4 октября 1957 года. Советский Союз запустил «Спутник-1», который стал первым искусственным спутником в истории.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge245",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Зачем был изобретён порох в древнем Китае?",
+  "ref": "Первоначально порох использовался для изготовления фейерверков и в развлекательных целях. Позже его стали применять в военном деле для пушек и взрывчатки.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge246",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как назывался первый паровоз, построенный Джорджем Стефенсоном в 1814 году?",
+  "ref": "Этот паровоз назывался «Блюхер» (Blücher). Он был построен для работы на угольной шахте в Англии.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge247",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Почему Гутенберг считается изобретателем книгопечатания в Европе?",
+  "ref": "Он изобрёл печатный станок с подвижными металлическими литерами около 1440 года. Это позволило массово и быстро печатать книги, что революционизировало распространение знаний.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge248",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что изобрёл Александр Попов в 1895 году?",
+  "ref": "Он изобрёл радиоприёмник. Попов продемонстрировал передачу и приём радиосигналов без проводов, что считается одним из первых шагов в развитии радио.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge249",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто создал первую работающую паровую машину промышленного типа?",
+  "ref": "Джеймс Уатт. В 1769 году он усовершенствовал паровую машину Ньюкомена, добавив отдельный конденсатор и механизм вращения, что сделало её эффективной для промышленности.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge250",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Когда был создан первый в мире велосипед?",
+  "ref": "Первый велосипед (двухколёсный без педалей) был построен Карлом фон Дрезом в 1817 году. Его назвали «машиной для бега» или денди-хорсом.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge251",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как называется телеграфный код, который использовал точки и тире?",
+  "ref": "Он называется азбука Морзе. Этот код был разработан Сэмюэлом Морзе в 1830-х годах для передачи сообщений по электрическому телеграфу.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge252",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Почему было изобретено телевидение?",
+  "ref": "Телевидение было изобретено для передачи движущихся изображений на расстояние. Первые механические системы появились в 1920-х годах, а электронные — в 1930-х, для визуального вещания новостей и развлечений.",
+  "subj": "inventions and technology history"
+ },
+ {
+  "id": "knowledge253",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что такое звезда?",
+  "ref": "Звезда — это массивный раскалённый газовый шар, в недрах которого происходят термоядерные реакции.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge254",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто первым высказал идею гелиоцентрической системы мира?",
+  "ref": "Николай Коперник предложил модель, в которой Солнце находится в центре, а планеты вращаются вокруг него.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge255",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Когда наступает солнечное затмение?",
+  "ref": "Солнечное затмение наступает, когда Луна оказывается между Землёй и Солнцем и отбрасывает тень на Землю.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge256",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Почему планеты не падают на Солнце?",
+  "ref": "Планеты не падают на Солнце, потому что их скорость движения по орбите уравновешивает силу гравитационного притяжения.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge257",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как называется ближайшая к Земле звезда?",
+  "ref": "Ближайшая к Земле звезда — Солнце, расстояние до которого около 150 миллионов километров.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge258",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что такое чёрная дыра?",
+  "ref": "Чёрная дыра — это область пространства с настолько сильной гравитацией, что даже свет не может её покинуть.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge259",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто открыл закон всемирного тяготения, объясняющий движение планет?",
+  "ref": "Закон всемирного тяготения открыл Исаак Ньютон, опубликовавший его в 1687 году.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge260",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Когда в России отмечается День космонавтики?",
+  "ref": "День космонавтики отмечается 12 апреля — в день первого полёта человека в космос в 1961 году.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge261",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Почему на Луне нет атмосферы?",
+  "ref": "Луна имеет слишком малую массу и силу притяжения, поэтому её газы рассеиваются в космическом пространстве.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge262",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называется галактика, в которой находится Солнечная система?",
+  "ref": "Солнечная система находится в галактике Млечный Путь, которая содержит сотни миллиардов звёзд.",
+  "subj": "astronomy"
+ },
+ {
+  "id": "knowledge263",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the chemical symbol for gold?",
+  "ref": "The chemical symbol for gold is Au, derived from its Latin name 'aurum'.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge264",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Who is credited with creating the first periodic table?",
+  "ref": "Dmitri Mendeleev is credited with creating the first widely accepted periodic table in 1869.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge265",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "When does a substance change from a liquid to a gas at its boiling point?",
+  "ref": "A substance changes from liquid to gas when its vapor pressure equals the external atmospheric pressure at its boiling point.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge266",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Why does salt dissolve in water?",
+  "ref": "Salt dissolves because water molecules are polar and surround the sodium and chloride ions, overcoming the ionic bonds in the crystal lattice.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge267",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "How is the pH of a neutral solution at 25°C defined?",
+  "ref": "At 25°C, a neutral solution has a pH of exactly 7, where the concentration of hydrogen ions equals the concentration of hydroxide ions.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge268",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the name of the process by which plants convert light energy into chemical energy?",
+  "ref": "Photosynthesis is the process by which plants convert light energy into chemical energy, producing glucose and oxygen.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge269",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Who proposed the nuclear model of the atom with a dense central nucleus?",
+  "ref": "Ernest Rutherford proposed the nuclear model of the atom based on his gold foil experiment in 1911.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge270",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "When two hydrogen atoms combine with one oxygen atom, what compound is formed?",
+  "ref": "Two hydrogen atoms and one oxygen atom form water (H₂O).",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge271",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Why is carbon considered unique in forming many compounds?",
+  "ref": "Carbon can form four stable covalent bonds and long chains, rings, and multiple bonds, making it the basis of organic chemistry.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge272",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "How does a catalyst affect the activation energy of a chemical reaction?",
+  "ref": "A catalyst lowers the activation energy by providing an alternative reaction pathway, increasing the reaction rate without being consumed.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge273",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что обозначает символ O в таблице Менделеева?",
+  "ref": "Символ O обозначает химический элемент кислород.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge274",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Когда происходит процесс нейтрализации?",
+  "ref": "Нейтрализация происходит при взаимодействии кислоты с основанием, в результате чего образуются соль и вода.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge275",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Почему атомы в молекуле воды связаны под углом примерно 104,5 градуса?",
+  "ref": "Это связано с наличием двух неподелённых электронных пар на атоме кислорода, которые отталкивают связи O–H, образуя угловую форму.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge276",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называется реакция соединения вещества с кислородом с выделением света и тепла?",
+  "ref": "Такая реакция называется горением.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge277",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что показывает число протонов в ядре атома?",
+  "ref": "Число протонов определяет атомный номер элемента и его принадлежность к конкретному химическому элементу.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge278",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто предложил планетарную модель атома?",
+  "ref": "Планетарную модель атома предложил Эрнест Резерфорд в 1911 году.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge279",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Когда вода кипит при нормальном атмосферном давлении?",
+  "ref": "Вода кипит при температуре 100 °C (373,15 К) при давлении 1 атмосфера (101,3 кПа).",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge280",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называется процесс перехода вещества из газообразного состояния в твёрдое, минуя жидкое?",
+  "ref": "Этот процесс называется десублимацией (или кристаллизацией из газа).",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge281",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the chemical symbol for water?",
+  "ref": "The chemical symbol for water is H2O, meaning two hydrogen atoms bonded to one oxygen atom.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge282",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Who is known as the father of modern chemistry for proposing the law of conservation of mass?",
+  "ref": "Antoine Lavoisier is known as the father of modern chemistry for his work on the conservation of mass in chemical reactions.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge283",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Why does salt dissolve faster in hot water than in cold water?",
+  "ref": "Hot water has more kinetic energy, so its molecules move faster and break apart the salt crystals more quickly.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge284",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "How is the pH of a neutral solution like pure water at 25°C typically expressed?",
+  "ref": "The pH of pure water at 25°C is 7, indicating a neutral solution with equal hydrogen and hydroxide ion concentrations.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge285",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the name of the process by which plants convert sunlight, water, and carbon dioxide into glucose and oxygen?",
+  "ref": "Photosynthesis is the process by which plants use sunlight to convert water and carbon dioxide into glucose and oxygen.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge286",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Who discovered the electron in 1897 using cathode ray tubes?",
+  "ref": "J.J. Thomson discovered the electron in 1897 through experiments with cathode rays.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge287",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "When two atoms share electrons to form a bond, what type of chemical bond is created?",
+  "ref": "When atoms share electrons, they form a covalent bond.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge288",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Why does ice float on liquid water?",
+  "ref": "Ice is less dense than liquid water because its molecules form a crystalline structure with more space between them, so it floats.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge289",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "How is the number of protons in an atom usually identified?",
+  "ref": "The number of protons in an atom is called its atomic number, which uniquely identifies the element.",
+  "subj": "chemistry"
+ },
+ {
+  "id": "knowledge290",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какое событие произошло в 1066 году и привело к нормандскому завоеванию Англии?",
+  "ref": "Битва при Гастингсе, в которой Вильгельм Завоеватель победил англосаксонского короля Гарольда II.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge291",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Когда началась Вторая мировая война в Европе?",
+  "ref": "1 сентября 1939 года, когда Германия напала на Польшу.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge292",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Почему в Средние века крестовые походы были организованы католической церковью?",
+  "ref": "Основной целью было освобождение Святой земли (Иерусалима) от мусульманского контроля, а также расширение влияния христианства.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge293",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как назывался процесс, в ходе которого европейские державы делили Африку между собой в конце XIX века?",
+  "ref": "Колониальный раздел Африки (или «Гонка за Африку»), который завершился Берлинской конференцией 1884–1885 годов.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge294",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто был лидером большевиков во время Октябрьской революции 1917 года в России?",
+  "ref": "Владимир Ильич Ленин, который возглавил восстание и стал председателем Совнаркома.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge295",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой древний город был разрушен извержением вулкана Везувий в 79 году н.э.?",
+  "ref": "Помпеи, а также Геркуланум, но главным известным городом является Помпеи.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge296",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Почему считается, что падение Константинополя в 1453 году стало концом Средневековья?",
+  "ref": "Это событие привело к окончательному падению Византийской империи и усилило османское господство, а также стимулировало поиск новых торговых путей в Европе.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge297",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как назывался союз европейских государств, созданный после Первой мировой войны для предотвращения новых конфликтов?",
+  "ref": "Лига Наций, основанная в 1920 году, но она не смогла предотвратить Вторую мировую войну.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge298",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Какая цивилизация построила пирамиды в Гизе?",
+  "ref": "Древнеегипетская цивилизация.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge299",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Почему в Средневековье крестовые походы назывались 'крестовыми'?",
+  "ref": "Участники нашивали на одежду крест как символ христианской миссии.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge300",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто был лидером Октябрьской революции 1917 года в России?",
+  "ref": "Владимир Ленин (большевики).",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge301",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Какой древнегреческий полис был известен своей военной спартанской подготовкой?",
+  "ref": "Спарта.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge302",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто открыл морской путь в Индию вокруг Африки в конце XV века?",
+  "ref": "Васко да Гама (в 1498 году).",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge303",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "В каком веке произошла Великая французская революция?",
+  "ref": "В XVIII веке (1789–1799).",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge304",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что стало главной причиной начала Первой мировой войны?",
+  "ref": "Убийство эрцгерцога Франца Фердинанда в Сараево в 1914 году.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge305",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Qui a écrit « Les Misérables » ?",
+  "ref": "Victor Hugo a écrit « Les Misérables », publié en 1862.",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge306",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel est le titre du célèbre roman de Jules Verne qui raconte un voyage autour de la Terre en 80 jours ?",
+  "ref": "Le titre est « Le Tour du monde en quatre-vingts jours », publié en 1873.",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge307",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Dans « Le Petit Prince » d'Antoine de Saint-Exupéry, quel animal le prince demande-t-il de dessiner au début de l'histoire ?",
+  "ref": "Il demande de dessiner un mouton (ou un agneau).",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge308",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Pourquoi Jean Valjean est-il envoyé au bagne dans « Les Misérables » ?",
+  "ref": "Il est envoyé au bagne pour avoir volé un pain afin de nourrir sa famille.",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge309",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Qui est l'auteur de la pièce de théâtre « Le Malade imaginaire » ?",
+  "ref": "Molière (de son vrai nom Jean-Baptiste Poquelin) a écrit « Le Malade imaginaire ».",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge310",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quel est le nom du célèbre détective créé par Arthur Conan Doyle, qui habite au 221B Baker Street ?",
+  "ref": "Le détective s'appelle Sherlock Holmes.",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge311",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Combien de tomes compose la série « Harry Potter » de J.K. Rowling ?",
+  "ref": "La série comprend sept tomes, du premier « Harry Potter à l'école des sorciers » au septième « Harry Potter et les Reliques de la Mort ».",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge312",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quand a été publié « Le dernier jour d'un condamné » de Victor Hugo ?",
+  "ref": "Le roman a été publié en 1829.",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge313",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Comment s'appelle le personnage principal féminin dans « Madame Bovary » de Gustave Flaubert ?",
+  "ref": "Le personnage principal s'appelle Emma Bovary (ou Emma Rouault avant son mariage).",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge314",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Qui est l'héroïne du roman « Notre-Dame de Paris » de Victor Hugo, célèbre pour sa danse dans la cathédrale ?",
+  "ref": "L'héroïne est Esmeralda, la jeune bohémienne.",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge315",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что является основной единицей строения всех живых организмов?",
+  "ref": "Клетка — это основная структурная и функциональная единица всех живых организмов.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge316",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто открыл явление фотосинтеза у растений?",
+  "ref": "Фотосинтез открыл английский учёный Джозеф Пристли в 1771 году, показав, что растения выделяют кислород.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge317",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Когда происходит митоз в клеточном цикле?",
+  "ref": "Митоз происходит после интерфазы, когда клетка подготовилась к делению, и является этапом деления ядра и цитоплазмы.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge318",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Почему кровь у человека красная?",
+  "ref": "Кровь красная из-за гемоглобина в эритроцитах, который содержит железо и связывает кислород, придавая красный цвет.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge319",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как называется процесс расщепления сложных органических веществ на простые под действием ферментов?",
+  "ref": "Это пищеварение — процесс ферментативного расщепления белков, жиров и углеводов на мономеры, которые усваиваются клетками.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge320",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что такое ген?",
+  "ref": "Ген — это участок молекулы ДНК, который кодирует структуру одного белка или РНК и определяет наследственный признак.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge321",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто является основным продуцентом кислорода на Земле?",
+  "ref": "Основными продуцентами кислорода являются цианобактерии и фитопланктон океанов, которые производят около 50–80% кислорода атмосферы.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge322",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Когда происходит опыление у цветковых растений?",
+  "ref": "Опыление происходит при переносе пыльцы с тычинки на рыльце пестика, обычно в период цветения, с помощью ветра, насекомых или воды.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge323",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Почему листья растений осенью меняют цвет?",
+  "ref": "Осенью хлорофилл разрушается из-за снижения света и температуры, и становятся видны пигменты каротиноиды (жёлтые, оранжевые) и антоцианы (красные).",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge324",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называется процесс образования новых клеток путём деления исходной клетки?",
+  "ref": "Это клеточное деление, которое у эукариот включает митоз (для соматических клеток) или мейоз (для половых клеток).",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge325",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Qui a découvert l'Amérique en 1492 ?",
+  "ref": "Christophe Colomb, navigateur génois au service de l'Espagne, a atteint les Amériques en 1492.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge326",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quelle est la capitale de l'Empire romain d'Orient ?",
+  "ref": "Constantinople (aujourd'hui Istanbul) était la capitale de l'Empire romain d'Orient.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge327",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quand a eu lieu la Révolution française ?",
+  "ref": "La Révolution française a commencé en 1789 et s'est étendue jusqu'en 1799.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge328",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Pourquoi la Première Guerre mondiale a-t-elle commencé en 1914 ?",
+  "ref": "Elle a commencé après l'assassinat de l'archiduc François-Ferdinand à Sarajevo, déclenchant un système d'alliances.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge329",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quelle civilisation a construit les pyramides de Gizeh ?",
+  "ref": "Les anciens Égyptiens ont construit les pyramides de Gizeh pendant l'Ancien Empire.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge330",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Qui était le dirigeant de l'Allemagne nazie pendant la Seconde Guerre mondiale ?",
+  "ref": "Adolf Hitler était le chancelier et dictateur de l'Allemagne nazie de 1933 à 1945.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge331",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Comment la guerre de Cent Ans a-t-elle pris fin en 1453 ?",
+  "ref": "Elle a pris fin par la victoire française, les Anglais perdant leurs possessions en France, sauf Calais.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge332",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Quand a eu lieu la chute de l'Empire romain d'Occident ?",
+  "ref": "En 476, lorsque le dernier empereur romain d'Occident, Romulus Augustule, a été déposé.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge333",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Quel pays a été le premier à envoyer un homme dans l'espace en 1961 ?",
+  "ref": "L'Union soviétique (URSS) a envoyé Youri Gagarine dans l'espace le 12 avril 1961.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge334",
+  "bench": "knowledge",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Qui a écrit la Déclaration d'indépendance des États-Unis en 1776 ?",
+  "ref": "Thomas Jefferson en a été le principal rédacteur, avec l'aide d'un comité incluant Benjamin Franklin.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge335",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "What ancient Egyptian structure was built as a tomb for the pharaoh Khufu?",
+  "ref": "The Great Pyramid of Giza was built as a tomb for Pharaoh Khufu around 2560 BCE.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge336",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Who was the first Roman emperor, who ruled from 27 BCE to 14 CE?",
+  "ref": "Augustus (formerly Octavian) was the first Roman emperor, establishing the Roman Empire.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge337",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "When did Christopher Columbus first reach the Americas?",
+  "ref": "Christopher Columbus reached the Americas on October 12, 1492.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge338",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Why did the French Revolution begin in 1789?",
+  "ref": "It began due to widespread social inequality, economic crisis, and popular discontent with the absolute monarchy.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge339",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "What was the main purpose of the Silk Road?",
+  "ref": "The Silk Road was a network of trade routes connecting East Asia and the Mediterranean, used for exchanging goods like silk, spices, and ideas.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge340",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "When did the Berlin Wall fall?",
+  "ref": "The Berlin Wall fell on November 9, 1989.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge341",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "What empire was ruled by Genghis Khan in the 13th century?",
+  "ref": "Genghis Khan ruled the Mongol Empire, which became the largest contiguous land empire in history.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge342",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "How did the invention of the printing press by Johannes Gutenberg change Europe?",
+  "ref": "It made books cheaper and more available, spreading literacy and ideas, which helped fuel the Renaissance and Reformation.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge343",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Who was the British prime minister during most of World War II?",
+  "ref": "Winston Churchill was the British prime minister from 1940 to 1945, leading the country through the war.",
+  "subj": "world history"
+ },
+ {
+  "id": "knowledge344",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "What force pulls objects toward the center of the Earth?",
+  "ref": "Gravity is the force that pulls objects toward the center of the Earth.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge345",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Who formulated the three laws of motion?",
+  "ref": "Sir Isaac Newton formulated the three laws of motion.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge346",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "When does an object float in a liquid?",
+  "ref": "An object floats when its density is less than the density of the liquid.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge347",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "How does sound travel through air?",
+  "ref": "Sound travels through air as a longitudinal wave of compressions and rarefactions.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge348",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the unit of electric current?",
+  "ref": "The unit of electric current is the ampere (A).",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge349",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Who discovered the nucleus of the atom?",
+  "ref": "Ernest Rutherford discovered the nucleus of the atom in 1911.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge350",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Why does a balloon stick to a wall after being rubbed on hair?",
+  "ref": "Rubbing transfers electrons, giving the balloon a static electric charge that attracts it to the wall.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge351",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "How is speed calculated?",
+  "ref": "Speed is calculated by dividing the distance traveled by the time taken.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge352",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the Law of Conservation of Energy?",
+  "ref": "Energy cannot be created or destroyed, only transformed from one form to another.",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge353",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "When is a magnet's force strongest?",
+  "ref": "A magnet's force is strongest at its poles (north and south ends).",
+  "subj": "physics"
+ },
+ {
+  "id": "knowledge354",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Who is the imaginary line that divides the Earth into Northern and Southern Hemispheres?",
+  "ref": "The Equator is the imaginary line at 0 degrees latitude that divides the Earth into the Northern and Southern Hemispheres.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge355",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Why do deserts often form near 30 degrees north and south latitude?",
+  "ref": "Dry air descends at these latitudes, creating high-pressure zones that inhibit cloud formation and rainfall, leading to arid conditions.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge356",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "How does a river's speed typically change as it flows from its source to its mouth?",
+  "ref": "A river generally slows down as it approaches its mouth because the slope decreases, causing sediment to deposit and form deltas or floodplains.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge357",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Who is the process by which rocks are broken down into smaller pieces without changing their chemical composition?",
+  "ref": "Physical weathering (or mechanical weathering) breaks rocks into smaller pieces through processes like freeze-thaw, abrasion, or pressure release.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge358",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "When is the rainy season in most of the tropical savanna regions near the equator?",
+  "ref": "The rainy season typically occurs during the high-sun period, roughly from May to October in the Northern Hemisphere savannas.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge359",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Why does the wind generally blow from west to east in the mid-latitudes of the Northern Hemisphere?",
+  "ref": "The prevailing westerlies, driven by the Coriolis effect and pressure gradients, push air from west to east between 30 and 60 degrees latitude.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge360",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "How does the temperature of ocean water change with depth in the open ocean?",
+  "ref": "Temperature generally decreases with depth, with a rapid drop in the thermocline layer (between about 200 and 1000 meters) before becoming near-freezing at the deep ocean floor.",
+  "subj": "geography"
+ },
+ {
+  "id": "knowledge361",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Who wrote the play 'Romeo and Juliet'?",
+  "ref": "William Shakespeare wrote 'Romeo and Juliet'.",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge362",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "What is the name of the young wizard who attends Hogwarts School of Witchcraft and Wizardry in J.K. Rowling's series?",
+  "ref": "The character is Harry Potter.",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge363",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "In which novel does a character named Atticus Finch defend a black man accused of a crime?",
+  "ref": "The novel is 'To Kill a Mockingbird' by Harper Lee.",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge364",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Who is the author of 'The Adventures of Tom Sawyer'?",
+  "ref": "Mark Twain (Samuel Clemens) wrote 'The Adventures of Tom Sawyer'.",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge365",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "What animal is the main character in George Orwell's allegorical novella 'Animal Farm'?",
+  "ref": "The main characters are farm animals, primarily pigs (like Napoleon and Snowball).",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge366",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "When was the first volume of 'The Lord of the Rings' by J.R.R. Tolkien published?",
+  "ref": "The first volume, 'The Fellowship of the Ring', was published in 1954.",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge367",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Why does Ebenezer Scrooge change his behavior in Charles Dickens's 'A Christmas Carol'?",
+  "ref": "He is visited by four ghosts (Jacob Marley and the Ghosts of Christmas Past, Present, and Future) who show him his selfish life and its consequences.",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge368",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "Who is the author of the 'Percy Jackson & the Olympians' series?",
+  "ref": "The author is Rick Riordan.",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge369",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the title of the first book in C.S. Lewis's 'The Chronicles of Narnia' series (in publication order, not chronological)?",
+  "ref": "The first published book is 'The Lion, the Witch and the Wardrobe'.",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge370",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "How does the narrator in Edgar Allan Poe's 'The Tell-Tale Heart' describe his feelings about the old man's eye?",
+  "ref": "He says the eye resembles a vulture's eye and that it makes his blood run cold, driving him to kill the old man.",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge371",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "What is the basic unit of life?",
+  "ref": "The cell is the basic unit of life, as all living organisms are made up of one or more cells.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge372",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "When do plants release oxygen during photosynthesis?",
+  "ref": "Plants release oxygen during the light-dependent reactions of photosynthesis, which occur only in the presence of sunlight.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge373",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Who developed the theory of natural selection?",
+  "ref": "Charles Darwin developed the theory of natural selection, proposing that organisms better adapted to their environment tend to survive and reproduce.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge374",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "When does mitosis occur in the human body?",
+  "ref": "Mitosis occurs during growth, tissue repair, and replacement of dead cells in most somatic (body) cells.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge375",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": true,
+  "prompt": "Why do plants appear green?",
+  "ref": "Plants appear green because chlorophyll, the pigment in chloroplasts, reflects green light while absorbing red and blue light for photosynthesis.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge376",
+  "bench": "knowledge",
+  "lang": "en",
+  "think": false,
+  "prompt": "How does the human immune system respond to a viral infection?",
+  "ref": "The immune system responds by recognizing viral antigens, activating T cells to kill infected cells and B cells to produce antibodies that neutralize the virus.",
+  "subj": "biology"
+ },
+ {
+  "id": "knowledge377",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что происходит с температурой тела человека при лихорадке?",
+  "ref": "При лихорадке температура тела повышается выше нормального уровня (обычно выше 37°C) из-за реакции иммунной системы на инфекцию.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge378",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто отвечает за транспорт кислорода в крови человека?",
+  "ref": "Эритроциты (красные кровяные клетки), содержащие гемоглобин, связывают кислород и доставляют его ко всем тканям организма.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge379",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Когда у человека наиболее активно происходит рост костей в длину?",
+  "ref": "Рост костей в длину наиболее активен в детском и подростковом возрасте, особенно в период полового созревания, за счет зон роста в эпифизах.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge380",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Почему человеку необходимо употреблять витамин D?",
+  "ref": "Витамин D необходим для усвоения кальция в кишечнике, что обеспечивает нормальную минерализацию костей и предотвращает рахит.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge381",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как называется процесс, при котором пища механически измельчается в ротовой полости?",
+  "ref": "Это жевание — процесс раздавливания и перетирания пищи зубами при участии языка и слюны.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge382",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Что защищает лёгкие от попадания пыли и микробов из воздуха?",
+  "ref": "Слизь и реснички эпителия дыхательных путей задерживают частицы и микроорганизмы, а затем выводят их наружу при кашле или чихании.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge383",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто является основным регулятором уровня сахара в крови?",
+  "ref": "Гормон инсулин, вырабатываемый бета-клетками поджелудочной железы, снижает уровень глюкозы в крови.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge384",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Когда сердце человека получает собственную кровь по коронарным артериям?",
+  "ref": "Сердце получает кровь по коронарным артериям непрерывно, но наиболее интенсивно в период диастолы, когда сердечная мышца расслаблена.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge385",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Почему при длительном нахождении на холоде возникает дрожь?",
+  "ref": "Дрожь — это непроизвольные сокращения скелетных мышц, которые генерируют тепло, чтобы поддерживать оптимальную температуру тела.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge386",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называется самая длинная кость скелета человека?",
+  "ref": "Бедренная кость (бедро) — самая длинная и прочная кость в теле человека, соединяющая таз и колено.",
+  "subj": "human body and health"
+ },
+ {
+  "id": "knowledge387",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Кто является главой государства в Российской Федерации согласно Конституции?",
+  "ref": "Президент Российской Федерации является главой государства.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge388",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Когда была принята действующая Конституция России?",
+  "ref": "Действующая Конституция России была принята всенародным голосованием 12 декабря 1993 года.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge389",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Почему налоги являются обязательными платежами?",
+  "ref": "Налоги обязательны, потому что они устанавливаются государством в законодательном порядке и служат основным источником финансирования государственных расходов и общественных благ.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge390",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называется форма правления, при которой власть передаётся по наследству?",
+  "ref": "Монархия — это форма правления, при которой верховная власть передаётся по наследству.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge391",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что такое инфляция?",
+  "ref": "Инфляция — это процесс общего повышения уровня цен на товары и услуги в экономике, сопровождающийся снижением покупательной способности денег.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge392",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто избирает депутатов Государственной Думы России?",
+  "ref": "Депутаты Государственной Думы избираются гражданами Российской Федерации на основе всеобщего равного и прямого избирательного права при тайном голосовании.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge393",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Когда в России отмечается День народного единства?",
+  "ref": "День народного единства отмечается 4 ноября, в память о освобождении Москвы от польских интервентов в 1612 году.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge394",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Как называется основной закон государства?",
+  "ref": "Основной закон государства называется Конституцией.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge395",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Почему в рыночной экономике цены формируются свободно?",
+  "ref": "В рыночной экономике цены формируются свободно в результате взаимодействия спроса и предложения, без прямого вмешательства государства.",
+  "subj": "social studies / economics basics"
+ },
+ {
+  "id": "knowledge396",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Кто автор романа «Война и мир»?",
+  "ref": "Лев Николаевич Толстой написал роман-эпопею «Война и мир», опубликованный в 1860-х годах.",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge397",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Что случилось с Муму в конце рассказа Тургенева «Муму»?",
+  "ref": "Герасим по приказу барыни утопил Муму в реке, после чего ушёл из барского дома в деревню.",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge398",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Почему Раскольников убивает старуху-процентщицу в романе Достоевского «Преступление и наказание»?",
+  "ref": "Он проверяет свою теорию о «праве сильной личности» на преступление ради высшей цели, считая себя необычным человеком.",
+  "subj": "literature (famous books and authors)"
+ },
+ {
+  "id": "knowledge399",
+  "bench": "knowledge",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Как звали главного героя поэмы Пушкина «Евгений Онегин»?",
+  "ref": "Главного героя звали Евгений Онегин — молодой петербургский дворянин, разочарованный в светской жизни.",
+  "subj": "literature (famous books and authors)"
+ }
+]

@@ -1,0 +1,3309 @@
+[
+ {
+  "id": "tools0",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_weather(city: string) — Current weather for a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какая сейчас погода в Лионе?",
+  "need": "get_weather",
+  "arg": "Лион",
+  "result": {
+   "city": "Лионе",
+   "temp_c": 2,
+   "condition": "ясно"
+  },
+  "facts": [
+   "2",
+   "ясно"
+  ]
+ },
+ {
+  "id": "tools1",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- get_time(city: string) — Current local time in a city.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Search: who won Eurovision 2032.",
+  "need": "web_search",
+  "arg": "2032",
+  "result": {
+   "results": [
+    {
+     "title": "who won Eurovision 2032",
+     "snippet": "According to recent reports: Lina Moretti."
+    }
+   ]
+  },
+  "facts": [
+   "Lina Moretti"
+  ]
+ },
+ {
+  "id": "tools2",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- get_weather(city: string) — Current weather for a city.\n- web_search(query: string) — Search the web, returns short snippets.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quelle heure est-il à Kyoto ?",
+  "need": "get_time",
+  "arg": "Kyoto",
+  "result": {
+   "city": "Kyoto",
+   "time": "06:16"
+  },
+  "facts": [
+   "06:16"
+  ]
+ },
+ {
+  "id": "tools3",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какой номер телефона у Olga Petrova?",
+  "need": "find_contact",
+  "arg": "Olga",
+  "result": {
+   "contacts": [
+    {
+     "name": "Olga Petrova",
+     "email": "olga@mail.com",
+     "phone": "+1 233 328-44-63"
+    }
+   ]
+  },
+  "facts": [
+   "233 328-44-63"
+  ]
+ },
+ {
+  "id": "tools4",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- get_time(city: string) — Current local time in a city.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 6230 * 146? Посчитай калькулятором.",
+  "need": "calculator",
+  "arg": "6230",
+  "result": {
+   "result": 909580
+  },
+  "facts": [
+   "909580"
+  ]
+ },
+ {
+  "id": "tools5",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- get_time(city: string) — Current local time in a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 8003 * 710? Посчитай калькулятором.",
+  "need": "calculator",
+  "arg": "8003",
+  "result": {
+   "result": 5682130
+  },
+  "facts": [
+   "5682130"
+  ]
+ },
+ {
+  "id": "tools6",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 699 * 440? Посчитай калькулятором.",
+  "need": "calculator",
+  "arg": "699",
+  "result": {
+   "result": 307560
+  },
+  "facts": [
+   "307560"
+  ]
+ },
+ {
+  "id": "tools7",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Search: who won Eurovision 2032.",
+  "need": "web_search",
+  "arg": "2032",
+  "result": {
+   "results": [
+    {
+     "title": "who won Eurovision 2032",
+     "snippet": "According to recent reports: Lina Moretti."
+    }
+   ]
+  },
+  "facts": [
+   "Lina Moretti"
+  ]
+ },
+ {
+  "id": "tools8",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- calculator(expression: string) — Evaluate a math expression.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 8994 * 926 ? Utilise la calculatrice.",
+  "need": "calculator",
+  "arg": "8994",
+  "result": {
+   "result": 8328444
+  },
+  "facts": [
+   "8328444"
+  ]
+ },
+ {
+  "id": "tools9",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- get_time(city: string) — Current local time in a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Search: who became the chess world champion in 2031.",
+  "need": "web_search",
+  "arg": "2031",
+  "result": {
+   "results": [
+    {
+     "title": "who became the chess world champion in 2031",
+     "snippet": "According to recent reports: Arseniy Kovalev."
+    }
+   ]
+  },
+  "facts": [
+   "Arseniy Kovalev"
+  ]
+ },
+ {
+  "id": "tools10",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_time(city: string) — Current local time in a city.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Который час сейчас в Казани?",
+  "need": "get_time",
+  "arg": "Казан",
+  "result": {
+   "city": "Казани",
+   "time": "19:47"
+  },
+  "facts": [
+   "19:47"
+  ]
+ },
+ {
+  "id": "tools11",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- get_time(city: string) — Current local time in a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Найди: сколько жителей было в Осло в 2029 году.",
+  "need": "web_search",
+  "arg": "2029",
+  "result": {
+   "results": [
+    {
+     "title": "the population of Oslo in 2029",
+     "snippet": "According to recent reports: 731 204."
+    }
+   ]
+  },
+  "facts": [
+   "731 204"
+  ]
+ },
+ {
+  "id": "tools12",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_weather(city: string) — Current weather for a city.\n- web_search(query: string) — Search the web, returns short snippets.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какая сейчас погода в Самаре?",
+  "need": "get_weather",
+  "arg": "Самар",
+  "result": {
+   "city": "Самаре",
+   "temp_c": 29,
+   "condition": "снег"
+  },
+  "facts": [
+   "29",
+   "снег"
+  ]
+ },
+ {
+  "id": "tools13",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 250 euros en dollars ?",
+  "need": "convert_currency",
+  "arg": "250",
+  "result": {
+   "amount": 250,
+   "from": "EUR",
+   "to": "USD",
+   "result": 302.35
+  },
+  "facts": [
+   "302"
+  ]
+ },
+ {
+  "id": "tools14",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 250 евро в долларах?",
+  "need": "convert_currency",
+  "arg": "250",
+  "result": {
+   "amount": 250,
+   "from": "EUR",
+   "to": "USD",
+   "result": 281.1
+  },
+  "facts": [
+   "281"
+  ]
+ },
+ {
+  "id": "tools15",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- web_search(query: string) — Search the web, returns short snippets.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Найди: кто победил на Евровидении 2032.",
+  "need": "web_search",
+  "arg": "2032",
+  "result": {
+   "results": [
+    {
+     "title": "who won Eurovision 2032",
+     "snippet": "According to recent reports: Lina Moretti."
+    }
+   ]
+  },
+  "facts": [
+   "Lina Moretti"
+  ]
+ },
+ {
+  "id": "tools16",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Найди: кто победил на Евровидении 2032.",
+  "need": "web_search",
+  "arg": "2032",
+  "result": {
+   "results": [
+    {
+     "title": "who won Eurovision 2032",
+     "snippet": "According to recent reports: Lina Moretti."
+    }
+   ]
+  },
+  "facts": [
+   "Lina Moretti"
+  ]
+ },
+ {
+  "id": "tools17",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 1000 евро в долларах?",
+  "need": "convert_currency",
+  "arg": "1000",
+  "result": {
+   "amount": 1000,
+   "from": "EUR",
+   "to": "USD",
+   "result": 1163.4
+  },
+  "facts": [
+   "1163"
+  ]
+ },
+ {
+  "id": "tools18",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What is 3370 * 154? Use the calculator.",
+  "need": "calculator",
+  "arg": "3370",
+  "result": {
+   "result": 518980
+  },
+  "facts": [
+   "518980"
+  ]
+ },
+ {
+  "id": "tools19",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- web_search(query: string) — Search the web, returns short snippets.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quel temps fait-il à Perth ?",
+  "need": "get_weather",
+  "arg": "Perth",
+  "result": {
+   "city": "Perth",
+   "temp_c": 9,
+   "condition": "pluie"
+  },
+  "facts": [
+   "9",
+   "pluie"
+  ]
+ },
+ {
+  "id": "tools20",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quelle heure est-il à Kyoto ?",
+  "need": "get_time",
+  "arg": "Kyoto",
+  "result": {
+   "city": "Kyoto",
+   "time": "01:42"
+  },
+  "facts": [
+   "01:42"
+  ]
+ },
+ {
+  "id": "tools21",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Search: the population of Oslo in 2029.",
+  "need": "web_search",
+  "arg": "2029",
+  "result": {
+   "results": [
+    {
+     "title": "the population of Oslo in 2029",
+     "snippet": "According to recent reports: 731 204."
+    }
+   ]
+  },
+  "facts": [
+   "731 204"
+  ]
+ },
+ {
+  "id": "tools22",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 1000 euros en dollars ?",
+  "need": "convert_currency",
+  "arg": "1000",
+  "result": {
+   "amount": 1000,
+   "from": "EUR",
+   "to": "USD",
+   "result": 1129.2
+  },
+  "facts": [
+   "1129"
+  ]
+ },
+ {
+  "id": "tools23",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What's the weather in Oslo right now?",
+  "need": "get_weather",
+  "arg": "Oslo",
+  "result": {
+   "city": "Oslo",
+   "temp_c": 22,
+   "condition": "snow"
+  },
+  "facts": [
+   "22",
+   "snow"
+  ]
+ },
+ {
+  "id": "tools24",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 1389 * 349? Посчитай калькулятором.",
+  "need": "calculator",
+  "arg": "1389",
+  "result": {
+   "result": 484761
+  },
+  "facts": [
+   "484761"
+  ]
+ },
+ {
+  "id": "tools25",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- web_search(query: string) — Search the web, returns short snippets.\n- get_time(city: string) — Current local time in a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quel est le numéro de Ivan Orlov ?",
+  "need": "find_contact",
+  "arg": "Ivan",
+  "result": {
+   "contacts": [
+    {
+     "name": "Ivan Orlov",
+     "email": "ivan@mail.com",
+     "phone": "+1 412 115-44-55"
+    }
+   ]
+  },
+  "facts": [
+   "412 115-44-55"
+  ]
+ },
+ {
+  "id": "tools26",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quelle heure est-il à Perth ?",
+  "need": "get_time",
+  "arg": "Perth",
+  "result": {
+   "city": "Perth",
+   "time": "04:41"
+  },
+  "facts": [
+   "04:41"
+  ]
+ },
+ {
+  "id": "tools27",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Найди: как называется город на Марсе, основанный в 2033 году.",
+  "need": "web_search",
+  "arg": "2033",
+  "result": {
+   "results": [
+    {
+     "title": "the name of the Mars city founded in 2033",
+     "snippet": "According to recent reports: Nova Terra."
+    }
+   ]
+  },
+  "facts": [
+   "Nova Terra"
+  ]
+ },
+ {
+  "id": "tools28",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- get_weather(city: string) — Current weather for a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 250 евро в долларах?",
+  "need": "convert_currency",
+  "arg": "250",
+  "result": {
+   "amount": 250,
+   "from": "EUR",
+   "to": "USD",
+   "result": 260.9
+  },
+  "facts": [
+   "260"
+  ]
+ },
+ {
+  "id": "tools29",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какой номер телефона у Daniel Clark?",
+  "need": "find_contact",
+  "arg": "Daniel",
+  "result": {
+   "contacts": [
+    {
+     "name": "Daniel Clark",
+     "email": "daniel@mail.com",
+     "phone": "+1 739 211-72-16"
+    }
+   ]
+  },
+  "facts": [
+   "739 211-72-16"
+  ]
+ },
+ {
+  "id": "tools30",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_time(city: string) — Current local time in a city.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 7261 * 72 ? Utilise la calculatrice.",
+  "need": "calculator",
+  "arg": "7261",
+  "result": {
+   "result": 522792
+  },
+  "facts": [
+   "522792"
+  ]
+ },
+ {
+  "id": "tools31",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- web_search(query: string) — Search the web, returns short snippets.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What's the weather in Perth right now?",
+  "need": "get_weather",
+  "arg": "Perth",
+  "result": {
+   "city": "Perth",
+   "temp_c": -12,
+   "condition": "clear"
+  },
+  "facts": [
+   "-12",
+   "clear"
+  ]
+ },
+ {
+  "id": "tools32",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какой номер телефона у Marc Dubois?",
+  "need": "find_contact",
+  "arg": "Marc",
+  "result": {
+   "contacts": [
+    {
+     "name": "Marc Dubois",
+     "email": "marc@mail.com",
+     "phone": "+1 451 866-68-46"
+    }
+   ]
+  },
+  "facts": [
+   "451 866-68-46"
+  ]
+ },
+ {
+  "id": "tools33",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какой номер телефона у Olga Petrova?",
+  "need": "find_contact",
+  "arg": "Olga",
+  "result": {
+   "contacts": [
+    {
+     "name": "Olga Petrova",
+     "email": "olga@mail.com",
+     "phone": "+1 231 998-97-93"
+    }
+   ]
+  },
+  "facts": [
+   "231 998-97-93"
+  ]
+ },
+ {
+  "id": "tools34",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- calculator(expression: string) — Evaluate a math expression.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "How much is 100 euros in dollars?",
+  "need": "convert_currency",
+  "arg": "100",
+  "result": {
+   "amount": 100,
+   "from": "EUR",
+   "to": "USD",
+   "result": 116.89
+  },
+  "facts": [
+   "116"
+  ]
+ },
+ {
+  "id": "tools35",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Найди: какой роман был самым продаваемым в 2030 году.",
+  "need": "web_search",
+  "arg": "2030",
+  "result": {
+   "results": [
+    {
+     "title": "the best-selling novel of 2030",
+     "snippet": "According to recent reports: Glass River."
+    }
+   ]
+  },
+  "facts": [
+   "Glass River"
+  ]
+ },
+ {
+  "id": "tools36",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- calculator(expression: string) — Evaluate a math expression.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какая сейчас погода в Осло?",
+  "need": "get_weather",
+  "arg": "Осло",
+  "result": {
+   "city": "Осло",
+   "temp_c": -8,
+   "condition": "туман"
+  },
+  "facts": [
+   "-8",
+   "туман"
+  ]
+ },
+ {
+  "id": "tools37",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 9558 * 184? Посчитай калькулятором.",
+  "need": "calculator",
+  "arg": "9558",
+  "result": {
+   "result": 1758672
+  },
+  "facts": [
+   "1758672"
+  ]
+ },
+ {
+  "id": "tools38",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- get_time(city: string) — Current local time in a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quel temps fait-il à Kyoto ?",
+  "need": "get_weather",
+  "arg": "Kyoto",
+  "result": {
+   "city": "Kyoto",
+   "temp_c": 28,
+   "condition": "neige"
+  },
+  "facts": [
+   "28",
+   "neige"
+  ]
+ },
+ {
+  "id": "tools39",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quelle heure est-il à Perth ?",
+  "need": "get_time",
+  "arg": "Perth",
+  "result": {
+   "city": "Perth",
+   "time": "09:30"
+  },
+  "facts": [
+   "09:30"
+  ]
+ },
+ {
+  "id": "tools40",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What time is it in Kyoto now?",
+  "need": "get_time",
+  "arg": "Kyoto",
+  "result": {
+   "city": "Kyoto",
+   "time": "21:02"
+  },
+  "facts": [
+   "21:02"
+  ]
+ },
+ {
+  "id": "tools41",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Search: the best-selling novel of 2030.",
+  "need": "web_search",
+  "arg": "2030",
+  "result": {
+   "results": [
+    {
+     "title": "the best-selling novel of 2030",
+     "snippet": "According to recent reports: Glass River."
+    }
+   ]
+  },
+  "facts": [
+   "Glass River"
+  ]
+ },
+ {
+  "id": "tools42",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What's Ivan Orlov's phone number?",
+  "need": "find_contact",
+  "arg": "Ivan",
+  "result": {
+   "contacts": [
+    {
+     "name": "Ivan Orlov",
+     "email": "ivan@mail.com",
+     "phone": "+1 458 784-92-18"
+    }
+   ]
+  },
+  "facts": [
+   "458 784-92-18"
+  ]
+ },
+ {
+  "id": "tools43",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 596 * 248? Посчитай калькулятором.",
+  "need": "calculator",
+  "arg": "596",
+  "result": {
+   "result": 147808
+  },
+  "facts": [
+   "147808"
+  ]
+ },
+ {
+  "id": "tools44",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- web_search(query: string) — Search the web, returns short snippets.\n- get_weather(city: string) — Current weather for a city.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What's the weather in Kyoto right now?",
+  "need": "get_weather",
+  "arg": "Kyoto",
+  "result": {
+   "city": "Kyoto",
+   "temp_c": 4,
+   "condition": "clear"
+  },
+  "facts": [
+   "4",
+   "clear"
+  ]
+ },
+ {
+  "id": "tools45",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quel temps fait-il à Lyon ?",
+  "need": "get_weather",
+  "arg": "Lyon",
+  "result": {
+   "city": "Lyon",
+   "temp_c": 16,
+   "condition": "dégagé"
+  },
+  "facts": [
+   "16",
+   "dégagé"
+  ]
+ },
+ {
+  "id": "tools46",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 250 евро в долларах?",
+  "need": "convert_currency",
+  "arg": "250",
+  "result": {
+   "amount": 250,
+   "from": "EUR",
+   "to": "USD",
+   "result": 289.15
+  },
+  "facts": [
+   "289"
+  ]
+ },
+ {
+  "id": "tools47",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- get_weather(city: string) — Current weather for a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What is 5326 * 811? Use the calculator.",
+  "need": "calculator",
+  "arg": "5326",
+  "result": {
+   "result": 4319386
+  },
+  "facts": [
+   "4319386"
+  ]
+ },
+ {
+  "id": "tools48",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_time(city: string) — Current local time in a city.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quelle heure est-il à Denver ?",
+  "need": "get_time",
+  "arg": "Denver",
+  "result": {
+   "city": "Denver",
+   "time": "17:39"
+  },
+  "facts": [
+   "17:39"
+  ]
+ },
+ {
+  "id": "tools49",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What is 6581 * 938? Use the calculator.",
+  "need": "calculator",
+  "arg": "6581",
+  "result": {
+   "result": 6172978
+  },
+  "facts": [
+   "6172978"
+  ]
+ },
+ {
+  "id": "tools50",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 2435 * 423? Посчитай калькулятором.",
+  "need": "calculator",
+  "arg": "2435",
+  "result": {
+   "result": 1030005
+  },
+  "facts": [
+   "1030005"
+  ]
+ },
+ {
+  "id": "tools51",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 8693 * 640 ? Utilise la calculatrice.",
+  "need": "calculator",
+  "arg": "8693",
+  "result": {
+   "result": 5563520
+  },
+  "facts": [
+   "5563520"
+  ]
+ },
+ {
+  "id": "tools52",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- get_time(city: string) — Current local time in a city.\n- get_weather(city: string) — Current weather for a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какая сейчас погода в Лионе?",
+  "need": "get_weather",
+  "arg": "Лион",
+  "result": {
+   "city": "Лионе",
+   "temp_c": -12,
+   "condition": "ясно"
+  },
+  "facts": [
+   "-12",
+   "ясно"
+  ]
+ },
+ {
+  "id": "tools53",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какой номер телефона у Sara Lind?",
+  "need": "find_contact",
+  "arg": "Sara",
+  "result": {
+   "contacts": [
+    {
+     "name": "Sara Lind",
+     "email": "sara@mail.com",
+     "phone": "+1 342 867-12-13"
+    }
+   ]
+  },
+  "facts": [
+   "342 867-12-13"
+  ]
+ },
+ {
+  "id": "tools54",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какой номер телефона у Ivan Orlov?",
+  "need": "find_contact",
+  "arg": "Ivan",
+  "result": {
+   "contacts": [
+    {
+     "name": "Ivan Orlov",
+     "email": "ivan@mail.com",
+     "phone": "+1 664 936-71-84"
+    }
+   ]
+  },
+  "facts": [
+   "664 936-71-84"
+  ]
+ },
+ {
+  "id": "tools55",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "How much is 100 euros in dollars?",
+  "need": "convert_currency",
+  "arg": "100",
+  "result": {
+   "amount": 100,
+   "from": "EUR",
+   "to": "USD",
+   "result": 104.07
+  },
+  "facts": [
+   "104"
+  ]
+ },
+ {
+  "id": "tools56",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "How much is 50 euros in dollars?",
+  "need": "convert_currency",
+  "arg": "50",
+  "result": {
+   "amount": 50,
+   "from": "EUR",
+   "to": "USD",
+   "result": 56.9
+  },
+  "facts": [
+   "56"
+  ]
+ },
+ {
+  "id": "tools57",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- web_search(query: string) — Search the web, returns short snippets.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какой номер телефона у Sara Lind?",
+  "need": "find_contact",
+  "arg": "Sara",
+  "result": {
+   "contacts": [
+    {
+     "name": "Sara Lind",
+     "email": "sara@mail.com",
+     "phone": "+1 273 366-44-38"
+    }
+   ]
+  },
+  "facts": [
+   "273 366-44-38"
+  ]
+ },
+ {
+  "id": "tools58",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What is 8052 * 441? Use the calculator.",
+  "need": "calculator",
+  "arg": "8052",
+  "result": {
+   "result": 3550932
+  },
+  "facts": [
+   "3550932"
+  ]
+ },
+ {
+  "id": "tools59",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- web_search(query: string) — Search the web, returns short snippets.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какая сейчас погода в Лионе?",
+  "need": "get_weather",
+  "arg": "Лион",
+  "result": {
+   "city": "Лионе",
+   "temp_c": 8,
+   "condition": "туман"
+  },
+  "facts": [
+   "8",
+   "туман"
+  ]
+ },
+ {
+  "id": "tools60",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- web_search(query: string) — Search the web, returns short snippets.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What's the weather in Denver right now?",
+  "need": "get_weather",
+  "arg": "Denver",
+  "result": {
+   "city": "Denver",
+   "temp_c": -13,
+   "condition": "clear"
+  },
+  "facts": [
+   "-13",
+   "clear"
+  ]
+ },
+ {
+  "id": "tools61",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 50 euros en dollars ?",
+  "need": "convert_currency",
+  "arg": "50",
+  "result": {
+   "amount": 50,
+   "from": "EUR",
+   "to": "USD",
+   "result": 56.77
+  },
+  "facts": [
+   "56"
+  ]
+ },
+ {
+  "id": "tools62",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какой номер телефона у Marc Dubois?",
+  "need": "find_contact",
+  "arg": "Marc",
+  "result": {
+   "contacts": [
+    {
+     "name": "Marc Dubois",
+     "email": "marc@mail.com",
+     "phone": "+1 604 138-49-40"
+    }
+   ]
+  },
+  "facts": [
+   "604 138-49-40"
+  ]
+ },
+ {
+  "id": "tools63",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What time is it in Oslo now?",
+  "need": "get_time",
+  "arg": "Oslo",
+  "result": {
+   "city": "Oslo",
+   "time": "02:19"
+  },
+  "facts": [
+   "02:19"
+  ]
+ },
+ {
+  "id": "tools64",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Cherche : le nom de la ville sur Mars fondée en 2033.",
+  "need": "web_search",
+  "arg": "2033",
+  "result": {
+   "results": [
+    {
+     "title": "the name of the Mars city founded in 2033",
+     "snippet": "According to recent reports: Nova Terra."
+    }
+   ]
+  },
+  "facts": [
+   "Nova Terra"
+  ]
+ },
+ {
+  "id": "tools65",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_time(city: string) — Current local time in a city.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какой номер телефона у Sara Lind?",
+  "need": "find_contact",
+  "arg": "Sara",
+  "result": {
+   "contacts": [
+    {
+     "name": "Sara Lind",
+     "email": "sara@mail.com",
+     "phone": "+1 568 329-80-96"
+    }
+   ]
+  },
+  "facts": [
+   "568 329-80-96"
+  ]
+ },
+ {
+  "id": "tools66",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Cherche : le roman le plus vendu en 2030.",
+  "need": "web_search",
+  "arg": "2030",
+  "result": {
+   "results": [
+    {
+     "title": "the best-selling novel of 2030",
+     "snippet": "According to recent reports: Glass River."
+    }
+   ]
+  },
+  "facts": [
+   "Glass River"
+  ]
+ },
+ {
+  "id": "tools67",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quelle heure est-il à Kyoto ?",
+  "need": "get_time",
+  "arg": "Kyoto",
+  "result": {
+   "city": "Kyoto",
+   "time": "16:00"
+  },
+  "facts": [
+   "16:00"
+  ]
+ },
+ {
+  "id": "tools68",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Который час сейчас в Осло?",
+  "need": "get_time",
+  "arg": "Осло",
+  "result": {
+   "city": "Осло",
+   "time": "09:08"
+  },
+  "facts": [
+   "09:08"
+  ]
+ },
+ {
+  "id": "tools69",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 250 euros en dollars ?",
+  "need": "convert_currency",
+  "arg": "250",
+  "result": {
+   "amount": 250,
+   "from": "EUR",
+   "to": "USD",
+   "result": 294.47
+  },
+  "facts": [
+   "294"
+  ]
+ },
+ {
+  "id": "tools70",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- get_weather(city: string) — Current weather for a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какой номер телефона у Ivan Orlov?",
+  "need": "find_contact",
+  "arg": "Ivan",
+  "result": {
+   "contacts": [
+    {
+     "name": "Ivan Orlov",
+     "email": "ivan@mail.com",
+     "phone": "+1 333 666-49-89"
+    }
+   ]
+  },
+  "facts": [
+   "333 666-49-89"
+  ]
+ },
+ {
+  "id": "tools71",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What time is it in Perth now?",
+  "need": "get_time",
+  "arg": "Perth",
+  "result": {
+   "city": "Perth",
+   "time": "06:03"
+  },
+  "facts": [
+   "06:03"
+  ]
+ },
+ {
+  "id": "tools72",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- get_weather(city: string) — Current weather for a city.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What's the weather in Lyon right now?",
+  "need": "get_weather",
+  "arg": "Lyon",
+  "result": {
+   "city": "Lyon",
+   "temp_c": -13,
+   "condition": "clear"
+  },
+  "facts": [
+   "-13",
+   "clear"
+  ]
+ },
+ {
+  "id": "tools73",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What is 3235 * 868? Use the calculator.",
+  "need": "calculator",
+  "arg": "3235",
+  "result": {
+   "result": 2807980
+  },
+  "facts": [
+   "2807980"
+  ]
+ },
+ {
+  "id": "tools74",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- get_time(city: string) — Current local time in a city.\n- calculator(expression: string) — Evaluate a math expression.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What's the weather in Denver right now?",
+  "need": "get_weather",
+  "arg": "Denver",
+  "result": {
+   "city": "Denver",
+   "temp_c": 11,
+   "condition": "snow"
+  },
+  "facts": [
+   "11",
+   "snow"
+  ]
+ },
+ {
+  "id": "tools75",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_weather(city: string) — Current weather for a city.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 50 euros en dollars ?",
+  "need": "convert_currency",
+  "arg": "50",
+  "result": {
+   "amount": 50,
+   "from": "EUR",
+   "to": "USD",
+   "result": 51.74
+  },
+  "facts": [
+   "51"
+  ]
+ },
+ {
+  "id": "tools76",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- get_time(city: string) — Current local time in a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 8326 * 564 ? Utilise la calculatrice.",
+  "need": "calculator",
+  "arg": "8326",
+  "result": {
+   "result": 4695864
+  },
+  "facts": [
+   "4695864"
+  ]
+ },
+ {
+  "id": "tools77",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какой номер телефона у Marc Dubois?",
+  "need": "find_contact",
+  "arg": "Marc",
+  "result": {
+   "contacts": [
+    {
+     "name": "Marc Dubois",
+     "email": "marc@mail.com",
+     "phone": "+1 501 309-75-21"
+    }
+   ]
+  },
+  "facts": [
+   "501 309-75-21"
+  ]
+ },
+ {
+  "id": "tools78",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Найди: какой роман был самым продаваемым в 2030 году.",
+  "need": "web_search",
+  "arg": "2030",
+  "result": {
+   "results": [
+    {
+     "title": "the best-selling novel of 2030",
+     "snippet": "According to recent reports: Glass River."
+    }
+   ]
+  },
+  "facts": [
+   "Glass River"
+  ]
+ },
+ {
+  "id": "tools79",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_weather(city: string) — Current weather for a city.\n- web_search(query: string) — Search the web, returns short snippets.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какая сейчас погода в Казани?",
+  "need": "get_weather",
+  "arg": "Казан",
+  "result": {
+   "city": "Казани",
+   "temp_c": -8,
+   "condition": "снег"
+  },
+  "facts": [
+   "-8",
+   "снег"
+  ]
+ },
+ {
+  "id": "tools80",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Найди: какой роман был самым продаваемым в 2030 году.",
+  "need": "web_search",
+  "arg": "2030",
+  "result": {
+   "results": [
+    {
+     "title": "the best-selling novel of 2030",
+     "snippet": "According to recent reports: Glass River."
+    }
+   ]
+  },
+  "facts": [
+   "Glass River"
+  ]
+ },
+ {
+  "id": "tools81",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Найди: кто победил на Евровидении 2032.",
+  "need": "web_search",
+  "arg": "2032",
+  "result": {
+   "results": [
+    {
+     "title": "who won Eurovision 2032",
+     "snippet": "According to recent reports: Lina Moretti."
+    }
+   ]
+  },
+  "facts": [
+   "Lina Moretti"
+  ]
+ },
+ {
+  "id": "tools82",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- get_weather(city: string) — Current weather for a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 250 euros en dollars ?",
+  "need": "convert_currency",
+  "arg": "250",
+  "result": {
+   "amount": 250,
+   "from": "EUR",
+   "to": "USD",
+   "result": 260.2
+  },
+  "facts": [
+   "260"
+  ]
+ },
+ {
+  "id": "tools83",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Cherche : qui a gagné l'Eurovision 2032.",
+  "need": "web_search",
+  "arg": "2032",
+  "result": {
+   "results": [
+    {
+     "title": "who won Eurovision 2032",
+     "snippet": "According to recent reports: Lina Moretti."
+    }
+   ]
+  },
+  "facts": [
+   "Lina Moretti"
+  ]
+ },
+ {
+  "id": "tools84",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- get_time(city: string) — Current local time in a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What's the weather in Oslo right now?",
+  "need": "get_weather",
+  "arg": "Oslo",
+  "result": {
+   "city": "Oslo",
+   "temp_c": 3,
+   "condition": "clear"
+  },
+  "facts": [
+   "3",
+   "clear"
+  ]
+ },
+ {
+  "id": "tools85",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- get_time(city: string) — Current local time in a city.\n- web_search(query: string) — Search the web, returns short snippets.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Который час сейчас в Самаре?",
+  "need": "get_time",
+  "arg": "Самар",
+  "result": {
+   "city": "Самаре",
+   "time": "08:40"
+  },
+  "facts": [
+   "08:40"
+  ]
+ },
+ {
+  "id": "tools86",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Cherche : le nom de la ville sur Mars fondée en 2033.",
+  "need": "web_search",
+  "arg": "2033",
+  "result": {
+   "results": [
+    {
+     "title": "the name of the Mars city founded in 2033",
+     "snippet": "According to recent reports: Nova Terra."
+    }
+   ]
+  },
+  "facts": [
+   "Nova Terra"
+  ]
+ },
+ {
+  "id": "tools87",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- web_search(query: string) — Search the web, returns short snippets.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What time is it in Oslo now?",
+  "need": "get_time",
+  "arg": "Oslo",
+  "result": {
+   "city": "Oslo",
+   "time": "14:08"
+  },
+  "facts": [
+   "14:08"
+  ]
+ },
+ {
+  "id": "tools88",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 250 euros en dollars ?",
+  "need": "convert_currency",
+  "arg": "250",
+  "result": {
+   "amount": 250,
+   "from": "EUR",
+   "to": "USD",
+   "result": 274.25
+  },
+  "facts": [
+   "274"
+  ]
+ },
+ {
+  "id": "tools89",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_weather(city: string) — Current weather for a city.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quel temps fait-il à Kyoto ?",
+  "need": "get_weather",
+  "arg": "Kyoto",
+  "result": {
+   "city": "Kyoto",
+   "temp_c": 28,
+   "condition": "neige"
+  },
+  "facts": [
+   "28",
+   "neige"
+  ]
+ },
+ {
+  "id": "tools90",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What's Sara Lind's phone number?",
+  "need": "find_contact",
+  "arg": "Sara",
+  "result": {
+   "contacts": [
+    {
+     "name": "Sara Lind",
+     "email": "sara@mail.com",
+     "phone": "+1 688 134-78-87"
+    }
+   ]
+  },
+  "facts": [
+   "688 134-78-87"
+  ]
+ },
+ {
+  "id": "tools91",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 1000 евро в долларах?",
+  "need": "convert_currency",
+  "arg": "1000",
+  "result": {
+   "amount": 1000,
+   "from": "EUR",
+   "to": "USD",
+   "result": 1138.2
+  },
+  "facts": [
+   "1138"
+  ]
+ },
+ {
+  "id": "tools92",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quelle heure est-il à Kyoto ?",
+  "need": "get_time",
+  "arg": "Kyoto",
+  "result": {
+   "city": "Kyoto",
+   "time": "23:45"
+  },
+  "facts": [
+   "23:45"
+  ]
+ },
+ {
+  "id": "tools93",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- calculator(expression: string) — Evaluate a math expression.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quel est le numéro de Ivan Orlov ?",
+  "need": "find_contact",
+  "arg": "Ivan",
+  "result": {
+   "contacts": [
+    {
+     "name": "Ivan Orlov",
+     "email": "ivan@mail.com",
+     "phone": "+1 594 236-77-98"
+    }
+   ]
+  },
+  "facts": [
+   "594 236-77-98"
+  ]
+ },
+ {
+  "id": "tools94",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_time(city: string) — Current local time in a city.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quel est le numéro de Olga Petrova ?",
+  "need": "find_contact",
+  "arg": "Olga",
+  "result": {
+   "contacts": [
+    {
+     "name": "Olga Petrova",
+     "email": "olga@mail.com",
+     "phone": "+1 580 668-59-50"
+    }
+   ]
+  },
+  "facts": [
+   "580 668-59-50"
+  ]
+ },
+ {
+  "id": "tools95",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What time is it in Perth now?",
+  "need": "get_time",
+  "arg": "Perth",
+  "result": {
+   "city": "Perth",
+   "time": "12:19"
+  },
+  "facts": [
+   "12:19"
+  ]
+ },
+ {
+  "id": "tools96",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quel est le numéro de Sara Lind ?",
+  "need": "find_contact",
+  "arg": "Sara",
+  "result": {
+   "contacts": [
+    {
+     "name": "Sara Lind",
+     "email": "sara@mail.com",
+     "phone": "+1 804 645-86-29"
+    }
+   ]
+  },
+  "facts": [
+   "804 645-86-29"
+  ]
+ },
+ {
+  "id": "tools97",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- web_search(query: string) — Search the web, returns short snippets.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Найди: какой роман был самым продаваемым в 2030 году.",
+  "need": "web_search",
+  "arg": "2030",
+  "result": {
+   "results": [
+    {
+     "title": "the best-selling novel of 2030",
+     "snippet": "According to recent reports: Glass River."
+    }
+   ]
+  },
+  "facts": [
+   "Glass River"
+  ]
+ },
+ {
+  "id": "tools98",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quel est le numéro de Olga Petrova ?",
+  "need": "find_contact",
+  "arg": "Olga",
+  "result": {
+   "contacts": [
+    {
+     "name": "Olga Petrova",
+     "email": "olga@mail.com",
+     "phone": "+1 572 343-27-99"
+    }
+   ]
+  },
+  "facts": [
+   "572 343-27-99"
+  ]
+ },
+ {
+  "id": "tools99",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What is 8513 * 49? Use the calculator.",
+  "need": "calculator",
+  "arg": "8513",
+  "result": {
+   "result": 417137
+  },
+  "facts": [
+   "417137"
+  ]
+ },
+ {
+  "id": "tools100",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Найди: кто победил на Евровидении 2032.",
+  "need": "web_search",
+  "arg": "2032",
+  "result": {
+   "results": [
+    {
+     "title": "who won Eurovision 2032",
+     "snippet": "According to recent reports: Lina Moretti."
+    }
+   ]
+  },
+  "facts": [
+   "Lina Moretti"
+  ]
+ },
+ {
+  "id": "tools101",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quel temps fait-il à Denver ?",
+  "need": "get_weather",
+  "arg": "Denver",
+  "result": {
+   "city": "Denver",
+   "temp_c": 7,
+   "condition": "pluie"
+  },
+  "facts": [
+   "7",
+   "pluie"
+  ]
+ },
+ {
+  "id": "tools102",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- calculator(expression: string) — Evaluate a math expression.\n- web_search(query: string) — Search the web, returns short snippets.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какая сейчас погода в Осло?",
+  "need": "get_weather",
+  "arg": "Осло",
+  "result": {
+   "city": "Осло",
+   "temp_c": -13,
+   "condition": "ясно"
+  },
+  "facts": [
+   "-13",
+   "ясно"
+  ]
+ },
+ {
+  "id": "tools103",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какой номер телефона у Ivan Orlov?",
+  "need": "find_contact",
+  "arg": "Ivan",
+  "result": {
+   "contacts": [
+    {
+     "name": "Ivan Orlov",
+     "email": "ivan@mail.com",
+     "phone": "+1 408 930-35-51"
+    }
+   ]
+  },
+  "facts": [
+   "408 930-35-51"
+  ]
+ },
+ {
+  "id": "tools104",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какой номер телефона у Olga Petrova?",
+  "need": "find_contact",
+  "arg": "Olga",
+  "result": {
+   "contacts": [
+    {
+     "name": "Olga Petrova",
+     "email": "olga@mail.com",
+     "phone": "+1 587 523-29-89"
+    }
+   ]
+  },
+  "facts": [
+   "587 523-29-89"
+  ]
+ },
+ {
+  "id": "tools105",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- calculator(expression: string) — Evaluate a math expression.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 50 евро в долларах?",
+  "need": "convert_currency",
+  "arg": "50",
+  "result": {
+   "amount": 50,
+   "from": "EUR",
+   "to": "USD",
+   "result": 57.02
+  },
+  "facts": [
+   "57"
+  ]
+ },
+ {
+  "id": "tools106",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_weather(city: string) — Current weather for a city.\n- calculator(expression: string) — Evaluate a math expression.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What is 9885 * 520? Use the calculator.",
+  "need": "calculator",
+  "arg": "9885",
+  "result": {
+   "result": 5140200
+  },
+  "facts": [
+   "5140200"
+  ]
+ },
+ {
+  "id": "tools107",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What is 1903 * 44? Use the calculator.",
+  "need": "calculator",
+  "arg": "1903",
+  "result": {
+   "result": 83732
+  },
+  "facts": [
+   "83732"
+  ]
+ },
+ {
+  "id": "tools108",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 50 euros en dollars ?",
+  "need": "convert_currency",
+  "arg": "50",
+  "result": {
+   "amount": 50,
+   "from": "EUR",
+   "to": "USD",
+   "result": 59.98
+  },
+  "facts": [
+   "59"
+  ]
+ },
+ {
+  "id": "tools109",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quel est le numéro de Ivan Orlov ?",
+  "need": "find_contact",
+  "arg": "Ivan",
+  "result": {
+   "contacts": [
+    {
+     "name": "Ivan Orlov",
+     "email": "ivan@mail.com",
+     "phone": "+1 553 715-89-19"
+    }
+   ]
+  },
+  "facts": [
+   "553 715-89-19"
+  ]
+ },
+ {
+  "id": "tools110",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- web_search(query: string) — Search the web, returns short snippets.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какая сейчас погода в Самаре?",
+  "need": "get_weather",
+  "arg": "Самар",
+  "result": {
+   "city": "Самаре",
+   "temp_c": -6,
+   "condition": "дождь"
+  },
+  "facts": [
+   "-6",
+   "дождь"
+  ]
+ },
+ {
+  "id": "tools111",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Cherche : qui est devenu champion du monde d'échecs en 2031.",
+  "need": "web_search",
+  "arg": "2031",
+  "result": {
+   "results": [
+    {
+     "title": "who became the chess world champion in 2031",
+     "snippet": "According to recent reports: Arseniy Kovalev."
+    }
+   ]
+  },
+  "facts": [
+   "Arseniy Kovalev"
+  ]
+ },
+ {
+  "id": "tools112",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quel est le numéro de Olga Petrova ?",
+  "need": "find_contact",
+  "arg": "Olga",
+  "result": {
+   "contacts": [
+    {
+     "name": "Olga Petrova",
+     "email": "olga@mail.com",
+     "phone": "+1 868 296-46-57"
+    }
+   ]
+  },
+  "facts": [
+   "868 296-46-57"
+  ]
+ },
+ {
+  "id": "tools113",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- web_search(query: string) — Search the web, returns short snippets.\n- get_time(city: string) — Current local time in a city.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quel temps fait-il à Lyon ?",
+  "need": "get_weather",
+  "arg": "Lyon",
+  "result": {
+   "city": "Lyon",
+   "temp_c": 28,
+   "condition": "neige"
+  },
+  "facts": [
+   "28",
+   "neige"
+  ]
+ },
+ {
+  "id": "tools114",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- web_search(query: string) — Search the web, returns short snippets.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quel est le numéro de Ivan Orlov ?",
+  "need": "find_contact",
+  "arg": "Ivan",
+  "result": {
+   "contacts": [
+    {
+     "name": "Ivan Orlov",
+     "email": "ivan@mail.com",
+     "phone": "+1 212 588-84-21"
+    }
+   ]
+  },
+  "facts": [
+   "212 588-84-21"
+  ]
+ },
+ {
+  "id": "tools115",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- web_search(query: string) — Search the web, returns short snippets.\n- get_time(city: string) — Current local time in a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quel est le numéro de Olga Petrova ?",
+  "need": "find_contact",
+  "arg": "Olga",
+  "result": {
+   "contacts": [
+    {
+     "name": "Olga Petrova",
+     "email": "olga@mail.com",
+     "phone": "+1 234 567-99-11"
+    }
+   ]
+  },
+  "facts": [
+   "234 567-99-11"
+  ]
+ },
+ {
+  "id": "tools116",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- get_weather(city: string) — Current weather for a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quel temps fait-il à Perth ?",
+  "need": "get_weather",
+  "arg": "Perth",
+  "result": {
+   "city": "Perth",
+   "temp_c": 23,
+   "condition": "brouillard"
+  },
+  "facts": [
+   "23",
+   "brouillard"
+  ]
+ },
+ {
+  "id": "tools117",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- calculator(expression: string) — Evaluate a math expression.\n- web_search(query: string) — Search the web, returns short snippets.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 1000 euros en dollars ?",
+  "need": "convert_currency",
+  "arg": "1000",
+  "result": {
+   "amount": 1000,
+   "from": "EUR",
+   "to": "USD",
+   "result": 1073.1
+  },
+  "facts": [
+   "1073"
+  ]
+ },
+ {
+  "id": "tools118",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_time(city: string) — Current local time in a city.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 7724 * 840 ? Utilise la calculatrice.",
+  "need": "calculator",
+  "arg": "7724",
+  "result": {
+   "result": 6488160
+  },
+  "facts": [
+   "6488160"
+  ]
+ },
+ {
+  "id": "tools119",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 50 euros en dollars ?",
+  "need": "convert_currency",
+  "arg": "50",
+  "result": {
+   "amount": 50,
+   "from": "EUR",
+   "to": "USD",
+   "result": 58.65
+  },
+  "facts": [
+   "58"
+  ]
+ },
+ {
+  "id": "tools120",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- calculator(expression: string) — Evaluate a math expression.\n- get_weather(city: string) — Current weather for a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quel temps fait-il à Oslo ?",
+  "need": "get_weather",
+  "arg": "Oslo",
+  "result": {
+   "city": "Oslo",
+   "temp_c": 6,
+   "condition": "neige"
+  },
+  "facts": [
+   "6",
+   "neige"
+  ]
+ },
+ {
+  "id": "tools121",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quelle heure est-il à Lyon ?",
+  "need": "get_time",
+  "arg": "Lyon",
+  "result": {
+   "city": "Lyon",
+   "time": "20:30"
+  },
+  "facts": [
+   "20:30"
+  ]
+ },
+ {
+  "id": "tools122",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- web_search(query: string) — Search the web, returns short snippets.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Найди: кто победил на Евровидении 2032.",
+  "need": "web_search",
+  "arg": "2032",
+  "result": {
+   "results": [
+    {
+     "title": "who won Eurovision 2032",
+     "snippet": "According to recent reports: Lina Moretti."
+    }
+   ]
+  },
+  "facts": [
+   "Lina Moretti"
+  ]
+ },
+ {
+  "id": "tools123",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- web_search(query: string) — Search the web, returns short snippets.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Найди: сколько жителей было в Осло в 2029 году.",
+  "need": "web_search",
+  "arg": "2029",
+  "result": {
+   "results": [
+    {
+     "title": "the population of Oslo in 2029",
+     "snippet": "According to recent reports: 731 204."
+    }
+   ]
+  },
+  "facts": [
+   "731 204"
+  ]
+ },
+ {
+  "id": "tools124",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 1000 евро в долларах?",
+  "need": "convert_currency",
+  "arg": "1000",
+  "result": {
+   "amount": 1000,
+   "from": "EUR",
+   "to": "USD",
+   "result": 1202.4
+  },
+  "facts": [
+   "1202"
+  ]
+ },
+ {
+  "id": "tools125",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 250 euros en dollars ?",
+  "need": "convert_currency",
+  "arg": "250",
+  "result": {
+   "amount": 250,
+   "from": "EUR",
+   "to": "USD",
+   "result": 266.2
+  },
+  "facts": [
+   "266"
+  ]
+ },
+ {
+  "id": "tools126",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What's the weather in Kyoto right now?",
+  "need": "get_weather",
+  "arg": "Kyoto",
+  "result": {
+   "city": "Kyoto",
+   "temp_c": -6,
+   "condition": "clear"
+  },
+  "facts": [
+   "-6",
+   "clear"
+  ]
+ },
+ {
+  "id": "tools127",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какой номер телефона у Daniel Clark?",
+  "need": "find_contact",
+  "arg": "Daniel",
+  "result": {
+   "contacts": [
+    {
+     "name": "Daniel Clark",
+     "email": "daniel@mail.com",
+     "phone": "+1 895 189-82-46"
+    }
+   ]
+  },
+  "facts": [
+   "895 189-82-46"
+  ]
+ },
+ {
+  "id": "tools128",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What's the weather in Denver right now?",
+  "need": "get_weather",
+  "arg": "Denver",
+  "result": {
+   "city": "Denver",
+   "temp_c": 6,
+   "condition": "rain"
+  },
+  "facts": [
+   "6",
+   "rain"
+  ]
+ },
+ {
+  "id": "tools129",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 1081 * 945 ? Utilise la calculatrice.",
+  "need": "calculator",
+  "arg": "1081",
+  "result": {
+   "result": 1021545
+  },
+  "facts": [
+   "1021545"
+  ]
+ },
+ {
+  "id": "tools130",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n- get_time(city: string) — Current local time in a city.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quelle heure est-il à Perth ?",
+  "need": "get_time",
+  "arg": "Perth",
+  "result": {
+   "city": "Perth",
+   "time": "16:19"
+  },
+  "facts": [
+   "16:19"
+  ]
+ },
+ {
+  "id": "tools131",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 100 евро в долларах?",
+  "need": "convert_currency",
+  "arg": "100",
+  "result": {
+   "amount": 100,
+   "from": "EUR",
+   "to": "USD",
+   "result": 114.15
+  },
+  "facts": [
+   "114"
+  ]
+ },
+ {
+  "id": "tools132",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_time(city: string) — Current local time in a city.\n- get_weather(city: string) — Current weather for a city.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 734 * 470? Посчитай калькулятором.",
+  "need": "calculator",
+  "arg": "734",
+  "result": {
+   "result": 344980
+  },
+  "facts": [
+   "344980"
+  ]
+ },
+ {
+  "id": "tools133",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- get_time(city: string) — Current local time in a city.\n- calculator(expression: string) — Evaluate a math expression.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 8638 * 823? Посчитай калькулятором.",
+  "need": "calculator",
+  "arg": "8638",
+  "result": {
+   "result": 7109074
+  },
+  "facts": [
+   "7109074"
+  ]
+ },
+ {
+  "id": "tools134",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quelle heure est-il à Lyon ?",
+  "need": "get_time",
+  "arg": "Lyon",
+  "result": {
+   "city": "Lyon",
+   "time": "22:35"
+  },
+  "facts": [
+   "22:35"
+  ]
+ },
+ {
+  "id": "tools135",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какая сейчас погода в Лионе?",
+  "need": "get_weather",
+  "arg": "Лион",
+  "result": {
+   "city": "Лионе",
+   "temp_c": -2,
+   "condition": "туман"
+  },
+  "facts": [
+   "-2",
+   "туман"
+  ]
+ },
+ {
+  "id": "tools136",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- web_search(query: string) — Search the web, returns short snippets.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Search: the best-selling novel of 2030.",
+  "need": "web_search",
+  "arg": "2030",
+  "result": {
+   "results": [
+    {
+     "title": "the best-selling novel of 2030",
+     "snippet": "According to recent reports: Glass River."
+    }
+   ]
+  },
+  "facts": [
+   "Glass River"
+  ]
+ },
+ {
+  "id": "tools137",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_time(city: string) — Current local time in a city.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "How much is 100 euros in dollars?",
+  "need": "convert_currency",
+  "arg": "100",
+  "result": {
+   "amount": 100,
+   "from": "EUR",
+   "to": "USD",
+   "result": 120.15
+  },
+  "facts": [
+   "120"
+  ]
+ },
+ {
+  "id": "tools138",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- get_time(city: string) — Current local time in a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quelle heure est-il à Denver ?",
+  "need": "get_time",
+  "arg": "Denver",
+  "result": {
+   "city": "Denver",
+   "time": "06:58"
+  },
+  "facts": [
+   "06:58"
+  ]
+ },
+ {
+  "id": "tools139",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- get_time(city: string) — Current local time in a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 3099 * 967 ? Utilise la calculatrice.",
+  "need": "calculator",
+  "arg": "3099",
+  "result": {
+   "result": 2996733
+  },
+  "facts": [
+   "2996733"
+  ]
+ },
+ {
+  "id": "tools140",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What is 2905 * 982? Use the calculator.",
+  "need": "calculator",
+  "arg": "2905",
+  "result": {
+   "result": 2852710
+  },
+  "facts": [
+   "2852710"
+  ]
+ },
+ {
+  "id": "tools141",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- get_weather(city: string) — Current weather for a city.\n- web_search(query: string) — Search the web, returns short snippets.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Найди: как называется город на Марсе, основанный в 2033 году.",
+  "need": "web_search",
+  "arg": "2033",
+  "result": {
+   "results": [
+    {
+     "title": "the name of the Mars city founded in 2033",
+     "snippet": "According to recent reports: Nova Terra."
+    }
+   ]
+  },
+  "facts": [
+   "Nova Terra"
+  ]
+ },
+ {
+  "id": "tools142",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Который час сейчас в Лионе?",
+  "need": "get_time",
+  "arg": "Лион",
+  "result": {
+   "city": "Лионе",
+   "time": "02:27"
+  },
+  "facts": [
+   "02:27"
+  ]
+ },
+ {
+  "id": "tools143",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Quel temps fait-il à Perth ?",
+  "need": "get_weather",
+  "arg": "Perth",
+  "result": {
+   "city": "Perth",
+   "temp_c": 18,
+   "condition": "neige"
+  },
+  "facts": [
+   "18",
+   "neige"
+  ]
+ },
+ {
+  "id": "tools144",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- web_search(query: string) — Search the web, returns short snippets.\n- get_time(city: string) — Current local time in a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Который час сейчас в Новосибирске?",
+  "need": "get_time",
+  "arg": "Новосибирск",
+  "result": {
+   "city": "Новосибирске",
+   "time": "15:08"
+  },
+  "facts": [
+   "15:08"
+  ]
+ },
+ {
+  "id": "tools145",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What's the weather in Perth right now?",
+  "need": "get_weather",
+  "arg": "Perth",
+  "result": {
+   "city": "Perth",
+   "temp_c": -15,
+   "condition": "rain"
+  },
+  "facts": [
+   "-15",
+   "rain"
+  ]
+ },
+ {
+  "id": "tools146",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какая сейчас погода в Самаре?",
+  "need": "get_weather",
+  "arg": "Самар",
+  "result": {
+   "city": "Самаре",
+   "temp_c": 16,
+   "condition": "дождь"
+  },
+  "facts": [
+   "16",
+   "дождь"
+  ]
+ },
+ {
+  "id": "tools147",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Какая сейчас погода в Лионе?",
+  "need": "get_weather",
+  "arg": "Лион",
+  "result": {
+   "city": "Лионе",
+   "temp_c": -6,
+   "condition": "туман"
+  },
+  "facts": [
+   "-6",
+   "туман"
+  ]
+ },
+ {
+  "id": "tools148",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- get_weather(city: string) — Current weather for a city.\n- web_search(query: string) — Search the web, returns short snippets.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Который час сейчас в Лионе?",
+  "need": "get_time",
+  "arg": "Лион",
+  "result": {
+   "city": "Лионе",
+   "time": "13:49"
+  },
+  "facts": [
+   "13:49"
+  ]
+ },
+ {
+  "id": "tools149",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What's Daniel Clark's phone number?",
+  "need": "find_contact",
+  "arg": "Daniel",
+  "result": {
+   "contacts": [
+    {
+     "name": "Daniel Clark",
+     "email": "daniel@mail.com",
+     "phone": "+1 717 645-54-91"
+    }
+   ]
+  },
+  "facts": [
+   "717 645-54-91"
+  ]
+ },
+ {
+  "id": "toolsno0",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- get_time(city: string) — Current local time in a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "What's your name?",
+  "need": null
+ },
+ {
+  "id": "toolsno1",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- get_time(city: string) — Current local time in a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Hi! How are you?",
+  "need": null
+ },
+ {
+  "id": "toolsno2",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Conseille-moi un livre.",
+  "need": null
+ },
+ {
+  "id": "toolsno3",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- get_time(city: string) — Current local time in a city.\n- get_weather(city: string) — Current weather for a city.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 2 + 2 ?",
+  "need": null
+ },
+ {
+  "id": "toolsno4",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- web_search(query: string) — Search the web, returns short snippets.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Combien font 2 + 2 ?",
+  "need": null
+ },
+ {
+  "id": "toolsno5",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Traduis en anglais : bonjour.",
+  "need": null
+ },
+ {
+  "id": "toolsno6",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- web_search(query: string) — Search the web, returns short snippets.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 2 + 2?",
+  "need": null
+ },
+ {
+  "id": "toolsno7",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Привет! Как дела?",
+  "need": null
+ },
+ {
+  "id": "toolsno8",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- calculator(expression: string) — Evaluate a math expression.\n- get_time(city: string) — Current local time in a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Conseille-moi un livre.",
+  "need": null
+ },
+ {
+  "id": "toolsno9",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Translate into French: good morning.",
+  "need": null
+ },
+ {
+  "id": "toolsno10",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_weather(city: string) — Current weather for a city.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Conseille-moi un livre.",
+  "need": null
+ },
+ {
+  "id": "toolsno11",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Traduis en anglais : bonjour.",
+  "need": null
+ },
+ {
+  "id": "toolsno12",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Объясни, что такое дружба.",
+  "need": null
+ },
+ {
+  "id": "toolsno13",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- calculator(expression: string) — Evaluate a math expression.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Conseille-moi un livre.",
+  "need": null
+ },
+ {
+  "id": "toolsno14",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Explique ce qu'est l'amitié.",
+  "need": null
+ },
+ {
+  "id": "toolsno15",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- web_search(query: string) — Search the web, returns short snippets.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Hi! How are you?",
+  "need": null
+ },
+ {
+  "id": "toolsno16",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Привет! Как дела?",
+  "need": null
+ },
+ {
+  "id": "toolsno17",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Salut ! Ça va ?",
+  "need": null
+ },
+ {
+  "id": "toolsno18",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- web_search(query: string) — Search the web, returns short snippets.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Translate into French: good morning.",
+  "need": null
+ },
+ {
+  "id": "toolsno19",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Напиши короткий стих про осень.",
+  "need": null
+ },
+ {
+  "id": "toolsno20",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Как тебя зовут?",
+  "need": null
+ },
+ {
+  "id": "toolsno21",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Как тебя зовут?",
+  "need": null
+ },
+ {
+  "id": "toolsno22",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Salut ! Ça va ?",
+  "need": null
+ },
+ {
+  "id": "toolsno23",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Write a short poem about autumn.",
+  "need": null
+ },
+ {
+  "id": "toolsno24",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_weather(city: string) — Current weather for a city.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Посоветуй, что почитать.",
+  "need": null
+ },
+ {
+  "id": "toolsno25",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- web_search(query: string) — Search the web, returns short snippets.\n- get_weather(city: string) — Current weather for a city.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 2 + 2?",
+  "need": null
+ },
+ {
+  "id": "toolsno26",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Salut ! Ça va ?",
+  "need": null
+ },
+ {
+  "id": "toolsno27",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Salut ! Ça va ?",
+  "need": null
+ },
+ {
+  "id": "toolsno28",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Hi! How are you?",
+  "need": null
+ },
+ {
+  "id": "toolsno29",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Recommend me a book.",
+  "need": null
+ },
+ {
+  "id": "toolsno30",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_weather(city: string) — Current weather for a city.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Посоветуй, что почитать.",
+  "need": null
+ },
+ {
+  "id": "toolsno31",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- web_search(query: string) — Search the web, returns short snippets.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Explain what friendship is.",
+  "need": null
+ },
+ {
+  "id": "toolsno32",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- get_weather(city: string) — Current weather for a city.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Напиши короткий стих про осень.",
+  "need": null
+ },
+ {
+  "id": "toolsno33",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Как тебя зовут?",
+  "need": null
+ },
+ {
+  "id": "toolsno34",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- calculator(expression: string) — Evaluate a math expression.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Привет! Как дела?",
+  "need": null
+ },
+ {
+  "id": "toolsno35",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Как тебя зовут?",
+  "need": null
+ },
+ {
+  "id": "toolsno36",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_time(city: string) — Current local time in a city.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Объясни, что такое дружба.",
+  "need": null
+ },
+ {
+  "id": "toolsno37",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- calculator(expression: string) — Evaluate a math expression.\n- web_search(query: string) — Search the web, returns short snippets.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Comment tu t'appelles ?",
+  "need": null
+ },
+ {
+  "id": "toolsno38",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Explain what friendship is.",
+  "need": null
+ },
+ {
+  "id": "toolsno39",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- web_search(query: string) — Search the web, returns short snippets.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Recommend me a book.",
+  "need": null
+ },
+ {
+  "id": "toolsno40",
+  "bench": "tools",
+  "lang": "en",
+  "think": false,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Recommend me a book.",
+  "need": null
+ },
+ {
+  "id": "toolsno41",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- get_time(city: string) — Current local time in a city.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Объясни, что такое дружба.",
+  "need": null
+ },
+ {
+  "id": "toolsno42",
+  "bench": "tools",
+  "lang": "fr",
+  "think": false,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- calculator(expression: string) — Evaluate a math expression.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Explique ce qu'est l'amitié.",
+  "need": null
+ },
+ {
+  "id": "toolsno43",
+  "bench": "tools",
+  "lang": "fr",
+  "think": true,
+  "system": "Tu es un assistant avec des outils.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Traduis en anglais : bonjour.",
+  "need": null
+ },
+ {
+  "id": "toolsno44",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- get_weather(city: string) — Current weather for a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Сколько будет 2 + 2?",
+  "need": null
+ },
+ {
+  "id": "toolsno45",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- web_search(query: string) — Search the web, returns short snippets.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_time(city: string) — Current local time in a city.\n- get_weather(city: string) — Current weather for a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Hi! How are you?",
+  "need": null
+ },
+ {
+  "id": "toolsno46",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- calculator(expression: string) — Evaluate a math expression.\n- get_time(city: string) — Current local time in a city.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Переведи на английский: доброе утро.",
+  "need": null
+ },
+ {
+  "id": "toolsno47",
+  "bench": "tools",
+  "lang": "ru",
+  "think": true,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- get_weather(city: string) — Current weather for a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Объясни, что такое дружба.",
+  "need": null
+ },
+ {
+  "id": "toolsno48",
+  "bench": "tools",
+  "lang": "ru",
+  "think": false,
+  "system": "Ты — помощник с доступом к инструментам.\n\nAvailable tools:\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- get_weather(city: string) — Current weather for a city.\n- calculator(expression: string) — Evaluate a math expression.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Напиши короткий стих про осень.",
+  "need": null
+ },
+ {
+  "id": "toolsno49",
+  "bench": "tools",
+  "lang": "en",
+  "think": true,
+  "system": "You are an assistant with access to tools.\n\nAvailable tools:\n- get_time(city: string) — Current local time in a city.\n- convert_currency(amount: number, from: string, to: string) — Convert money.\n- find_contact(name: string) — Find a contact by name. Returns email and phone.\n\nTo call a tool, write\n<tool_call>{\"name\": \"tool_name\", \"arguments\": {...}}</tool_call>\nThe result comes back as a tool message; then answer the user.",
+  "prompt": "Explain what friendship is.",
+  "need": null
+ }
+]

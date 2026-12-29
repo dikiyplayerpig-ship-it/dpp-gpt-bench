@@ -1,0 +1,1602 @@
+[
+ {
+  "id": "reading0",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько книг у Веры?\nТекст: У Лены 92 книги. У Веры 23 книги. У Пети 27 книг. Чай лучше заваривать горячей водой. Летом море тёплое. Поезд опоздал на двадцать минут. У Игоря 73 книги. У Саши 26 книг. Кошки спят до шестнадцати часов в сутки. На улице было около десяти градусов. Магазин закрывается в восемь.\n\nВ ответ запиши только число.",
+  "answer": 23
+ },
+ {
+  "id": "reading1",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько друзей у Ани?\nТекст: У Ани 11 друзей. В городе открылся новый парк. У Веры 5 друзей. У Маши 89 друзей. У Олега 87 друзей.\n\nВ ответ запиши только число.",
+  "answer": 11
+ },
+ {
+  "id": "reading2",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many cats does Sam have?\nText: Lucy has 56 cats. Tom has 83 cats. The capital of France is Paris. The sea is warm in summer. Sam has 5 cats. Jack has 76 cats. The library is quiet and cosy. An apple is a fruit; it can be sour or sweet. The shop closes at eight. The train was twenty minutes late. Cats sleep up to sixteen hours a day. Tea is best made with hot water. It rained all day yesterday. A new park opened in the city.\n\nAnswer with the number only.",
+  "answer": 5
+ },
+ {
+  "id": "reading3",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько рыбок у Олега?\nТекст: В библиотеке тихо и уютно. У Ани 7 рыбок. У Веры 89 рыбок. Кошки спят до шестнадцати часов в сутки. У Димы 83 рыбки. У Олега 92 рыбки. Чай лучше заваривать горячей водой.\n\nВ ответ запиши только число.",
+  "answer": 92
+ },
+ {
+  "id": "reading4",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many books does Tom have?\nText: An apple is a fruit; it can be sour or sweet. Anna has 56 books. Sam has 89 books. Mike has 42 books. Tom has 61 books. It was about ten degrees outside. Lucy has 17 books. Tea is best made with hot water.\n\nAnswer with the number only.",
+  "answer": 61
+ },
+ {
+  "id": "reading5",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько кошек у Игоря?\nТекст: Вчера весь день шёл дождь. В библиотеке тихо и уютно. Поезд опоздал на двадцать минут. Снег выпал рано в этом году. У Димы 5 кошек. На улице было около десяти градусов. Магазин закрывается в восемь. У Игоря 84 кошки. Яблоко — это фрукт, он бывает кислым и сладким. Чай лучше заваривать горячей водой. Летом море тёплое. Кошки спят до шестнадцати часов в сутки.\n\nВ ответ запиши только число.",
+  "answer": 84
+ },
+ {
+  "id": "reading6",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de poissons a Paul ?\nTexte : Paul a 56 poissons. Marie a 7 poissons.\n\nRéponds uniquement par le nombre.",
+  "answer": 56
+ },
+ {
+  "id": "reading7",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de chats a Marie ?\nTexte : Marie a 40 chats. Pierre a 74 chats. Le thé se prépare avec de l'eau chaude. Hugo a 43 chats. La pomme est un fruit, acide ou sucré. La bibliothèque est calme. Il faisait environ dix degrés. Il a plu toute la journée hier. La mer est chaude en été. Le magasin ferme à huit heures. Anne a 6 chats. Un nouveau parc a ouvert en ville. Le train avait vingt minutes de retard. Les chats dorment jusqu'à seize heures par jour.\n\nRéponds uniquement par le nombre.",
+  "answer": 40
+ },
+ {
+  "id": "reading8",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de poissons a Léa ?\nTexte : Anne a 78 poissons. Marie a 34 poissons. Léa a 9 poissons. Hugo a 67 poissons. Tom a 85 poissons.\n\nRéponds uniquement par le nombre.",
+  "answer": 9
+ },
+ {
+  "id": "reading9",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько рыбок у Димы?\nТекст: Летом море тёплое. Столица Франции — Париж. Чай лучше заваривать горячей водой. У Димы 56 рыбок. В городе открылся новый парк. Снег выпал рано в этом году. Кошки спят до шестнадцати часов в сутки. У Кати 24 рыбки. На улице было около десяти градусов. В библиотеке тихо и уютно. Поезд опоздал на двадцать минут. У Игоря 76 рыбок. Магазин закрывается в восемь. Яблоко — это фрукт, он бывает кислым и сладким. У Саши 19 рыбок. Вчера весь день шёл дождь.\n\nВ ответ запиши только число.",
+  "answer": 56
+ },
+ {
+  "id": "reading10",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many fish does Mary have?\nText: The capital of France is Paris. Jack has 22 fish. It was about ten degrees outside. Cats sleep up to sixteen hours a day. The library is quiet and cosy. The train was twenty minutes late. Tea is best made with hot water. It rained all day yesterday. The shop closes at eight. An apple is a fruit; it can be sour or sweet. Snow fell early this year. Lucy has 65 fish. A new park opened in the city. Mary has 95 fish. The sea is warm in summer.\n\nAnswer with the number only.",
+  "answer": 95
+ },
+ {
+  "id": "reading11",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько марок у Димы?\nТекст: У Маши 97 марок. У Димы 78 марок. В городе открылся новый парк. У Олега 22 марки. У Веры 86 марок. Магазин закрывается в восемь. У Игоря 47 марок. В библиотеке тихо и уютно.\n\nВ ответ запиши только число.",
+  "answer": 78
+ },
+ {
+  "id": "reading12",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many books does Tom have?\nText: Mary has 86 books. Mike has 43 books. Tom has 44 books. An apple is a fruit; it can be sour or sweet. It was about ten degrees outside. Snow fell early this year. Cats sleep up to sixteen hours a day. The library is quiet and cosy. Jack has 95 books. It rained all day yesterday. Anna has 36 books. Tea is best made with hot water. A new park opened in the city. The capital of France is Paris. The shop closes at eight. The train was twenty minutes late. The sea is warm in summer.\n\nAnswer with the number only.",
+  "answer": 44
+ },
+ {
+  "id": "reading13",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many stamps does Emma have?\nText: The sea is warm in summer. Tom has 24 stamps. Kate has 74 stamps. Lucy has 18 stamps. Emma has 56 stamps.\n\nAnswer with the number only.",
+  "answer": 56
+ },
+ {
+  "id": "reading14",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many fish does Jack have?\nText: Snow fell early this year. The shop closes at eight. It was about ten degrees outside. A new park opened in the city. Jack has 57 fish. Cats sleep up to sixteen hours a day. The sea is warm in summer. The train was twenty minutes late. Lucy has 39 fish. The capital of France is Paris. Tom has 8 fish. It rained all day yesterday. Peter has 9 fish. An apple is a fruit; it can be sour or sweet. The library is quiet and cosy. Tea is best made with hot water.\n\nAnswer with the number only.",
+  "answer": 57
+ },
+ {
+  "id": "reading15",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько яблок у Олега?\nТекст: У Олега 33 яблока. Вчера весь день шёл дождь. В городе открылся новый парк. Яблоко — это фрукт, он бывает кислым и сладким. У Димы 37 яблок. У Ани 69 яблок. У Лены 55 яблок. В библиотеке тихо и уютно. Снег выпал рано в этом году. Столица Франции — Париж.\n\nВ ответ запиши только число.",
+  "answer": 33
+ },
+ {
+  "id": "reading16",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many cats does Sam have?\nText: Sam has 97 cats. Lucy has 51 cats. Snow fell early this year.\n\nAnswer with the number only.",
+  "answer": 97
+ },
+ {
+  "id": "reading17",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько яблок у Ани?\nТекст: У Ани 47 яблок. Летом море тёплое. У Игоря 9 яблок.\n\nВ ответ запиши только число.",
+  "answer": 47
+ },
+ {
+  "id": "reading18",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько марок у Лены?\nТекст: Кошки спят до шестнадцати часов в сутки. У Ани 70 марок. Столица Франции — Париж. Летом море тёплое. На улице было около десяти градусов. У Кати 23 марки. В библиотеке тихо и уютно. Поезд опоздал на двадцать минут. У Лены 96 марок. Снег выпал рано в этом году. В городе открылся новый парк. Чай лучше заваривать горячей водой. Вчера весь день шёл дождь. Яблоко — это фрукт, он бывает кислым и сладким. У Димы 56 марок. Магазин закрывается в восемь.\n\nВ ответ запиши только число.",
+  "answer": 96
+ },
+ {
+  "id": "reading19",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many books does Peter have?\nText: The capital of France is Paris. An apple is a fruit; it can be sour or sweet. Sam has 34 books. The train was twenty minutes late. Emma has 95 books. It rained all day yesterday. The sea is warm in summer. The shop closes at eight. The library is quiet and cosy. Snow fell early this year. A new park opened in the city. It was about ten degrees outside. Tom has 82 books. Peter has 50 books. Mike has 2 books.\n\nAnswer with the number only.",
+  "answer": 50
+ },
+ {
+  "id": "reading20",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько рыбок у Игоря?\nТекст: В библиотеке тихо и уютно. У Игоря 10 рыбок. У Олега 62 рыбки.\n\nВ ответ запиши только число.",
+  "answer": 10
+ },
+ {
+  "id": "reading21",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many fish does Emma have?\nText: The capital of France is Paris. The shop closes at eight. The library is quiet and cosy. Cats sleep up to sixteen hours a day. The train was twenty minutes late. Tom has 89 fish. Tea is best made with hot water. A new park opened in the city. It rained all day yesterday. Emma has 95 fish. Mike has 96 fish. The sea is warm in summer. Snow fell early this year. An apple is a fruit; it can be sour or sweet. Lucy has 37 fish. It was about ten degrees outside.\n\nAnswer with the number only.",
+  "answer": 95
+ },
+ {
+  "id": "reading22",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de timbres a Hugo ?\nTexte : Paul a 53 timbres. Léa a 91 timbres. Anne a 47 timbres. La capitale de la France est Paris. Un nouveau parc a ouvert en ville. Emma a 33 timbres. Le train avait vingt minutes de retard. Hugo a 38 timbres.\n\nRéponds uniquement par le nombre.",
+  "answer": 38
+ },
+ {
+  "id": "reading23",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько яблок у Веры?\nТекст: Столица Франции — Париж. На улице было около десяти градусов. Поезд опоздал на двадцать минут. В городе открылся новый парк. Яблоко — это фрукт, он бывает кислым и сладким. У Лены 42 яблока. У Веры 57 яблок. Летом море тёплое.\n\nВ ответ запиши только число.",
+  "answer": 57
+ },
+ {
+  "id": "reading24",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько книг у Саши?\nТекст: У Олега 37 книг. У Саши 19 книг. Яблоко — это фрукт, он бывает кислым и сладким.\n\nВ ответ запиши только число.",
+  "answer": 19
+ },
+ {
+  "id": "reading25",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many friends does Lucy have?\nText: An apple is a fruit; it can be sour or sweet. The sea is warm in summer. The capital of France is Paris. The library is quiet and cosy. Snow fell early this year. Kate has 83 friends. The shop closes at eight. It was about ten degrees outside. Tom has 91 friends. Lucy has 97 friends. Anna has 44 friends. It rained all day yesterday. Sam has 45 friends. A new park opened in the city. Tea is best made with hot water. The train was twenty minutes late. Cats sleep up to sixteen hours a day.\n\nAnswer with the number only.",
+  "answer": 97
+ },
+ {
+  "id": "reading26",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько друзей у Лены?\nТекст: Яблоко — это фрукт, он бывает кислым и сладким. У Ани 12 друзей. В городе открылся новый парк. Кошки спят до шестнадцати часов в сутки. Чай лучше заваривать горячей водой. Магазин закрывается в восемь. Вчера весь день шёл дождь. У Лены 89 друзей.\n\nВ ответ запиши только число.",
+  "answer": 89
+ },
+ {
+  "id": "reading27",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many fish does Emma have?\nText: Cats sleep up to sixteen hours a day. Snow fell early this year. Anna has 58 fish. It rained all day yesterday. It was about ten degrees outside. The train was twenty minutes late. A new park opened in the city. The capital of France is Paris. The sea is warm in summer. The shop closes at eight. An apple is a fruit; it can be sour or sweet. The library is quiet and cosy. Mike has 27 fish. Tea is best made with hot water. Emma has 69 fish.\n\nAnswer with the number only.",
+  "answer": 69
+ },
+ {
+  "id": "reading28",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько рыбок у Кати?\nТекст: У Димы 44 рыбки. У Кати 7 рыбок. Вчера весь день шёл дождь. Летом море тёплое. У Игоря 76 рыбок. Кошки спят до шестнадцати часов в сутки.\n\nВ ответ запиши только число.",
+  "answer": 7
+ },
+ {
+  "id": "reading29",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many friends does Sam have?\nText: Lucy has 24 friends. Sam has 27 friends.\n\nAnswer with the number only.",
+  "answer": 27
+ },
+ {
+  "id": "reading30",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many friends does Mike have?\nText: Snow fell early this year. Emma has 20 friends. Tea is best made with hot water. Lucy has 3 friends. An apple is a fruit; it can be sour or sweet. Cats sleep up to sixteen hours a day. A new park opened in the city. Jack has 26 friends. The train was twenty minutes late. The capital of France is Paris. The shop closes at eight. Mike has 66 friends. It was about ten degrees outside. The library is quiet and cosy.\n\nAnswer with the number only.",
+  "answer": 66
+ },
+ {
+  "id": "reading31",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de chats a Julie ?\nTexte : Il faisait environ dix degrés. La capitale de la France est Paris. Il a plu toute la journée hier. La pomme est un fruit, acide ou sucré. La bibliothèque est calme. Julie a 66 chats. Anne a 62 chats. Paul a 43 chats. Le magasin ferme à huit heures. Pierre a 30 chats. Marie a 88 chats.\n\nRéponds uniquement par le nombre.",
+  "answer": 66
+ },
+ {
+  "id": "reading32",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько марок у Пети?\nТекст: На улице было около десяти градусов. Чай лучше заваривать горячей водой. Яблоко — это фрукт, он бывает кислым и сладким. Столица Франции — Париж. В библиотеке тихо и уютно. У Маши 41 марка. В городе открылся новый парк. У Пети 6 марок. Кошки спят до шестнадцати часов в сутки. Поезд опоздал на двадцать минут. Снег выпал рано в этом году. У Димы 93 марки. Вчера весь день шёл дождь. Летом море тёплое. Магазин закрывается в восемь. У Саши 77 марок.\n\nВ ответ запиши только число.",
+  "answer": 6
+ },
+ {
+  "id": "reading33",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de amis a Hugo ?\nTexte : Il a plu toute la journée hier. Marie a 16 amis. Anne a 15 amis. Il faisait environ dix degrés. Le magasin ferme à huit heures. La mer est chaude en été. La pomme est un fruit, acide ou sucré. La capitale de la France est Paris. Les chats dorment jusqu'à seize heures par jour. Emma a 54 amis. La bibliothèque est calme. Un nouveau parc a ouvert en ville. Paul a 86 amis. Le train avait vingt minutes de retard. Hugo a 91 amis.\n\nRéponds uniquement par le nombre.",
+  "answer": 91
+ },
+ {
+  "id": "reading34",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько книг у Маши?\nТекст: Кошки спят до шестнадцати часов в сутки. У Пети 4 книги. Чай лучше заваривать горячей водой. У Саши 94 книги. У Веры 67 книг. В библиотеке тихо и уютно. Летом море тёплое. В городе открылся новый парк. Снег выпал рано в этом году. У Маши 7 книг. У Олега 52 книги.\n\nВ ответ запиши только число.",
+  "answer": 7
+ },
+ {
+  "id": "reading35",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько кошек у Саши?\nТекст: Снег выпал рано в этом году. Столица Франции — Париж. Магазин закрывается в восемь. У Кати 60 кошек. У Димы 85 кошек. Поезд опоздал на двадцать минут. На улице было около десяти градусов. Вчера весь день шёл дождь. В библиотеке тихо и уютно. У Саши 35 кошек. Чай лучше заваривать горячей водой. Летом море тёплое. Кошки спят до шестнадцати часов в сутки.\n\nВ ответ запиши только число.",
+  "answer": 35
+ },
+ {
+  "id": "reading36",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько книг у Ани?\nТекст: Снег выпал рано в этом году. У Маши 97 книг. У Олега 7 книг. Чай лучше заваривать горячей водой. В городе открылся новый парк. У Ани 93 книги. Вчера весь день шёл дождь. У Пети 25 книг. Кошки спят до шестнадцати часов в сутки. Летом море тёплое.\n\nВ ответ запиши только число.",
+  "answer": 93
+ },
+ {
+  "id": "reading37",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de poissons a Julie ?\nTexte : Julie a 81 poissons. Pierre a 57 poissons. Il a plu toute la journée hier. La capitale de la France est Paris. Il faisait environ dix degrés. Louis a 50 poissons. Un nouveau parc a ouvert en ville. Les chats dorment jusqu'à seize heures par jour. La mer est chaude en été. La bibliothèque est calme. Anne a 6 poissons. La pomme est un fruit, acide ou sucré. La neige est tombée tôt cette année. Paul a 37 poissons. Le magasin ferme à huit heures.\n\nRéponds uniquement par le nombre.",
+  "answer": 81
+ },
+ {
+  "id": "reading38",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько друзей у Игоря?\nТекст: У Димы 24 друга. У Веры 85 друзей. На улице было около десяти градусов. В городе открылся новый парк. У Саши 65 друзей. У Игоря 5 друзей. Чай лучше заваривать горячей водой.\n\nВ ответ запиши только число.",
+  "answer": 5
+ },
+ {
+  "id": "reading39",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько кошек у Маши?\nТекст: Магазин закрывается в восемь. У Веры 43 кошки. Поезд опоздал на двадцать минут. В библиотеке тихо и уютно. У Маши 24 кошки. Снег выпал рано в этом году. У Олега 66 кошек. В городе открылся новый парк. У Саши 92 кошки. Яблоко — это фрукт, он бывает кислым и сладким.\n\nВ ответ запиши только число.",
+  "answer": 24
+ },
+ {
+  "id": "reading40",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько марок у Маши?\nТекст: У Маши 94 марки. У Игоря 14 марок. У Лены 92 марки.\n\nВ ответ запиши только число.",
+  "answer": 94
+ },
+ {
+  "id": "reading41",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many apples does Sam have?\nText: Kate has 78 apples. Tea is best made with hot water. The sea is warm in summer. Snow fell early this year. Sam has 19 apples. It rained all day yesterday. The shop closes at eight. The capital of France is Paris. A new park opened in the city. An apple is a fruit; it can be sour or sweet. Cats sleep up to sixteen hours a day. It was about ten degrees outside. The train was twenty minutes late. The library is quiet and cosy.\n\nAnswer with the number only.",
+  "answer": 19
+ },
+ {
+  "id": "reading42",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько кошек у Олега?\nТекст: У Игоря 15 кошек. У Пети 41 кошка. У Веры 77 кошек. У Олега 19 кошек. Вчера весь день шёл дождь. У Ани 48 кошек. Поезд опоздал на двадцать минут. Магазин закрывается в восемь.\n\nВ ответ запиши только число.",
+  "answer": 19
+ },
+ {
+  "id": "reading43",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько рыбок у Игоря?\nТекст: У Саши 56 рыбок. У Димы 7 рыбок. Кошки спят до шестнадцати часов в сутки. Чай лучше заваривать горячей водой. На улице было около десяти градусов. В городе открылся новый парк. Вчера весь день шёл дождь. Магазин закрывается в восемь. Яблоко — это фрукт, он бывает кислым и сладким. Снег выпал рано в этом году. У Игоря 63 рыбки. Летом море тёплое. У Лены 52 рыбки. В библиотеке тихо и уютно.\n\nВ ответ запиши только число.",
+  "answer": 63
+ },
+ {
+  "id": "reading44",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько марок у Игоря?\nТекст: В библиотеке тихо и уютно. У Саши 32 марки. У Олега 98 марок. У Игоря 3 марки. У Веры 90 марок. На улице было около десяти градусов. В городе открылся новый парк. У Ани 70 марок.\n\nВ ответ запиши только число.",
+  "answer": 3
+ },
+ {
+  "id": "reading45",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de poissons a Léa ?\nTexte : Julie a 98 poissons. Léa a 7 poissons.\n\nRéponds uniquement par le nombre.",
+  "answer": 7
+ },
+ {
+  "id": "reading46",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de poissons a Emma ?\nTexte : Le train avait vingt minutes de retard. Il faisait environ dix degrés. Léa a 52 poissons. Hugo a 94 poissons. La bibliothèque est calme. La pomme est un fruit, acide ou sucré. La mer est chaude en été. La neige est tombée tôt cette année. Tom a 21 poissons. Un nouveau parc a ouvert en ville. Julie a 43 poissons. Le magasin ferme à huit heures. Emma a 73 poissons. Les chats dorment jusqu'à seize heures par jour. La capitale de la France est Paris. Il a plu toute la journée hier. Le thé se prépare avec de l'eau chaude.\n\nRéponds uniquement par le nombre.",
+  "answer": 73
+ },
+ {
+  "id": "reading47",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de amis a Paul ?\nTexte : La mer est chaude en été. Le thé se prépare avec de l'eau chaude. Il a plu toute la journée hier. Emma a 72 amis. La bibliothèque est calme. Tom a 71 amis. Louis a 44 amis. La neige est tombée tôt cette année. La pomme est un fruit, acide ou sucré. Le train avait vingt minutes de retard. Le magasin ferme à huit heures. Marie a 60 amis. Il faisait environ dix degrés. La capitale de la France est Paris. Un nouveau parc a ouvert en ville. Paul a 9 amis. Les chats dorment jusqu'à seize heures par jour.\n\nRéponds uniquement par le nombre.",
+  "answer": 9
+ },
+ {
+  "id": "reading48",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько кошек у Олега?\nТекст: На улице было около десяти градусов. Поезд опоздал на двадцать минут. Снег выпал рано в этом году. У Саши 23 кошки. У Олега 83 кошки. Чай лучше заваривать горячей водой. В библиотеке тихо и уютно. Магазин закрывается в восемь. Вчера весь день шёл дождь. У Ани 69 кошек. Яблоко — это фрукт, он бывает кислым и сладким. Летом море тёплое. Столица Франции — Париж. Кошки спят до шестнадцати часов в сутки. В городе открылся новый парк.\n\nВ ответ запиши только число.",
+  "answer": 83
+ },
+ {
+  "id": "reading49",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько яблок у Пети?\nТекст: У Саши 79 яблок. У Веры 10 яблок. У Пети 38 яблок. В городе открылся новый парк. Поезд опоздал на двадцать минут. У Олега 93 яблока. У Маши 43 яблока. В библиотеке тихо и уютно.\n\nВ ответ запиши только число.",
+  "answer": 38
+ },
+ {
+  "id": "reading50",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько яблок у Кати?\nТекст: Столица Франции — Париж. У Олега 67 яблок. Яблоко — это фрукт, он бывает кислым и сладким. У Кати 44 яблока. В библиотеке тихо и уютно.\n\nВ ответ запиши только число.",
+  "answer": 44
+ },
+ {
+  "id": "reading51",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько яблок у Лены?\nТекст: Летом море тёплое. У Пети 92 яблока. У Лены 75 яблок.\n\nВ ответ запиши только число.",
+  "answer": 75
+ },
+ {
+  "id": "reading52",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many books does Sam have?\nText: Anna has 88 books. Mary has 7 books. Lucy has 65 books. Tom has 69 books. The sea is warm in summer. Sam has 70 books.\n\nAnswer with the number only.",
+  "answer": 70
+ },
+ {
+  "id": "reading53",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many stamps does Peter have?\nText: Tea is best made with hot water. The train was twenty minutes late. A new park opened in the city. Mary has 30 stamps. The library is quiet and cosy. An apple is a fruit; it can be sour or sweet. Cats sleep up to sixteen hours a day. The shop closes at eight. It was about ten degrees outside. Peter has 29 stamps. The sea is warm in summer. Snow fell early this year.\n\nAnswer with the number only.",
+  "answer": 29
+ },
+ {
+  "id": "reading54",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько яблок у Веры?\nТекст: У Веры 27 яблок. У Кати 51 яблоко. У Игоря 67 яблок. У Лены 36 яблок. У Саши 13 яблок.\n\nВ ответ запиши только число.",
+  "answer": 27
+ },
+ {
+  "id": "reading55",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de pommes a Emma ?\nTexte : La mer est chaude en été. Il faisait environ dix degrés. Léa a 58 pommes. Paul a 98 pommes. Emma a 52 pommes. Les chats dorment jusqu'à seize heures par jour. La pomme est un fruit, acide ou sucré. La bibliothèque est calme. Le magasin ferme à huit heures. Pierre a 42 pommes.\n\nRéponds uniquement par le nombre.",
+  "answer": 52
+ },
+ {
+  "id": "reading56",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de chats a Paul ?\nTexte : La bibliothèque est calme. Emma a 41 chats. Le train avait vingt minutes de retard. Il a plu toute la journée hier. Le thé se prépare avec de l'eau chaude. Il faisait environ dix degrés. Paul a 80 chats. Les chats dorment jusqu'à seize heures par jour. Tom a 38 chats.\n\nRéponds uniquement par le nombre.",
+  "answer": 80
+ },
+ {
+  "id": "reading57",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько кошек у Маши?\nТекст: У Маши 18 кошек. Чай лучше заваривать горячей водой. У Пети 65 кошек. В городе открылся новый парк. Вчера весь день шёл дождь. Кошки спят до шестнадцати часов в сутки. В библиотеке тихо и уютно. У Саши 54 кошки. Летом море тёплое.\n\nВ ответ запиши только число.",
+  "answer": 18
+ },
+ {
+  "id": "reading58",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de livres a Anne ?\nTexte : Emma a 19 livres. Un nouveau parc a ouvert en ville. Le train avait vingt minutes de retard. Marie a 84 livres. Anne a 28 livres. La capitale de la France est Paris. Le thé se prépare avec de l'eau chaude. La mer est chaude en été. La bibliothèque est calme. Julie a 97 livres.\n\nRéponds uniquement par le nombre.",
+  "answer": 28
+ },
+ {
+  "id": "reading59",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many stamps does Kate have?\nText: Jack has 72 stamps. The shop closes at eight. Sam has 49 stamps. Peter has 6 stamps. Kate has 91 stamps. Mary has 47 stamps.\n\nAnswer with the number only.",
+  "answer": 91
+ },
+ {
+  "id": "reading60",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many fish does Emma have?\nText: Jack has 28 fish. The library is quiet and cosy. Emma has 15 fish. Tom has 25 fish. A new park opened in the city. Sam has 90 fish. The train was twenty minutes late.\n\nAnswer with the number only.",
+  "answer": 15
+ },
+ {
+  "id": "reading61",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many apples does Kate have?\nText: Cats sleep up to sixteen hours a day. A new park opened in the city. Tom has 90 apples. An apple is a fruit; it can be sour or sweet. Snow fell early this year. The capital of France is Paris. The sea is warm in summer. Tea is best made with hot water. It rained all day yesterday. Mary has 65 apples. Kate has 2 apples. Lucy has 94 apples. The train was twenty minutes late. The shop closes at eight. The library is quiet and cosy. Jack has 74 apples. It was about ten degrees outside.\n\nAnswer with the number only.",
+  "answer": 2
+ },
+ {
+  "id": "reading62",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de chats a Emma ?\nTexte : Les chats dorment jusqu'à seize heures par jour. Emma a 70 chats. Léa a 30 chats. Louis a 9 chats. La neige est tombée tôt cette année. Le magasin ferme à huit heures.\n\nRéponds uniquement par le nombre.",
+  "answer": 70
+ },
+ {
+  "id": "reading63",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько кошек у Маши?\nТекст: У Олега 12 кошек. У Пети 86 кошек. Кошки спят до шестнадцати часов в сутки. У Маши 5 кошек. У Веры 88 кошек. Поезд опоздал на двадцать минут. Снег выпал рано в этом году.\n\nВ ответ запиши только число.",
+  "answer": 5
+ },
+ {
+  "id": "reading64",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many cats does Mike have?\nText: A new park opened in the city. Tom has 34 cats. Mike has 88 cats.\n\nAnswer with the number only.",
+  "answer": 88
+ },
+ {
+  "id": "reading65",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de amis a Hugo ?\nTexte : Hugo a 51 amis. Le thé se prépare avec de l'eau chaude. Louis a 27 amis. Léa a 26 amis. La neige est tombée tôt cette année. La pomme est un fruit, acide ou sucré.\n\nRéponds uniquement par le nombre.",
+  "answer": 51
+ },
+ {
+  "id": "reading66",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many friends does Mike have?\nText: Cats sleep up to sixteen hours a day. The library is quiet and cosy. Mike has 39 friends. Kate has 13 friends. The sea is warm in summer. Sam has 6 friends. Emma has 86 friends. Anna has 82 friends.\n\nAnswer with the number only.",
+  "answer": 39
+ },
+ {
+  "id": "reading67",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько яблок у Олега?\nТекст: У Ани 46 яблок. У Олега 29 яблок. Яблоко — это фрукт, он бывает кислым и сладким. У Веры 83 яблока. Вчера весь день шёл дождь. У Димы 98 яблок. Снег выпал рано в этом году. Чай лучше заваривать горячей водой. Магазин закрывается в восемь. Летом море тёплое. У Игоря 68 яблок.\n\nВ ответ запиши только число.",
+  "answer": 29
+ },
+ {
+  "id": "reading68",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de chats a Louis ?\nTexte : Le magasin ferme à huit heures. Le thé se prépare avec de l'eau chaude. Il a plu toute la journée hier. La neige est tombée tôt cette année. Julie a 55 chats. Louis a 51 chats. Un nouveau parc a ouvert en ville. La pomme est un fruit, acide ou sucré.\n\nRéponds uniquement par le nombre.",
+  "answer": 51
+ },
+ {
+  "id": "reading69",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de amis a Pierre ?\nTexte : Le thé se prépare avec de l'eau chaude. Hugo a 85 amis. Marie a 18 amis. La capitale de la France est Paris. La mer est chaude en été. Pierre a 50 amis.\n\nRéponds uniquement par le nombre.",
+  "answer": 50
+ },
+ {
+  "id": "reading70",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько марок у Саши?\nТекст: У Саши 25 марок. На улице было около десяти градусов. Летом море тёплое. У Ани 54 марки. У Веры 10 марок. Кошки спят до шестнадцати часов в сутки. Столица Франции — Париж. У Димы 49 марок. В библиотеке тихо и уютно. Снег выпал рано в этом году. У Олега 58 марок.\n\nВ ответ запиши только число.",
+  "answer": 25
+ },
+ {
+  "id": "reading71",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many fish does Lucy have?\nText: Anna has 9 fish. Kate has 39 fish. Lucy has 63 fish. The library is quiet and cosy.\n\nAnswer with the number only.",
+  "answer": 63
+ },
+ {
+  "id": "reading72",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de livres a Léa ?\nTexte : Julie a 77 livres. Léa a 96 livres.\n\nRéponds uniquement par le nombre.",
+  "answer": 96
+ },
+ {
+  "id": "reading73",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de poissons a Hugo ?\nTexte : La bibliothèque est calme. Anne a 88 poissons. Paul a 87 poissons. Il faisait environ dix degrés. Hugo a 37 poissons. La neige est tombée tôt cette année.\n\nRéponds uniquement par le nombre.",
+  "answer": 37
+ },
+ {
+  "id": "reading74",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de timbres a Léa ?\nTexte : Le magasin ferme à huit heures. Léa a 71 timbres. La capitale de la France est Paris. La bibliothèque est calme. Marie a 9 timbres.\n\nRéponds uniquement par le nombre.",
+  "answer": 71
+ },
+ {
+  "id": "reading75",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько марок у Ани?\nТекст: У Маши 15 марок. В библиотеке тихо и уютно. У Ани 4 марки. В городе открылся новый парк. Летом море тёплое. У Саши 56 марок. У Олега 92 марки.\n\nВ ответ запиши только число.",
+  "answer": 4
+ },
+ {
+  "id": "reading76",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de timbres a Louis ?\nTexte : Le thé se prépare avec de l'eau chaude. Paul a 84 timbres. Le train avait vingt minutes de retard. La neige est tombée tôt cette année. Le magasin ferme à huit heures. Anne a 89 timbres. La pomme est un fruit, acide ou sucré. Tom a 57 timbres. La bibliothèque est calme. Louis a 22 timbres. Léa a 15 timbres.\n\nRéponds uniquement par le nombre.",
+  "answer": 22
+ },
+ {
+  "id": "reading77",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько друзей у Димы?\nТекст: У Игоря 51 друг. У Кати 61 друг. У Димы 25 друзей. У Ани 53 друга.\n\nВ ответ запиши только число.",
+  "answer": 25
+ },
+ {
+  "id": "reading78",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько кошек у Димы?\nТекст: У Олега 96 кошек. У Димы 46 кошек. У Игоря 38 кошек.\n\nВ ответ запиши только число.",
+  "answer": 46
+ },
+ {
+  "id": "reading79",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько друзей у Пети?\nТекст: У Саши 35 друзей. У Веры 6 друзей. Столица Франции — Париж. У Пети 97 друзей. У Ани 92 друга. У Олега 83 друга.\n\nВ ответ запиши только число.",
+  "answer": 97
+ },
+ {
+  "id": "reading80",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many cats does Tom have?\nText: Tom has 60 cats. The capital of France is Paris. Jack has 38 cats. Sam has 83 cats. Cats sleep up to sixteen hours a day. Mary has 7 cats. Kate has 78 cats. It was about ten degrees outside.\n\nAnswer with the number only.",
+  "answer": 60
+ },
+ {
+  "id": "reading81",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many fish does Tom have?\nText: Tom has 9 fish. Emma has 85 fish. Lucy has 32 fish.\n\nAnswer with the number only.",
+  "answer": 9
+ },
+ {
+  "id": "reading82",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько книг у Димы?\nТекст: У Саши 41 книга. На улице было около десяти градусов. У Димы 25 книг. У Маши 42 книги.\n\nВ ответ запиши только число.",
+  "answer": 25
+ },
+ {
+  "id": "reading83",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de timbres a Hugo ?\nTexte : Hugo a 10 timbres. Emma a 4 timbres. Julie a 27 timbres. Léa a 70 timbres. Le magasin ferme à huit heures.\n\nRéponds uniquement par le nombre.",
+  "answer": 10
+ },
+ {
+  "id": "reading84",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько марок у Кати?\nТекст: У Кати 82 марки. У Лены 73 марки. У Пети 70 марок. У Игоря 22 марки. У Ани 83 марки.\n\nВ ответ запиши только число.",
+  "answer": 82
+ },
+ {
+  "id": "reading85",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many cats does Kate have?\nText: A new park opened in the city. The sea is warm in summer. The library is quiet and cosy. Peter has 56 cats. Kate has 97 cats. Mike has 36 cats. Mary has 65 cats.\n\nAnswer with the number only.",
+  "answer": 97
+ },
+ {
+  "id": "reading86",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de pommes a Hugo ?\nTexte : Pierre a 57 pommes. Hugo a 89 pommes. Emma a 36 pommes. Tom a 2 pommes. Louis a 53 pommes.\n\nRéponds uniquement par le nombre.",
+  "answer": 89
+ },
+ {
+  "id": "reading87",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many friends does Mike have?\nText: The sea is warm in summer. It rained all day yesterday. The library is quiet and cosy. Snow fell early this year. Anna has 47 friends. Tea is best made with hot water. A new park opened in the city. Cats sleep up to sixteen hours a day. The capital of France is Paris. The train was twenty minutes late. Mary has 56 friends. Mike has 68 friends. An apple is a fruit; it can be sour or sweet. The shop closes at eight. It was about ten degrees outside.\n\nAnswer with the number only.",
+  "answer": 68
+ },
+ {
+  "id": "reading88",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de timbres a Tom ?\nTexte : Les chats dorment jusqu'à seize heures par jour. Un nouveau parc a ouvert en ville. Le thé se prépare avec de l'eau chaude. Il faisait environ dix degrés. La capitale de la France est Paris. Le magasin ferme à huit heures. Louis a 48 timbres. Léa a 34 timbres. La bibliothèque est calme. Tom a 72 timbres. La pomme est un fruit, acide ou sucré. Il a plu toute la journée hier. La neige est tombée tôt cette année. Emma a 83 timbres.\n\nRéponds uniquement par le nombre.",
+  "answer": 72
+ },
+ {
+  "id": "reading89",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько марок у Кати?\nТекст: В городе открылся новый парк. У Веры 91 марка. Вчера весь день шёл дождь. У Кати 76 марок. У Лены 51 марка. На улице было около десяти градусов. Поезд опоздал на двадцать минут. Снег выпал рано в этом году. У Игоря 23 марки. Магазин закрывается в восемь. Яблоко — это фрукт, он бывает кислым и сладким. У Саши 88 марок. Чай лучше заваривать горячей водой. Столица Франции — Париж. Летом море тёплое.\n\nВ ответ запиши только число.",
+  "answer": 76
+ },
+ {
+  "id": "reading90",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de pommes a Marie ?\nTexte : Anne a 7 pommes. Paul a 23 pommes. Marie a 79 pommes. Emma a 46 pommes. Hugo a 98 pommes.\n\nRéponds uniquement par le nombre.",
+  "answer": 79
+ },
+ {
+  "id": "reading91",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many apples does Lucy have?\nText: Mike has 19 apples. Lucy has 50 apples.\n\nAnswer with the number only.",
+  "answer": 50
+ },
+ {
+  "id": "reading92",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько рыбок у Саши?\nТекст: У Саши 76 рыбок. В городе открылся новый парк. Летом море тёплое. В библиотеке тихо и уютно. Чай лучше заваривать горячей водой. Поезд опоздал на двадцать минут. Магазин закрывается в восемь. На улице было около десяти градусов. У Димы 33 рыбки. Столица Франции — Париж. Яблоко — это фрукт, он бывает кислым и сладким. Снег выпал рано в этом году.\n\nВ ответ запиши только число.",
+  "answer": 76
+ },
+ {
+  "id": "reading93",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько друзей у Лены?\nТекст: Чай лучше заваривать горячей водой. На улице было около десяти градусов. У Димы 95 друзей. Яблоко — это фрукт, он бывает кислым и сладким. В городе открылся новый парк. В библиотеке тихо и уютно. У Лены 75 друзей. Магазин закрывается в восемь. Снег выпал рано в этом году. У Пети 62 друга. Поезд опоздал на двадцать минут. Вчера весь день шёл дождь. Кошки спят до шестнадцати часов в сутки. Столица Франции — Париж. Летом море тёплое.\n\nВ ответ запиши только число.",
+  "answer": 75
+ },
+ {
+  "id": "reading94",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many cats does Sam have?\nText: Sam has 49 cats. It was about ten degrees outside. It rained all day yesterday. The sea is warm in summer. Emma has 89 cats. A new park opened in the city. Cats sleep up to sixteen hours a day. The shop closes at eight. Tom has 41 cats. Tea is best made with hot water. Lucy has 67 cats. The library is quiet and cosy. Snow fell early this year. The train was twenty minutes late.\n\nAnswer with the number only.",
+  "answer": 49
+ },
+ {
+  "id": "reading95",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many cats does Mary have?\nText: A new park opened in the city. Anna has 13 cats. It was about ten degrees outside. Cats sleep up to sixteen hours a day. The capital of France is Paris. Snow fell early this year. The sea is warm in summer. Mike has 66 cats. It rained all day yesterday. The library is quiet and cosy. Mary has 31 cats. Tea is best made with hot water. The shop closes at eight. The train was twenty minutes late. An apple is a fruit; it can be sour or sweet.\n\nAnswer with the number only.",
+  "answer": 31
+ },
+ {
+  "id": "reading96",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько марок у Саши?\nТекст: У Саши 91 марка. Летом море тёплое. У Кати 42 марки. У Олега 28 марок. У Веры 96 марок.\n\nВ ответ запиши только число.",
+  "answer": 91
+ },
+ {
+  "id": "reading97",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько книг у Веры?\nТекст: У Олега 67 книг. Летом море тёплое. Снег выпал рано в этом году. У Кати 22 книги. У Маши 86 книг. У Саши 7 книг. Чай лучше заваривать горячей водой. У Веры 89 книг. На улице было около десяти градусов. Яблоко — это фрукт, он бывает кислым и сладким. В городе открылся новый парк.\n\nВ ответ запиши только число.",
+  "answer": 89
+ },
+ {
+  "id": "reading98",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de timbres a Louis ?\nTexte : Paul a 85 timbres. Marie a 26 timbres. La bibliothèque est calme. Emma a 88 timbres. Louis a 8 timbres.\n\nRéponds uniquement par le nombre.",
+  "answer": 8
+ },
+ {
+  "id": "reading99",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de amis a Léa ?\nTexte : Louis a 88 amis. Il faisait environ dix degrés. Le thé se prépare avec de l'eau chaude. La capitale de la France est Paris. La bibliothèque est calme. Il a plu toute la journée hier. La neige est tombée tôt cette année. Un nouveau parc a ouvert en ville. La pomme est un fruit, acide ou sucré. La mer est chaude en été. Léa a 31 amis. Les chats dorment jusqu'à seize heures par jour. Le train avait vingt minutes de retard. Le magasin ferme à huit heures. Emma a 48 amis.\n\nRéponds uniquement par le nombre.",
+  "answer": 31
+ },
+ {
+  "id": "reading100",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько друзей у Димы?\nТекст: Вчера весь день шёл дождь. В библиотеке тихо и уютно. Яблоко — это фрукт, он бывает кислым и сладким. Летом море тёплое. На улице было около десяти градусов. У Димы 4 друга. Магазин закрывается в восемь. Снег выпал рано в этом году. Поезд опоздал на двадцать минут. Столица Франции — Париж. У Веры 39 друзей. В городе открылся новый парк. У Маши 64 друга. Чай лучше заваривать горячей водой. У Олега 84 друга. Кошки спят до шестнадцати часов в сутки.\n\nВ ответ запиши только число.",
+  "answer": 4
+ },
+ {
+  "id": "reading101",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько кошек у Маши?\nТекст: У Лены 11 кошек. У Ани 38 кошек. У Маши 90 кошек. Столица Франции — Париж.\n\nВ ответ запиши только число.",
+  "answer": 90
+ },
+ {
+  "id": "reading102",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de timbres a Paul ?\nTexte : Emma a 43 timbres. Tom a 55 timbres. Anne a 62 timbres. La neige est tombée tôt cette année. Pierre a 44 timbres. Paul a 36 timbres.\n\nRéponds uniquement par le nombre.",
+  "answer": 36
+ },
+ {
+  "id": "reading103",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько друзей у Веры?\nТекст: Столица Франции — Париж. Поезд опоздал на двадцать минут. Снег выпал рано в этом году. Чай лучше заваривать горячей водой. У Маши 83 друга. Яблоко — это фрукт, он бывает кислым и сладким. Магазин закрывается в восемь. У Веры 72 друга.\n\nВ ответ запиши только число.",
+  "answer": 72
+ },
+ {
+  "id": "reading104",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько рыбок у Маши?\nТекст: В городе открылся новый парк. У Маши 6 рыбок. У Игоря 23 рыбки. У Лены 53 рыбки.\n\nВ ответ запиши только число.",
+  "answer": 6
+ },
+ {
+  "id": "reading105",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de chats a Léa ?\nTexte : La pomme est un fruit, acide ou sucré. La bibliothèque est calme. Louis a 15 chats. Paul a 73 chats. La capitale de la France est Paris. Il faisait environ dix degrés. Le train avait vingt minutes de retard. Léa a 90 chats. Julie a 98 chats. Il a plu toute la journée hier. Un nouveau parc a ouvert en ville. Le thé se prépare avec de l'eau chaude. Les chats dorment jusqu'à seize heures par jour. Emma a 81 chats. La mer est chaude en été.\n\nRéponds uniquement par le nombre.",
+  "answer": 90
+ },
+ {
+  "id": "reading106",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de chats a Marie ?\nTexte : Les chats dorment jusqu'à seize heures par jour. Marie a 45 chats. Le train avait vingt minutes de retard. La pomme est un fruit, acide ou sucré. Tom a 79 chats. Léa a 36 chats.\n\nRéponds uniquement par le nombre.",
+  "answer": 45
+ },
+ {
+  "id": "reading107",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько марок у Саши?\nТекст: Кошки спят до шестнадцати часов в сутки. Вчера весь день шёл дождь. У Игоря 90 марок. У Димы 79 марок. У Саши 55 марок. Снег выпал рано в этом году. Столица Франции — Париж. Поезд опоздал на двадцать минут. В библиотеке тихо и уютно. Чай лучше заваривать горячей водой. Летом море тёплое. У Лены 80 марок. Магазин закрывается в восемь. В городе открылся новый парк.\n\nВ ответ запиши только число.",
+  "answer": 55
+ },
+ {
+  "id": "reading108",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de amis a Tom ?\nTexte : Tom a 24 amis. Marie a 34 amis. La pomme est un fruit, acide ou sucré. Le magasin ferme à huit heures. Le train avait vingt minutes de retard. Un nouveau parc a ouvert en ville. La mer est chaude en été. Il faisait environ dix degrés. Anne a 30 amis. Les chats dorment jusqu'à seize heures par jour. Il a plu toute la journée hier. Le thé se prépare avec de l'eau chaude. Louis a 38 amis. La bibliothèque est calme.\n\nRéponds uniquement par le nombre.",
+  "answer": 24
+ },
+ {
+  "id": "reading109",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many cats does Tom have?\nText: Tea is best made with hot water. Cats sleep up to sixteen hours a day. A new park opened in the city. The train was twenty minutes late. Jack has 74 cats. The sea is warm in summer. The shop closes at eight. The library is quiet and cosy. The capital of France is Paris. Snow fell early this year. It rained all day yesterday. It was about ten degrees outside. An apple is a fruit; it can be sour or sweet. Tom has 40 cats.\n\nAnswer with the number only.",
+  "answer": 40
+ },
+ {
+  "id": "reading110",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de amis a Emma ?\nTexte : Un nouveau parc a ouvert en ville. Anne a 80 amis. Emma a 46 amis. Le train avait vingt minutes de retard. Il a plu toute la journée hier. La capitale de la France est Paris. Le thé se prépare avec de l'eau chaude. La neige est tombée tôt cette année. La mer est chaude en été. Les chats dorment jusqu'à seize heures par jour. La pomme est un fruit, acide ou sucré. La bibliothèque est calme. Le magasin ferme à huit heures. Il faisait environ dix degrés. Pierre a 39 amis.\n\nRéponds uniquement par le nombre.",
+  "answer": 46
+ },
+ {
+  "id": "reading111",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько кошек у Олега?\nТекст: В городе открылся новый парк. Столица Франции — Париж. У Игоря 92 кошки. На улице было около десяти градусов. У Лены 52 кошки. У Олега 3 кошки.\n\nВ ответ запиши только число.",
+  "answer": 3
+ },
+ {
+  "id": "reading112",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de chats a Anne ?\nTexte : La neige est tombée tôt cette année. Les chats dorment jusqu'à seize heures par jour. Un nouveau parc a ouvert en ville. Le magasin ferme à huit heures. La capitale de la France est Paris. Anne a 24 chats. Marie a 67 chats. Il a plu toute la journée hier. Emma a 34 chats.\n\nRéponds uniquement par le nombre.",
+  "answer": 24
+ },
+ {
+  "id": "reading113",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de poissons a Pierre ?\nTexte : Hugo a 34 poissons. Anne a 53 poissons. Pierre a 70 poissons. Le thé se prépare avec de l'eau chaude. Il faisait environ dix degrés. La pomme est un fruit, acide ou sucré. Tom a 75 poissons. Emma a 4 poissons.\n\nRéponds uniquement par le nombre.",
+  "answer": 70
+ },
+ {
+  "id": "reading114",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько книг у Веры?\nТекст: В городе открылся новый парк. В библиотеке тихо и уютно. Снег выпал рано в этом году. У Димы 71 книга. У Ани 12 книг. Летом море тёплое. У Веры 44 книги. Магазин закрывается в восемь. Кошки спят до шестнадцати часов в сутки. Вчера весь день шёл дождь. Поезд опоздал на двадцать минут. У Кати 78 книг. Чай лучше заваривать горячей водой. Яблоко — это фрукт, он бывает кислым и сладким. На улице было около десяти градусов. Столица Франции — Париж.\n\nВ ответ запиши только число.",
+  "answer": 44
+ },
+ {
+  "id": "reading115",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько друзей у Маши?\nТекст: У Игоря 18 друзей. У Маши 80 друзей. В библиотеке тихо и уютно. Кошки спят до шестнадцати часов в сутки. Летом море тёплое. У Димы 17 друзей.\n\nВ ответ запиши только число.",
+  "answer": 80
+ },
+ {
+  "id": "reading116",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько яблок у Олега?\nТекст: У Игоря 32 яблока. Вчера весь день шёл дождь. Яблоко — это фрукт, он бывает кислым и сладким. Снег выпал рано в этом году. У Маши 43 яблока. На улице было около десяти градусов. Столица Франции — Париж. Магазин закрывается в восемь. Чай лучше заваривать горячей водой. Кошки спят до шестнадцати часов в сутки. Летом море тёплое. В городе открылся новый парк. В библиотеке тихо и уютно. У Олега 73 яблока. Поезд опоздал на двадцать минут.\n\nВ ответ запиши только число.",
+  "answer": 73
+ },
+ {
+  "id": "reading117",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько рыбок у Олега?\nТекст: У Пети 92 рыбки. У Олега 86 рыбок. У Веры 3 рыбки.\n\nВ ответ запиши только число.",
+  "answer": 86
+ },
+ {
+  "id": "reading118",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de timbres a Léa ?\nTexte : Léa a 17 timbres. Emma a 73 timbres. Julie a 45 timbres. Paul a 49 timbres. Il faisait environ dix degrés.\n\nRéponds uniquement par le nombre.",
+  "answer": 17
+ },
+ {
+  "id": "reading119",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many apples does Mary have?\nText: Peter has 20 apples. Mike has 95 apples. Sam has 35 apples. Mary has 93 apples. The shop closes at eight.\n\nAnswer with the number only.",
+  "answer": 93
+ },
+ {
+  "id": "reading120",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de timbres a Anne ?\nTexte : Il faisait environ dix degrés. Louis a 95 timbres. La capitale de la France est Paris. La pomme est un fruit, acide ou sucré. Marie a 48 timbres. Le train avait vingt minutes de retard. Les chats dorment jusqu'à seize heures par jour. Anne a 30 timbres. Hugo a 79 timbres. La bibliothèque est calme. Pierre a 67 timbres.\n\nRéponds uniquement par le nombre.",
+  "answer": 30
+ },
+ {
+  "id": "reading121",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many fish does Sam have?\nText: Tom has 28 fish. The capital of France is Paris. Sam has 38 fish.\n\nAnswer with the number only.",
+  "answer": 38
+ },
+ {
+  "id": "reading122",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько марок у Ани?\nТекст: У Ани 79 марок. Чай лучше заваривать горячей водой. У Саши 58 марок. У Маши 66 марок. Летом море тёплое. Столица Франции — Париж. У Димы 22 марки.\n\nВ ответ запиши только число.",
+  "answer": 79
+ },
+ {
+  "id": "reading123",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de timbres a Pierre ?\nTexte : Paul a 93 timbres. La neige est tombée tôt cette année. Pierre a 45 timbres. Le magasin ferme à huit heures. Julie a 87 timbres. Marie a 18 timbres. La mer est chaude en été.\n\nRéponds uniquement par le nombre.",
+  "answer": 45
+ },
+ {
+  "id": "reading124",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько рыбок у Димы?\nТекст: Снег выпал рано в этом году. У Саши 73 рыбки. В городе открылся новый парк. Кошки спят до шестнадцати часов в сутки. Яблоко — это фрукт, он бывает кислым и сладким. На улице было около десяти градусов. У Димы 12 рыбок. У Лены 71 рыбка. У Кати 33 рыбки. Магазин закрывается в восемь.\n\nВ ответ запиши только число.",
+  "answer": 12
+ },
+ {
+  "id": "reading125",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько марок у Пети?\nТекст: У Саши 77 марок. У Пети 89 марок. У Кати 94 марки. На улице было около десяти градусов. Магазин закрывается в восемь. У Веры 80 марок. Вчера весь день шёл дождь.\n\nВ ответ запиши только число.",
+  "answer": 89
+ },
+ {
+  "id": "reading126",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many books does Mary have?\nText: Peter has 16 books. Tea is best made with hot water. The train was twenty minutes late. The capital of France is Paris. A new park opened in the city. The sea is warm in summer. Mary has 3 books. It rained all day yesterday.\n\nAnswer with the number only.",
+  "answer": 3
+ },
+ {
+  "id": "reading127",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de timbres a Emma ?\nTexte : Hugo a 59 timbres. Anne a 58 timbres. Julie a 74 timbres. Emma a 72 timbres. Marie a 17 timbres.\n\nRéponds uniquement par le nombre.",
+  "answer": 72
+ },
+ {
+  "id": "reading128",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько книг у Димы?\nТекст: У Олега 10 книг. В городе открылся новый парк. Столица Франции — Париж. На улице было около десяти градусов. Кошки спят до шестнадцати часов в сутки. У Димы 97 книг. Снег выпал рано в этом году. У Ани 46 книг. Вчера весь день шёл дождь. Летом море тёплое. Чай лучше заваривать горячей водой. У Лены 33 книги. У Саши 8 книг. Магазин закрывается в восемь. Поезд опоздал на двадцать минут.\n\nВ ответ запиши только число.",
+  "answer": 97
+ },
+ {
+  "id": "reading129",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько кошек у Олега?\nТекст: Чай лучше заваривать горячей водой. Снег выпал рано в этом году. У Маши 83 кошки. У Олега 67 кошек. Вчера весь день шёл дождь. Кошки спят до шестнадцати часов в сутки. Летом море тёплое. В городе открылся новый парк. Яблоко — это фрукт, он бывает кислым и сладким. Столица Франции — Париж. Поезд опоздал на двадцать минут. Магазин закрывается в восемь.\n\nВ ответ запиши только число.",
+  "answer": 67
+ },
+ {
+  "id": "reading130",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько марок у Ани?\nТекст: У Саши 86 марок. У Пети 19 марок. У Ани 49 марок. У Веры 89 марок. У Олега 6 марок.\n\nВ ответ запиши только число.",
+  "answer": 49
+ },
+ {
+  "id": "reading131",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many fish does Emma have?\nText: Mike has 37 fish. Snow fell early this year. The sea is warm in summer. Tom has 70 fish. Emma has 18 fish. Mary has 62 fish. Tea is best made with hot water.\n\nAnswer with the number only.",
+  "answer": 18
+ },
+ {
+  "id": "reading132",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many books does Mary have?\nText: A new park opened in the city. Mike has 29 books. Mary has 4 books. Anna has 47 books.\n\nAnswer with the number only.",
+  "answer": 4
+ },
+ {
+  "id": "reading133",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько кошек у Саши?\nТекст: В городе открылся новый парк. У Димы 41 кошка. У Саши 95 кошек. Столица Франции — Париж. Чай лучше заваривать горячей водой. На улице было около десяти градусов. Яблоко — это фрукт, он бывает кислым и сладким. Магазин закрывается в восемь.\n\nВ ответ запиши только число.",
+  "answer": 95
+ },
+ {
+  "id": "reading134",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many books does Jack have?\nText: Jack has 97 books. Snow fell early this year. Mary has 51 books. A new park opened in the city. Peter has 10 books. The library is quiet and cosy. The shop closes at eight. An apple is a fruit; it can be sour or sweet. The sea is warm in summer. The capital of France is Paris. Cats sleep up to sixteen hours a day. Tea is best made with hot water. It was about ten degrees outside.\n\nAnswer with the number only.",
+  "answer": 97
+ },
+ {
+  "id": "reading135",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many friends does Lucy have?\nText: Peter has 50 friends. Anna has 73 friends. Mike has 14 friends. Lucy has 54 friends.\n\nAnswer with the number only.",
+  "answer": 54
+ },
+ {
+  "id": "reading136",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько кошек у Олега?\nТекст: У Кати 71 кошка. У Олега 6 кошек. У Димы 52 кошки. В городе открылся новый парк. У Лены 87 кошек.\n\nВ ответ запиши только число.",
+  "answer": 6
+ },
+ {
+  "id": "reading137",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many books does Emma have?\nText: An apple is a fruit; it can be sour or sweet. It was about ten degrees outside. Lucy has 28 books. Tea is best made with hot water. The shop closes at eight. The capital of France is Paris. The train was twenty minutes late. Emma has 62 books. Sam has 32 books. It rained all day yesterday. The library is quiet and cosy. Cats sleep up to sixteen hours a day. The sea is warm in summer. A new park opened in the city. Snow fell early this year.\n\nAnswer with the number only.",
+  "answer": 62
+ },
+ {
+  "id": "reading138",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many friends does Emma have?\nText: Cats sleep up to sixteen hours a day. A new park opened in the city. The library is quiet and cosy. Tea is best made with hot water. It rained all day yesterday. The sea is warm in summer. Snow fell early this year. The capital of France is Paris. The train was twenty minutes late. Peter has 55 friends. Emma has 70 friends. It was about ten degrees outside. The shop closes at eight. Mike has 38 friends. An apple is a fruit; it can be sour or sweet. Anna has 93 friends.\n\nAnswer with the number only.",
+  "answer": 70
+ },
+ {
+  "id": "reading139",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de livres a Louis ?\nTexte : Léa a 58 livres. Les chats dorment jusqu'à seize heures par jour. La pomme est un fruit, acide ou sucré. Un nouveau parc a ouvert en ville. Le thé se prépare avec de l'eau chaude. Il faisait environ dix degrés. La capitale de la France est Paris. Louis a 51 livres. Julie a 20 livres. Le train avait vingt minutes de retard. La bibliothèque est calme. Le magasin ferme à huit heures. Il a plu toute la journée hier. La neige est tombée tôt cette année. La mer est chaude en été.\n\nRéponds uniquement par le nombre.",
+  "answer": 51
+ },
+ {
+  "id": "reading140",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many stamps does Kate have?\nText: Snow fell early this year. The sea is warm in summer. An apple is a fruit; it can be sour or sweet. The shop closes at eight. Cats sleep up to sixteen hours a day. Tea is best made with hot water. The capital of France is Paris. Sam has 13 stamps. The train was twenty minutes late. It rained all day yesterday. Peter has 22 stamps. It was about ten degrees outside. Kate has 82 stamps. A new park opened in the city. The library is quiet and cosy.\n\nAnswer with the number only.",
+  "answer": 82
+ },
+ {
+  "id": "reading141",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько рыбок у Димы?\nТекст: У Димы 66 рыбок. У Кати 91 рыбка. У Веры 78 рыбок.\n\nВ ответ запиши только число.",
+  "answer": 66
+ },
+ {
+  "id": "reading142",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько кошек у Кати?\nТекст: Яблоко — это фрукт, он бывает кислым и сладким. Магазин закрывается в восемь. На улице было около десяти градусов. Столица Франции — Париж. Летом море тёплое. В городе открылся новый парк. У Кати 89 кошек. У Ани 85 кошек. Поезд опоздал на двадцать минут. В библиотеке тихо и уютно. У Лены 12 кошек. Кошки спят до шестнадцати часов в сутки. Снег выпал рано в этом году. У Веры 84 кошки. Чай лучше заваривать горячей водой. Вчера весь день шёл дождь.\n\nВ ответ запиши только число.",
+  "answer": 89
+ },
+ {
+  "id": "reading143",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько книг у Лены?\nТекст: У Димы 56 книг. Столица Франции — Париж. Яблоко — это фрукт, он бывает кислым и сладким. Вчера весь день шёл дождь. Поезд опоздал на двадцать минут. В библиотеке тихо и уютно. Снег выпал рано в этом году. В городе открылся новый парк. Кошки спят до шестнадцати часов в сутки. У Лены 38 книг. Чай лучше заваривать горячей водой. У Кати 84 книги. Летом море тёплое.\n\nВ ответ запиши только число.",
+  "answer": 38
+ },
+ {
+  "id": "reading144",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько друзей у Олега?\nТекст: У Олега 95 друзей. У Димы 39 друзей. У Пети 29 друзей. У Маши 77 друзей.\n\nВ ответ запиши только число.",
+  "answer": 95
+ },
+ {
+  "id": "reading145",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько друзей у Саши?\nТекст: В библиотеке тихо и уютно. У Веры 81 друг. У Лены 46 друзей. У Саши 6 друзей. На улице было около десяти градусов. Яблоко — это фрукт, он бывает кислым и сладким.\n\nВ ответ запиши только число.",
+  "answer": 6
+ },
+ {
+  "id": "reading146",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько яблок у Саши?\nТекст: У Маши 63 яблока. У Саши 81 яблоко.\n\nВ ответ запиши только число.",
+  "answer": 81
+ },
+ {
+  "id": "reading147",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many stamps does Anna have?\nText: An apple is a fruit; it can be sour or sweet. A new park opened in the city. Tom has 16 stamps. The train was twenty minutes late. Peter has 74 stamps. The shop closes at eight. Mike has 84 stamps. The sea is warm in summer. It rained all day yesterday. Snow fell early this year. Anna has 23 stamps. The capital of France is Paris. Cats sleep up to sixteen hours a day. Tea is best made with hot water. It was about ten degrees outside. Sam has 21 stamps. The library is quiet and cosy.\n\nAnswer with the number only.",
+  "answer": 23
+ },
+ {
+  "id": "reading148",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many friends does Lucy have?\nText: The sea is warm in summer. Lucy has 97 friends. It rained all day yesterday. The library is quiet and cosy. The train was twenty minutes late. Anna has 31 friends. Tom has 18 friends. A new park opened in the city. The capital of France is Paris. Mike has 80 friends.\n\nAnswer with the number only.",
+  "answer": 97
+ },
+ {
+  "id": "reading149",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many friends does Mike have?\nText: Mike has 59 friends. Mary has 80 friends. Anna has 62 friends. Kate has 47 friends.\n\nAnswer with the number only.",
+  "answer": 59
+ },
+ {
+  "id": "reading150",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many cats does Lucy have?\nText: Anna has 35 cats. Mary has 50 cats. Lucy has 76 cats.\n\nAnswer with the number only.",
+  "answer": 76
+ },
+ {
+  "id": "reading151",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько рыбок у Кати?\nТекст: Вчера весь день шёл дождь. У Кати 78 рыбок. У Ани 45 рыбок. В городе открылся новый парк. У Саши 97 рыбок. Кошки спят до шестнадцати часов в сутки. Яблоко — это фрукт, он бывает кислым и сладким. У Игоря 88 рыбок. У Веры 46 рыбок. На улице было около десяти градусов. Столица Франции — Париж.\n\nВ ответ запиши только число.",
+  "answer": 78
+ },
+ {
+  "id": "reading152",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de pommes a Paul ?\nTexte : Julie a 69 pommes. La bibliothèque est calme. Pierre a 52 pommes. Paul a 19 pommes.\n\nRéponds uniquement par le nombre.",
+  "answer": 19
+ },
+ {
+  "id": "reading153",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de timbres a Marie ?\nTexte : Marie a 30 timbres. Paul a 61 timbres. Louis a 35 timbres. Il a plu toute la journée hier.\n\nRéponds uniquement par le nombre.",
+  "answer": 30
+ },
+ {
+  "id": "reading154",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько друзей у Пети?\nТекст: У Игоря 85 друзей. У Пети 47 друзей. У Веры 88 друзей. У Кати 15 друзей. У Маши 45 друзей.\n\nВ ответ запиши только число.",
+  "answer": 47
+ },
+ {
+  "id": "reading155",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько марок у Лены?\nТекст: У Олега 75 марок. У Лены 48 марок.\n\nВ ответ запиши только число.",
+  "answer": 48
+ },
+ {
+  "id": "reading156",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько книг у Ани?\nТекст: Чай лучше заваривать горячей водой. У Димы 20 книг. У Ани 92 книги. Столица Франции — Париж. На улице было около десяти градусов. Летом море тёплое. Яблоко — это фрукт, он бывает кислым и сладким. Поезд опоздал на двадцать минут. Магазин закрывается в восемь. В городе открылся новый парк. Вчера весь день шёл дождь. Кошки спят до шестнадцати часов в сутки.\n\nВ ответ запиши только число.",
+  "answer": 92
+ },
+ {
+  "id": "reading157",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many stamps does Jack have?\nText: Jack has 94 stamps. Kate has 9 stamps. Anna has 6 stamps. Emma has 84 stamps.\n\nAnswer with the number only.",
+  "answer": 94
+ },
+ {
+  "id": "reading158",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько книг у Кати?\nТекст: У Олега 39 книг. У Лены 11 книг. У Кати 93 книги. В городе открылся новый парк. У Веры 72 книги. Вчера весь день шёл дождь. Поезд опоздал на двадцать минут. У Ани 88 книг. Столица Франции — Париж. Снег выпал рано в этом году. Магазин закрывается в восемь.\n\nВ ответ запиши только число.",
+  "answer": 93
+ },
+ {
+  "id": "reading159",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de chats a Julie ?\nTexte : Pierre a 90 chats. Louis a 36 chats. Julie a 67 chats. Emma a 12 chats.\n\nRéponds uniquement par le nombre.",
+  "answer": 67
+ },
+ {
+  "id": "reading160",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de pommes a Paul ?\nTexte : Le thé se prépare avec de l'eau chaude. Louis a 45 pommes. Hugo a 62 pommes. Anne a 23 pommes. Emma a 32 pommes. Paul a 85 pommes.\n\nRéponds uniquement par le nombre.",
+  "answer": 85
+ },
+ {
+  "id": "reading161",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many friends does Anna have?\nText: Emma has 76 friends. Kate has 5 friends. The train was twenty minutes late. Sam has 69 friends. Anna has 53 friends. The shop closes at eight. Tom has 44 friends. Cats sleep up to sixteen hours a day.\n\nAnswer with the number only.",
+  "answer": 53
+ },
+ {
+  "id": "reading162",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many fish does Mary have?\nText: Tea is best made with hot water. A new park opened in the city. Tom has 5 fish. Cats sleep up to sixteen hours a day. It was about ten degrees outside. It rained all day yesterday. Mary has 37 fish. The sea is warm in summer. The library is quiet and cosy. Emma has 26 fish. The capital of France is Paris. An apple is a fruit; it can be sour or sweet. The train was twenty minutes late. Peter has 38 fish. Snow fell early this year. The shop closes at eight.\n\nAnswer with the number only.",
+  "answer": 37
+ },
+ {
+  "id": "reading163",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many fish does Jack have?\nText: Jack has 98 fish. Mike has 41 fish. Tea is best made with hot water. Peter has 9 fish. Emma has 64 fish.\n\nAnswer with the number only.",
+  "answer": 98
+ },
+ {
+  "id": "reading164",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many cats does Jack have?\nText: Mary has 66 cats. The shop closes at eight. It was about ten degrees outside. Cats sleep up to sixteen hours a day. Snow fell early this year. Tea is best made with hot water. Jack has 74 cats. The capital of France is Paris.\n\nAnswer with the number only.",
+  "answer": 74
+ },
+ {
+  "id": "reading165",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many apples does Anna have?\nText: The sea is warm in summer. Lucy has 47 apples. Anna has 71 apples.\n\nAnswer with the number only.",
+  "answer": 71
+ },
+ {
+  "id": "reading166",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько марок у Димы?\nТекст: Вчера весь день шёл дождь. У Маши 34 марки. У Олега 96 марок. У Димы 61 марка.\n\nВ ответ запиши только число.",
+  "answer": 61
+ },
+ {
+  "id": "reading167",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de livres a Tom ?\nTexte : La mer est chaude en été. La bibliothèque est calme. Les chats dorment jusqu'à seize heures par jour. Le magasin ferme à huit heures. Le thé se prépare avec de l'eau chaude. La capitale de la France est Paris. La pomme est un fruit, acide ou sucré. Le train avait vingt minutes de retard. Tom a 55 livres. La neige est tombée tôt cette année. Léa a 90 livres. Il a plu toute la journée hier. Il faisait environ dix degrés. Un nouveau parc a ouvert en ville.\n\nRéponds uniquement par le nombre.",
+  "answer": 55
+ },
+ {
+  "id": "reading168",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько рыбок у Лены?\nТекст: Чай лучше заваривать горячей водой. В городе открылся новый парк. В библиотеке тихо и уютно. Кошки спят до шестнадцати часов в сутки. Поезд опоздал на двадцать минут. У Саши 33 рыбки. Летом море тёплое. Магазин закрывается в восемь. Столица Франции — Париж. Яблоко — это фрукт, он бывает кислым и сладким. У Веры 63 рыбки. Вчера весь день шёл дождь. У Лены 6 рыбок. Снег выпал рано в этом году. На улице было около десяти градусов. У Маши 11 рыбок.\n\nВ ответ запиши только число.",
+  "answer": 6
+ },
+ {
+  "id": "reading169",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many books does Jack have?\nText: The shop closes at eight. It rained all day yesterday. Cats sleep up to sixteen hours a day. It was about ten degrees outside. Mary has 42 books. The library is quiet and cosy. Snow fell early this year. An apple is a fruit; it can be sour or sweet. Tea is best made with hot water. A new park opened in the city. Tom has 91 books. The capital of France is Paris. Jack has 17 books.\n\nAnswer with the number only.",
+  "answer": 17
+ },
+ {
+  "id": "reading170",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько рыбок у Димы?\nТекст: Кошки спят до шестнадцати часов в сутки. У Димы 78 рыбок. Магазин закрывается в восемь. У Кати 68 рыбок. Снег выпал рано в этом году.\n\nВ ответ запиши только число.",
+  "answer": 78
+ },
+ {
+  "id": "reading171",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько книг у Олега?\nТекст: У Ани 52 книги. У Олега 35 книг. У Игоря 82 книги. У Кати 57 книг. У Пети 23 книги.\n\nВ ответ запиши только число.",
+  "answer": 35
+ },
+ {
+  "id": "reading172",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько рыбок у Ани?\nТекст: Чай лучше заваривать горячей водой. Столица Франции — Париж. Поезд опоздал на двадцать минут. У Ани 95 рыбок. У Димы 78 рыбок. Магазин закрывается в восемь. У Олега 85 рыбок. В городе открылся новый парк. Летом море тёплое.\n\nВ ответ запиши только число.",
+  "answer": 95
+ },
+ {
+  "id": "reading173",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько яблок у Маши?\nТекст: Летом море тёплое. У Пети 69 яблок. У Маши 18 яблок.\n\nВ ответ запиши только число.",
+  "answer": 18
+ },
+ {
+  "id": "reading174",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько яблок у Пети?\nТекст: У Олега 69 яблок. Кошки спят до шестнадцати часов в сутки. Столица Франции — Париж. В городе открылся новый парк. Яблоко — это фрукт, он бывает кислым и сладким. На улице было около десяти градусов. Поезд опоздал на двадцать минут. В библиотеке тихо и уютно. Снег выпал рано в этом году. Летом море тёплое. У Пети 3 яблока. Вчера весь день шёл дождь. Магазин закрывается в восемь. Чай лучше заваривать горячей водой.\n\nВ ответ запиши только число.",
+  "answer": 3
+ },
+ {
+  "id": "reading175",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many fish does Emma have?\nText: Emma has 6 fish. Tea is best made with hot water. Lucy has 40 fish. Sam has 32 fish. Anna has 93 fish.\n\nAnswer with the number only.",
+  "answer": 6
+ },
+ {
+  "id": "reading176",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько книг у Лены?\nТекст: Столица Франции — Париж. На улице было около десяти градусов. Летом море тёплое. У Веры 6 книг. Кошки спят до шестнадцати часов в сутки. Снег выпал рано в этом году. Яблоко — это фрукт, он бывает кислым и сладким. Вчера весь день шёл дождь. У Лены 10 книг. Магазин закрывается в восемь. В городе открылся новый парк. Чай лучше заваривать горячей водой.\n\nВ ответ запиши только число.",
+  "answer": 10
+ },
+ {
+  "id": "reading177",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many books does Lucy have?\nText: Mike has 63 books. Kate has 57 books. Peter has 61 books. Lucy has 53 books. Cats sleep up to sixteen hours a day.\n\nAnswer with the number only.",
+  "answer": 53
+ },
+ {
+  "id": "reading178",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many apples does Sam have?\nText: Sam has 36 apples. Tom has 20 apples. The shop closes at eight. The capital of France is Paris. Cats sleep up to sixteen hours a day. Lucy has 87 apples.\n\nAnswer with the number only.",
+  "answer": 36
+ },
+ {
+  "id": "reading179",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько книг у Пети?\nТекст: Снег выпал рано в этом году. Яблоко — это фрукт, он бывает кислым и сладким. У Кати 29 книг. Чай лучше заваривать горячей водой. Кошки спят до шестнадцати часов в сутки. Летом море тёплое. У Пети 11 книг. Вчера весь день шёл дождь. В библиотеке тихо и уютно. У Димы 32 книги. На улице было около десяти градусов. В городе открылся новый парк. Поезд опоздал на двадцать минут. Магазин закрывается в восемь. У Саши 51 книга. Столица Франции — Париж. У Ани 57 книг.\n\nВ ответ запиши только число.",
+  "answer": 11
+ },
+ {
+  "id": "reading180",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько рыбок у Ани?\nТекст: У Пети 28 рыбок. У Ани 56 рыбок. Кошки спят до шестнадцати часов в сутки. У Саши 71 рыбка. Поезд опоздал на двадцать минут. Столица Франции — Париж.\n\nВ ответ запиши только число.",
+  "answer": 56
+ },
+ {
+  "id": "reading181",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many friends does Mike have?\nText: Snow fell early this year. It was about ten degrees outside. Cats sleep up to sixteen hours a day. Lucy has 79 friends. The shop closes at eight. It rained all day yesterday. An apple is a fruit; it can be sour or sweet. The sea is warm in summer. The capital of France is Paris. The library is quiet and cosy. Mike has 27 friends. A new park opened in the city. The train was twenty minutes late. Tea is best made with hot water. Mary has 71 friends.\n\nAnswer with the number only.",
+  "answer": 27
+ },
+ {
+  "id": "reading182",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько марок у Пети?\nТекст: У Димы 10 марок. Столица Франции — Париж. Чай лучше заваривать горячей водой. Поезд опоздал на двадцать минут. Кошки спят до шестнадцати часов в сутки. В городе открылся новый парк. Вчера весь день шёл дождь. У Пети 14 марок. Снег выпал рано в этом году. Магазин закрывается в восемь. В библиотеке тихо и уютно. На улице было около десяти градусов.\n\nВ ответ запиши только число.",
+  "answer": 14
+ },
+ {
+  "id": "reading183",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько книг у Веры?\nТекст: Столица Франции — Париж. Вчера весь день шёл дождь. В городе открылся новый парк. Чай лучше заваривать горячей водой. У Игоря 33 книги. У Олега 44 книги. У Веры 63 книги. Летом море тёплое. Снег выпал рано в этом году. В библиотеке тихо и уютно. На улице было около десяти градусов. У Ани 19 книг. Поезд опоздал на двадцать минут. Магазин закрывается в восемь. Яблоко — это фрукт, он бывает кислым и сладким. Кошки спят до шестнадцати часов в сутки.\n\nВ ответ запиши только число.",
+  "answer": 63
+ },
+ {
+  "id": "reading184",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько книг у Веры?\nТекст: У Игоря 96 книг. Кошки спят до шестнадцати часов в сутки. Поезд опоздал на двадцать минут. Столица Франции — Париж. У Веры 98 книг. В библиотеке тихо и уютно. Яблоко — это фрукт, он бывает кислым и сладким. На улице было около десяти градусов. У Лены 23 книги.\n\nВ ответ запиши только число.",
+  "answer": 98
+ },
+ {
+  "id": "reading185",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько кошек у Ани?\nТекст: У Олега 19 кошек. В библиотеке тихо и уютно. У Димы 56 кошек. Магазин закрывается в восемь. На улице было около десяти градусов. Яблоко — это фрукт, он бывает кислым и сладким. У Ани 39 кошек. Чай лучше заваривать горячей водой. Поезд опоздал на двадцать минут.\n\nВ ответ запиши только число.",
+  "answer": 39
+ },
+ {
+  "id": "reading186",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de pommes a Tom ?\nTexte : Il faisait environ dix degrés. Tom a 59 pommes. La mer est chaude en été. La neige est tombée tôt cette année. Un nouveau parc a ouvert en ville. Julie a 56 pommes. Le magasin ferme à huit heures. Le train avait vingt minutes de retard. La bibliothèque est calme. Il a plu toute la journée hier. Pierre a 51 pommes. La pomme est un fruit, acide ou sucré. La capitale de la France est Paris. Hugo a 42 pommes.\n\nRéponds uniquement par le nombre.",
+  "answer": 59
+ },
+ {
+  "id": "reading187",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько рыбок у Лены?\nТекст: Снег выпал рано в этом году. У Пети 94 рыбки. Поезд опоздал на двадцать минут. В городе открылся новый парк. Кошки спят до шестнадцати часов в сутки. В библиотеке тихо и уютно. У Веры 18 рыбок. Летом море тёплое. Вчера весь день шёл дождь. У Ани 54 рыбки. Столица Франции — Париж. Яблоко — это фрукт, он бывает кислым и сладким. У Лены 32 рыбки. У Игоря 33 рыбки. На улице было около десяти градусов. Чай лучше заваривать горячей водой. Магазин закрывается в восемь.\n\nВ ответ запиши только число.",
+  "answer": 32
+ },
+ {
+  "id": "reading188",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько кошек у Лены?\nТекст: Магазин закрывается в восемь. Яблоко — это фрукт, он бывает кислым и сладким. У Веры 68 кошек. Поезд опоздал на двадцать минут. У Лены 69 кошек. Снег выпал рано в этом году. Летом море тёплое. На улице было около десяти градусов. В городе открылся новый парк. В библиотеке тихо и уютно. Вчера весь день шёл дождь. Чай лучше заваривать горячей водой.\n\nВ ответ запиши только число.",
+  "answer": 69
+ },
+ {
+  "id": "reading189",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de poissons a Louis ?\nTexte : Le magasin ferme à huit heures. Louis a 7 poissons. Tom a 85 poissons. La neige est tombée tôt cette année. La mer est chaude en été. Anne a 69 poissons. Paul a 4 poissons.\n\nRéponds uniquement par le nombre.",
+  "answer": 7
+ },
+ {
+  "id": "reading190",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько яблок у Олега?\nТекст: Вчера весь день шёл дождь. В городе открылся новый парк. В библиотеке тихо и уютно. У Кати 31 яблоко. Кошки спят до шестнадцати часов в сутки. Летом море тёплое. На улице было около десяти градусов. Яблоко — это фрукт, он бывает кислым и сладким. У Олега 17 яблок. Поезд опоздал на двадцать минут. Магазин закрывается в восемь. Снег выпал рано в этом году.\n\nВ ответ запиши только число.",
+  "answer": 17
+ },
+ {
+  "id": "reading191",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько яблок у Димы?\nТекст: У Маши 35 яблок. Снег выпал рано в этом году. Кошки спят до шестнадцати часов в сутки. Чай лучше заваривать горячей водой. Поезд опоздал на двадцать минут. Летом море тёплое. Вчера весь день шёл дождь. У Лены 70 яблок. В библиотеке тихо и уютно. Столица Франции — Париж. На улице было около десяти градусов. У Димы 43 яблока. Яблоко — это фрукт, он бывает кислым и сладким.\n\nВ ответ запиши только число.",
+  "answer": 43
+ },
+ {
+  "id": "reading192",
+  "bench": "reading",
+  "lang": "en",
+  "think": false,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many apples does Mike have?\nText: Mike has 20 apples. Sam has 12 apples. Anna has 26 apples.\n\nAnswer with the number only.",
+  "answer": 20
+ },
+ {
+  "id": "reading193",
+  "bench": "reading",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько рыбок у Веры?\nТекст: У Игоря 48 рыбок. У Веры 92 рыбки. Снег выпал рано в этом году. У Олега 50 рыбок. У Пети 11 рыбок.\n\nВ ответ запиши только число.",
+  "answer": 92
+ },
+ {
+  "id": "reading194",
+  "bench": "reading",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Прочитай текст и ответь на вопрос.\n\nВопрос: Сколько друзей у Пети?\nТекст: У Пети 28 друзей. У Маши 84 друга. Чай лучше заваривать горячей водой. У Саши 63 друга.\n\nВ ответ запиши только число.",
+  "answer": 28
+ },
+ {
+  "id": "reading195",
+  "bench": "reading",
+  "lang": "en",
+  "think": true,
+  "prompt": "Read the text and answer the question.\n\nQuestion: How many stamps does Peter have?\nText: Mary has 12 stamps. Tea is best made with hot water. The library is quiet and cosy. The sea is warm in summer. Cats sleep up to sixteen hours a day. Emma has 70 stamps. A new park opened in the city. It was about ten degrees outside. It rained all day yesterday. Lucy has 98 stamps. Anna has 87 stamps. Snow fell early this year. An apple is a fruit; it can be sour or sweet. The capital of France is Paris. The train was twenty minutes late. The shop closes at eight. Peter has 84 stamps.\n\nAnswer with the number only.",
+  "answer": 84
+ },
+ {
+  "id": "reading196",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de poissons a Julie ?\nTexte : Le thé se prépare avec de l'eau chaude. La mer est chaude en été. Le magasin ferme à huit heures. La capitale de la France est Paris. La bibliothèque est calme. La neige est tombée tôt cette année. Le train avait vingt minutes de retard. Un nouveau parc a ouvert en ville. Il a plu toute la journée hier. Tom a 52 poissons. Julie a 15 poissons. Les chats dorment jusqu'à seize heures par jour. Paul a 9 poissons. Il faisait environ dix degrés. La pomme est un fruit, acide ou sucré. Léa a 98 poissons. Anne a 5 poissons.\n\nRéponds uniquement par le nombre.",
+  "answer": 15
+ },
+ {
+  "id": "reading197",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de chats a Marie ?\nTexte : La bibliothèque est calme. La neige est tombée tôt cette année. Anne a 30 chats. Pierre a 64 chats. Le thé se prépare avec de l'eau chaude. La mer est chaude en été. Il faisait environ dix degrés. Léa a 46 chats. Il a plu toute la journée hier. Emma a 23 chats. Marie a 61 chats.\n\nRéponds uniquement par le nombre.",
+  "answer": 61
+ },
+ {
+  "id": "reading198",
+  "bench": "reading",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de pommes a Léa ?\nTexte : Le magasin ferme à huit heures. Les chats dorment jusqu'à seize heures par jour. La bibliothèque est calme. Il faisait environ dix degrés. La mer est chaude en été. La capitale de la France est Paris. La neige est tombée tôt cette année. Hugo a 90 pommes. Anne a 29 pommes. La pomme est un fruit, acide ou sucré. Un nouveau parc a ouvert en ville. Emma a 47 pommes. Marie a 45 pommes. Léa a 56 pommes. Le train avait vingt minutes de retard. Le thé se prépare avec de l'eau chaude. Il a plu toute la journée hier.\n\nRéponds uniquement par le nombre.",
+  "answer": 56
+ },
+ {
+  "id": "reading199",
+  "bench": "reading",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Lis le texte et réponds à la question.\n\nQuestion : Combien de poissons a Léa ?\nTexte : Tom a 62 poissons. Marie a 78 poissons. La capitale de la France est Paris. Le train avait vingt minutes de retard. Le thé se prépare avec de l'eau chaude. Léa a 6 poissons.\n\nRéponds uniquement par le nombre.",
+  "answer": 6
+ }
+]

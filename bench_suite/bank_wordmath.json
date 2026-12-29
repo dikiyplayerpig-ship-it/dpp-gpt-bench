@@ -1,0 +1,2702 @@
+[
+ {
+  "id": "wordmath0",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 1,
+  "prompt": "Помоги решить: Дима купил 4 тетради по 49 руб. Сколько рублей Дима заплатил?",
+  "answer": 196
+ },
+ {
+  "id": "wordmath1",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 3,
+  "prompt": "Aide-moi à résoudre : Marie a acheté 4 stylos à 19 euros et 3 carnets à 14 euros, et a payé avec 300 euros. Combien de monnaie a reçu Marie ?",
+  "answer": 182
+ },
+ {
+  "id": "wordmath2",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Problème : Louis a acheté 2 gâteaux à 24 euros et a payé avec 100 euros. Combien de monnaie Louis a-t-il reçu ?",
+  "answer": 52
+ },
+ {
+  "id": "wordmath3",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Aide-moi à résoudre : Un livre a 80 pages. Marie lit 12 pages par jour. Combien de pages reste-t-il après 3 jours ?",
+  "answer": 44
+ },
+ {
+  "id": "wordmath4",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Word problem: Mary had 26 stickers, gave 7 to a friend and then bought 22 more. How many stickers does Mary have now?",
+  "answer": 41
+ },
+ {
+  "id": "wordmath5",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "В 5 коробках по 6 печений. Съели 26 печений. Сколько печений осталось?",
+  "answer": 4
+ },
+ {
+  "id": "wordmath6",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 1,
+  "prompt": "Задача: Петя купил 9 тетрадей по 45 руб. Сколько рублей Петя заплатил?",
+  "answer": 405
+ },
+ {
+  "id": "wordmath7",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Résous : Louis a 7 timbres et Julie en a 5 fois plus. Combien de timbres ont-ils ensemble ?",
+  "answer": 42
+ },
+ {
+  "id": "wordmath8",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Aide-moi à résoudre : Il y a 6 boîtes de 7 biscuits. On a mangé 28 biscuits. Combien de biscuits reste-t-il ?",
+  "answer": 14
+ },
+ {
+  "id": "wordmath9",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "There are 8 boxes with 9 cookies in each. 9 cookies were eaten. How many cookies are left?",
+  "answer": 63
+ },
+ {
+  "id": "wordmath10",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 1,
+  "prompt": "Help me solve this: A train travels at 8 km/h. How far does it go in 7 hours?",
+  "answer": 56
+ },
+ {
+  "id": "wordmath11",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 3,
+  "prompt": "Реши задачу: Петя купил 2 ручки по 23 руб. и 3 блокнота по 36 руб. Петя дал продавцу 200 рублей. Сколько сдачи получил Петя?",
+  "answer": 46
+ },
+ {
+  "id": "wordmath12",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 1,
+  "prompt": "Solve: 77 sweets were shared equally among 7 children. How many sweets did each child get?",
+  "answer": 11
+ },
+ {
+  "id": "wordmath13",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Tom is 3 years older than Jack. Jack is 30. What is the sum of their ages?",
+  "answer": 63
+ },
+ {
+  "id": "wordmath14",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 1,
+  "prompt": "Word problem: 57 sweets were shared equally among 3 children. How many sweets did each child get?",
+  "answer": 19
+ },
+ {
+  "id": "wordmath15",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Problème : Paul a 6 timbres et Anne en a 2 fois plus. Combien de timbres ont-ils ensemble ?",
+  "answer": 18
+ },
+ {
+  "id": "wordmath16",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Задача: В 3 коробках по 9 печений. Съели 21 печенье. Сколько печений осталось?",
+  "answer": 6
+ },
+ {
+  "id": "wordmath17",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Реши задачу: Дима на 4 года старше, чем Олег. Возраст Олега — 20 лет. Сколько лет им вместе?",
+  "answer": 44
+ },
+ {
+  "id": "wordmath18",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 1,
+  "prompt": "Поезд едет со скоростью 26 км/ч. Какое расстояние он проедет за 7 часов?",
+  "answer": 182
+ },
+ {
+  "id": "wordmath19",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 1,
+  "prompt": "Задача: 60 конфет разделили поровну между 3 детьми. Сколько конфет получил каждый?",
+  "answer": 20
+ },
+ {
+  "id": "wordmath20",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 3,
+  "prompt": "Anne a acheté 3 stylos à 37 euros et 5 carnets à 39 euros, et a payé avec 1000 euros. Combien de monnaie a reçu Anne ?",
+  "answer": 694
+ },
+ {
+  "id": "wordmath21",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 1,
+  "prompt": "Aide-moi à résoudre : Louis a acheté 6 cahiers à 63 euros chacun. Combien d'euros Louis a-t-il payé ?",
+  "answer": 378
+ },
+ {
+  "id": "wordmath22",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Julie a 6 ans de plus que Marie. Marie a 9 ans. Quelle est la somme de leurs âges ?",
+  "answer": 24
+ },
+ {
+  "id": "wordmath23",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Problème : Un livre a 81 pages. Pierre lit 27 pages par jour. Combien de pages reste-t-il après 2 jours ?",
+  "answer": 27
+ },
+ {
+  "id": "wordmath24",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Solve: Tom is 15 years older than Mary. Mary is 15. What is the sum of their ages?",
+  "answer": 45
+ },
+ {
+  "id": "wordmath25",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Il y a 7 boîtes de 11 biscuits. On a mangé 55 biscuits. Combien de biscuits reste-t-il ?",
+  "answer": 22
+ },
+ {
+  "id": "wordmath26",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 3,
+  "prompt": "Маша купила 2 ручки по 19 руб. и 5 блокнотов по 26 руб. Маша дала продавцу 300 рублей. Сколько сдачи получила Маша?",
+  "answer": 132
+ },
+ {
+  "id": "wordmath27",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Реши задачу: У Пети 17 марок, а у Олега в 4 раза больше. Сколько марок у них вместе?",
+  "answer": 85
+ },
+ {
+  "id": "wordmath28",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Résous : Anne a 16 timbres et Julie en a 5 fois plus. Combien de timbres ont-ils ensemble ?",
+  "answer": 96
+ },
+ {
+  "id": "wordmath29",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Задача: Аня на 2 года старше, чем Олег. Возраст Олега — 18 лет. Сколько лет им вместе?",
+  "answer": 38
+ },
+ {
+  "id": "wordmath30",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Задача: У Ани 20 марок, а у Пети в 5 раз больше. Сколько марок у них вместе?",
+  "answer": 120
+ },
+ {
+  "id": "wordmath31",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 1,
+  "prompt": "Задача: Олег купил 7 тетрадей по 81 руб. Сколько рублей Олег заплатил?",
+  "answer": 567
+ },
+ {
+  "id": "wordmath32",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Помоги решить: Дима купил 4 пирожка по 48 руб. и заплатил купюрой в 500 рублей. Сколько рублей сдачи получил Дима?",
+  "answer": 308
+ },
+ {
+  "id": "wordmath33",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 1,
+  "prompt": "Word problem: A train travels at 20 km/h. How far does it go in 4 hours?",
+  "answer": 80
+ },
+ {
+  "id": "wordmath34",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 1,
+  "prompt": "Problème : On a partagé 27 bonbons également entre 3 enfants. Combien de bonbons chaque enfant a-t-il reçus ?",
+  "answer": 9
+ },
+ {
+  "id": "wordmath35",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 3,
+  "prompt": "Задача: Дима купил 4 ручки по 13 руб. и 3 блокнота по 10 руб. Дима дал продавцу 500 рублей. Сколько сдачи получил Дима?",
+  "answer": 418
+ },
+ {
+  "id": "wordmath36",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Реши задачу: В 4 коробках по 7 печений. Съели 22 печенья. Сколько печений осталось?",
+  "answer": 6
+ },
+ {
+  "id": "wordmath37",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 1,
+  "prompt": "Помоги решить: Поезд едет со скоростью 74 км/ч. Какое расстояние он проедет за 7 часов?",
+  "answer": 518
+ },
+ {
+  "id": "wordmath38",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Aide-moi à résoudre : Paul a 4 ans de plus que Louis. Louis a 20 ans. Quelle est la somme de leurs âges ?",
+  "answer": 44
+ },
+ {
+  "id": "wordmath39",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Реши задачу: Катя купила 5 пирожков по 65 руб. и заплатила купюрой в 1000 рублей. Сколько рублей сдачи получила Катя?",
+  "answer": 675
+ },
+ {
+  "id": "wordmath40",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 1,
+  "prompt": "Word problem: A train travels at 16 km/h. How far does it go in 3 hours?",
+  "answer": 48
+ },
+ {
+  "id": "wordmath41",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 1,
+  "prompt": "Aide-moi à résoudre : On a partagé 100 bonbons également entre 4 enfants. Combien de bonbons chaque enfant a-t-il reçus ?",
+  "answer": 25
+ },
+ {
+  "id": "wordmath42",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Задача: Аня купила 3 пирожка по 35 руб. и заплатила купюрой в 500 рублей. Сколько рублей сдачи получила Аня?",
+  "answer": 395
+ },
+ {
+  "id": "wordmath43",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 1,
+  "prompt": "Solve: 65 sweets were shared equally among 5 children. How many sweets did each child get?",
+  "answer": 13
+ },
+ {
+  "id": "wordmath44",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Problème : Marie avait 87 autocollants. Elle en a donné 7 à un ami, puis en a acheté 30. Combien d'autocollants a Marie maintenant ?",
+  "answer": 110
+ },
+ {
+  "id": "wordmath45",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Résous : Pierre avait 45 autocollants. Il en a donné 12 à un ami, puis en a acheté 18. Combien d'autocollants a Pierre maintenant ?",
+  "answer": 51
+ },
+ {
+  "id": "wordmath46",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 1,
+  "prompt": "Aide-moi à résoudre : On a partagé 48 bonbons également entre 8 enfants. Combien de bonbons chaque enfant a-t-il reçus ?",
+  "answer": 6
+ },
+ {
+  "id": "wordmath47",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 1,
+  "prompt": "Solve: Mary bought 8 notebooks at 15 dollars each. How many dollars did Mary pay?",
+  "answer": 120
+ },
+ {
+  "id": "wordmath48",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Задача: В 8 коробках по 6 печений. Съели 43 печенья. Сколько печений осталось?",
+  "answer": 5
+ },
+ {
+  "id": "wordmath49",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Résous : Paul a 2 ans de plus que Louis. Louis a 5 ans. Quelle est la somme de leurs âges ?",
+  "answer": 12
+ },
+ {
+  "id": "wordmath50",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 1,
+  "prompt": "Problème : Louis a acheté 7 cahiers à 77 euros chacun. Combien d'euros Louis a-t-il payé ?",
+  "answer": 539
+ },
+ {
+  "id": "wordmath51",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 3,
+  "prompt": "Solve: Kate bought 3 pens at 20 dollars each and 4 notepads at 39 dollars each, and paid with 1000 dollars. How much change did Kate get?",
+  "answer": 784
+ },
+ {
+  "id": "wordmath52",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Help me solve this: Anna is 12 years older than Tom. Tom is 31. What is the sum of their ages?",
+  "answer": 74
+ },
+ {
+  "id": "wordmath53",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Problème : Un livre a 245 pages. Julie lit 15 pages par jour. Combien de pages reste-t-il après 7 jours ?",
+  "answer": 140
+ },
+ {
+  "id": "wordmath54",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 1,
+  "prompt": "Поезд едет со скоростью 22 км/ч. Какое расстояние он проедет за 4 часа?",
+  "answer": 88
+ },
+ {
+  "id": "wordmath55",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 1,
+  "prompt": "Problème : Un train roule à 6 km/h. Quelle distance parcourt-il en 5 heures ?",
+  "answer": 30
+ },
+ {
+  "id": "wordmath56",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Help me solve this: Tom is 8 years older than Kate. Kate is 15. What is the sum of their ages?",
+  "answer": 38
+ },
+ {
+  "id": "wordmath57",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 1,
+  "prompt": "Help me solve this: A train travels at 58 km/h. How far does it go in 4 hours?",
+  "answer": 232
+ },
+ {
+  "id": "wordmath58",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Реши задачу: В книге 77 страниц. Аня читает по 26 страниц в день. Сколько страниц останется прочитать через 2 дня?",
+  "answer": 25
+ },
+ {
+  "id": "wordmath59",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 1,
+  "prompt": "18 конфет разделили поровну между 3 детьми. Сколько конфет получил каждый?",
+  "answer": 6
+ },
+ {
+  "id": "wordmath60",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Реши задачу: В книге 156 страниц. Маша читает по 13 страниц в день. Сколько страниц останется прочитать через 4 дня?",
+  "answer": 104
+ },
+ {
+  "id": "wordmath61",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 3,
+  "prompt": "Word problem: Tom bought 5 pens at 22 dollars each and 5 notepads at 40 dollars each, and paid with 500 dollars. How much change did Tom get?",
+  "answer": 190
+ },
+ {
+  "id": "wordmath62",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "В книге 120 страниц. Катя читает по 14 страниц в день. Сколько страниц останется прочитать через 6 дней?",
+  "answer": 36
+ },
+ {
+  "id": "wordmath63",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 1,
+  "prompt": "Помоги решить: 136 конфет разделили поровну между 8 детьми. Сколько конфет получил каждый?",
+  "answer": 17
+ },
+ {
+  "id": "wordmath64",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Kate is 14 years older than Jack. Jack is 33. What is the sum of their ages?",
+  "answer": 80
+ },
+ {
+  "id": "wordmath65",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Аня на 13 лет старше, чем Катя. Возраст Кати — 29 лет. Сколько лет им вместе?",
+  "answer": 71
+ },
+ {
+  "id": "wordmath66",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 1,
+  "prompt": "A train travels at 85 km/h. How far does it go in 4 hours?",
+  "answer": 340
+ },
+ {
+  "id": "wordmath67",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Solve: A book has 32 pages. Tom reads 10 pages a day. How many pages are left after 2 days?",
+  "answer": 12
+ },
+ {
+  "id": "wordmath68",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "У Олега 14 марок, а у Кати в 2 раза больше. Сколько марок у них вместе?",
+  "answer": 42
+ },
+ {
+  "id": "wordmath69",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Word problem: Jack had 73 stickers, gave 9 to a friend and then bought 7 more. How many stickers does Jack have now?",
+  "answer": 71
+ },
+ {
+  "id": "wordmath70",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Word problem: A book has 140 pages. Peter reads 26 pages a day. How many pages are left after 4 days?",
+  "answer": 36
+ },
+ {
+  "id": "wordmath71",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "У Маши 16 марок, а у Димы в 2 раза больше. Сколько марок у них вместе?",
+  "answer": 48
+ },
+ {
+  "id": "wordmath72",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Реши задачу: У Ани 12 марок, а у Кати в 2 раза больше. Сколько марок у них вместе?",
+  "answer": 36
+ },
+ {
+  "id": "wordmath73",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Word problem: Kate is 9 years older than Mary. Mary is 21. What is the sum of their ages?",
+  "answer": 51
+ },
+ {
+  "id": "wordmath74",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Помоги решить: У Олега 17 марок, а у Пети в 5 раз больше. Сколько марок у них вместе?",
+  "answer": 102
+ },
+ {
+  "id": "wordmath75",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 3,
+  "prompt": "Résous : Marie a acheté 3 stylos à 39 euros et 3 carnets à 34 euros, et a payé avec 500 euros. Combien de monnaie a reçu Marie ?",
+  "answer": 281
+ },
+ {
+  "id": "wordmath76",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Реши задачу: Маша купила 2 пирожка по 34 руб. и заплатила купюрой в 500 рублей. Сколько рублей сдачи получила Маша?",
+  "answer": 432
+ },
+ {
+  "id": "wordmath77",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Word problem: Mary has 14 stamps and Jack has 2 times as many. How many stamps do they have together?",
+  "answer": 42
+ },
+ {
+  "id": "wordmath78",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 1,
+  "prompt": "Word problem: A train travels at 45 km/h. How far does it go in 3 hours?",
+  "answer": 135
+ },
+ {
+  "id": "wordmath79",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Help me solve this: Jack has 17 stamps and Peter has 2 times as many. How many stamps do they have together?",
+  "answer": 51
+ },
+ {
+  "id": "wordmath80",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Louis a 4 timbres et Pierre en a 2 fois plus. Combien de timbres ont-ils ensemble ?",
+  "answer": 12
+ },
+ {
+  "id": "wordmath81",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Помоги решить: Аня на 5 лет старше, чем Дима. Возраст Димы — 10 лет. Сколько лет им вместе?",
+  "answer": 25
+ },
+ {
+  "id": "wordmath82",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Solve: Jack has 15 stamps and Anna has 5 times as many. How many stamps do they have together?",
+  "answer": 90
+ },
+ {
+  "id": "wordmath83",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 1,
+  "prompt": "Résous : Un train roule à 22 km/h. Quelle distance parcourt-il en 5 heures ?",
+  "answer": 110
+ },
+ {
+  "id": "wordmath84",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Help me solve this: Kate is 2 years older than Tom. Tom is 7. What is the sum of their ages?",
+  "answer": 16
+ },
+ {
+  "id": "wordmath85",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Problème : Louis avait 27 autocollants. Il en a donné 11 à un ami, puis en a acheté 16. Combien d'autocollants a Louis maintenant ?",
+  "answer": 32
+ },
+ {
+  "id": "wordmath86",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Problème : Louis a 5 timbres et Paul en a 4 fois plus. Combien de timbres ont-ils ensemble ?",
+  "answer": 25
+ },
+ {
+  "id": "wordmath87",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 1,
+  "prompt": "Помоги решить: Поезд едет со скоростью 75 км/ч. Какое расстояние он проедет за 6 часов?",
+  "answer": 450
+ },
+ {
+  "id": "wordmath88",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Solve: A book has 199 pages. Tom reads 10 pages a day. How many pages are left after 6 days?",
+  "answer": 139
+ },
+ {
+  "id": "wordmath89",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Word problem: Kate had 42 stickers, gave 4 to a friend and then bought 4 more. How many stickers does Kate have now?",
+  "answer": 42
+ },
+ {
+  "id": "wordmath90",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Реши задачу: В книге 273 страницы. Катя читает по 28 страниц в день. Сколько страниц останется прочитать через 6 дней?",
+  "answer": 105
+ },
+ {
+  "id": "wordmath91",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 1,
+  "prompt": "Помоги решить: 48 конфет разделили поровну между 4 детьми. Сколько конфет получил каждый?",
+  "answer": 12
+ },
+ {
+  "id": "wordmath92",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "A book has 105 pages. Anna reads 26 pages a day. How many pages are left after 2 days?",
+  "answer": 53
+ },
+ {
+  "id": "wordmath93",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Peter bought 4 pies at 66 dollars each and paid with 500 dollars. How much change did Peter get?",
+  "answer": 236
+ },
+ {
+  "id": "wordmath94",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "В 4 коробках по 9 печений. Съели 7 печений. Сколько печений осталось?",
+  "answer": 29
+ },
+ {
+  "id": "wordmath95",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 1,
+  "prompt": "60 конфет разделили поровну между 6 детьми. Сколько конфет получил каждый?",
+  "answer": 10
+ },
+ {
+  "id": "wordmath96",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 1,
+  "prompt": "Solve: A train travels at 39 km/h. How far does it go in 4 hours?",
+  "answer": 156
+ },
+ {
+  "id": "wordmath97",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 1,
+  "prompt": "Julie a acheté 8 cahiers à 66 euros chacun. Combien d'euros Julie a-t-elle payé ?",
+  "answer": 528
+ },
+ {
+  "id": "wordmath98",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Aide-moi à résoudre : Il y a 7 boîtes de 11 biscuits. On a mangé 71 biscuits. Combien de biscuits reste-t-il ?",
+  "answer": 6
+ },
+ {
+  "id": "wordmath99",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 1,
+  "prompt": "Задача: Поезд едет со скоростью 87 км/ч. Какое расстояние он проедет за 2 часа?",
+  "answer": 174
+ },
+ {
+  "id": "wordmath100",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 3,
+  "prompt": "Kate bought 5 pens at 27 dollars each and 3 notepads at 38 dollars each, and paid with 1000 dollars. How much change did Kate get?",
+  "answer": 751
+ },
+ {
+  "id": "wordmath101",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Solve: A book has 240 pages. Anna reads 16 pages a day. How many pages are left after 6 days?",
+  "answer": 144
+ },
+ {
+  "id": "wordmath102",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Problème : Pierre avait 48 autocollants. Il en a donné 14 à un ami, puis en a acheté 25. Combien d'autocollants a Pierre maintenant ?",
+  "answer": 59
+ },
+ {
+  "id": "wordmath103",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Jack is 6 years older than Anna. Anna is 24. What is the sum of their ages?",
+  "answer": 54
+ },
+ {
+  "id": "wordmath104",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "A book has 106 pages. Mary reads 16 pages a day. How many pages are left after 4 days?",
+  "answer": 42
+ },
+ {
+  "id": "wordmath105",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Solve: Jack is 15 years older than Kate. Kate is 23. What is the sum of their ages?",
+  "answer": 61
+ },
+ {
+  "id": "wordmath106",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Реши задачу: У Маши было 38 наклеек. Маша подарила другу 13 наклеек, а потом купила ещё 4. Сколько наклеек стало у Маши?",
+  "answer": 29
+ },
+ {
+  "id": "wordmath107",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Solve: Mary is 9 years older than Jack. Jack is 34. What is the sum of their ages?",
+  "answer": 77
+ },
+ {
+  "id": "wordmath108",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Word problem: Tom had 58 stickers, gave 18 to a friend and then bought 14 more. How many stickers does Tom have now?",
+  "answer": 54
+ },
+ {
+  "id": "wordmath109",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 1,
+  "prompt": "Marie a acheté 5 cahiers à 44 euros chacun. Combien d'euros Marie a-t-elle payé ?",
+  "answer": 220
+ },
+ {
+  "id": "wordmath110",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 3,
+  "prompt": "Помоги решить: Дима купил 5 ручек по 24 руб. и 2 блокнота по 29 руб. Дима дал продавцу 1000 рублей. Сколько сдачи получил Дима?",
+  "answer": 822
+ },
+ {
+  "id": "wordmath111",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 1,
+  "prompt": "Задача: Поезд едет со скоростью 70 км/ч. Какое расстояние он проедет за 7 часов?",
+  "answer": 490
+ },
+ {
+  "id": "wordmath112",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Problème : Louis a 4 ans de plus que Marie. Marie a 38 ans. Quelle est la somme de leurs âges ?",
+  "answer": 80
+ },
+ {
+  "id": "wordmath113",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Помоги решить: У Ани было 68 наклеек. Аня подарила другу 12 наклеек, а потом купила ещё 25. Сколько наклеек стало у Ани?",
+  "answer": 81
+ },
+ {
+  "id": "wordmath114",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "У Ани 4 марки, а у Маши в 2 раза больше. Сколько марок у них вместе?",
+  "answer": 12
+ },
+ {
+  "id": "wordmath115",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 1,
+  "prompt": "Задача: Олег купил 5 тетрадей по 14 руб. Сколько рублей Олег заплатил?",
+  "answer": 70
+ },
+ {
+  "id": "wordmath116",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Anna had 66 stickers, gave 18 to a friend and then bought 11 more. How many stickers does Anna have now?",
+  "answer": 59
+ },
+ {
+  "id": "wordmath117",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 1,
+  "prompt": "152 sweets were shared equally among 8 children. How many sweets did each child get?",
+  "answer": 19
+ },
+ {
+  "id": "wordmath118",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Help me solve this: Tom has 20 stamps and Kate has 2 times as many. How many stamps do they have together?",
+  "answer": 60
+ },
+ {
+  "id": "wordmath119",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Help me solve this: Peter bought 3 pies at 39 dollars each and paid with 500 dollars. How much change did Peter get?",
+  "answer": 383
+ },
+ {
+  "id": "wordmath120",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 1,
+  "prompt": "Help me solve this: 45 sweets were shared equally among 3 children. How many sweets did each child get?",
+  "answer": 15
+ },
+ {
+  "id": "wordmath121",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Помоги решить: Маша на 2 года старше, чем Дима. Возраст Димы — 23 года. Сколько лет им вместе?",
+  "answer": 48
+ },
+ {
+  "id": "wordmath122",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Résous : Anne a 10 timbres et Julie en a 5 fois plus. Combien de timbres ont-ils ensemble ?",
+  "answer": 60
+ },
+ {
+  "id": "wordmath123",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Solve: Kate bought 2 pies at 61 dollars each and paid with 500 dollars. How much change did Kate get?",
+  "answer": 378
+ },
+ {
+  "id": "wordmath124",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 1,
+  "prompt": "Реши задачу: 50 конфет разделили поровну между 5 детьми. Сколько конфет получил каждый?",
+  "answer": 10
+ },
+ {
+  "id": "wordmath125",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 1,
+  "prompt": "Поезд едет со скоростью 28 км/ч. Какое расстояние он проедет за 5 часов?",
+  "answer": 140
+ },
+ {
+  "id": "wordmath126",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Aide-moi à résoudre : Julie a acheté 4 gâteaux à 62 euros et a payé avec 500 euros. Combien de monnaie Julie a-t-elle reçu ?",
+  "answer": 252
+ },
+ {
+  "id": "wordmath127",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Задача: У Ани 12 марок, а у Кати в 3 раза больше. Сколько марок у них вместе?",
+  "answer": 48
+ },
+ {
+  "id": "wordmath128",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Реши задачу: В книге 267 страниц. Дима читает по 27 страниц в день. Сколько страниц останется прочитать через 5 дней?",
+  "answer": 132
+ },
+ {
+  "id": "wordmath129",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "У Олега было 78 наклеек. Олег подарил другу 13 наклеек, а потом купил ещё 21. Сколько наклеек стало у Олега?",
+  "answer": 86
+ },
+ {
+  "id": "wordmath130",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 1,
+  "prompt": "A train travels at 36 km/h. How far does it go in 5 hours?",
+  "answer": 180
+ },
+ {
+  "id": "wordmath131",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 1,
+  "prompt": "Problème : On a partagé 81 bonbons également entre 9 enfants. Combien de bonbons chaque enfant a-t-il reçus ?",
+  "answer": 9
+ },
+ {
+  "id": "wordmath132",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 3,
+  "prompt": "Помоги решить: Дима купил 2 ручки по 20 руб. и 2 блокнота по 10 руб. Дима дал продавцу 200 рублей. Сколько сдачи получил Дима?",
+  "answer": 140
+ },
+ {
+  "id": "wordmath133",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Solve: Jack had 64 stickers, gave 14 to a friend and then bought 26 more. How many stickers does Jack have now?",
+  "answer": 76
+ },
+ {
+  "id": "wordmath134",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Реши задачу: У Пети 8 марок, а у Кати в 3 раза больше. Сколько марок у них вместе?",
+  "answer": 32
+ },
+ {
+  "id": "wordmath135",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Word problem: There are 4 boxes with 11 cookies in each. 6 cookies were eaten. How many cookies are left?",
+  "answer": 38
+ },
+ {
+  "id": "wordmath136",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Solve: Kate is 2 years older than Peter. Peter is 8. What is the sum of their ages?",
+  "answer": 18
+ },
+ {
+  "id": "wordmath137",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Tom is 2 years older than Jack. Jack is 40. What is the sum of their ages?",
+  "answer": 82
+ },
+ {
+  "id": "wordmath138",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "У Маши 12 марок, а у Олега в 2 раза больше. Сколько марок у них вместе?",
+  "answer": 36
+ },
+ {
+  "id": "wordmath139",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Résous : Un livre a 109 pages. Marie lit 19 pages par jour. Combien de pages reste-t-il après 3 jours ?",
+  "answer": 52
+ },
+ {
+  "id": "wordmath140",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Help me solve this: Tom has 12 stamps and Mary has 2 times as many. How many stamps do they have together?",
+  "answer": 36
+ },
+ {
+  "id": "wordmath141",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 1,
+  "prompt": "Tom bought 8 notebooks at 90 dollars each. How many dollars did Tom pay?",
+  "answer": 720
+ },
+ {
+  "id": "wordmath142",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 1,
+  "prompt": "Solve: A train travels at 35 km/h. How far does it go in 2 hours?",
+  "answer": 70
+ },
+ {
+  "id": "wordmath143",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Задача: В книге 201 страница. Олег читает по 25 страниц в день. Сколько страниц останется прочитать через 7 дней?",
+  "answer": 26
+ },
+ {
+  "id": "wordmath144",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Help me solve this: Jack had 47 stickers, gave 11 to a friend and then bought 22 more. How many stickers does Jack have now?",
+  "answer": 58
+ },
+ {
+  "id": "wordmath145",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 3,
+  "prompt": "Дима купил 3 ручки по 29 руб. и 4 блокнота по 11 руб. Дима дал продавцу 500 рублей. Сколько сдачи получил Дима?",
+  "answer": 369
+ },
+ {
+  "id": "wordmath146",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 1,
+  "prompt": "Résous : On a partagé 60 bonbons également entre 4 enfants. Combien de bonbons chaque enfant a-t-il reçus ?",
+  "answer": 15
+ },
+ {
+  "id": "wordmath147",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Problème : Julie a 4 ans de plus que Pierre. Pierre a 5 ans. Quelle est la somme de leurs âges ?",
+  "answer": 14
+ },
+ {
+  "id": "wordmath148",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 3,
+  "prompt": "Олег купил 4 ручки по 37 руб. и 4 блокнота по 18 руб. Олег дал продавцу 300 рублей. Сколько сдачи получил Олег?",
+  "answer": 80
+ },
+ {
+  "id": "wordmath149",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "У Олега было 39 наклеек. Олег подарил другу 17 наклеек, а потом купил ещё 3. Сколько наклеек стало у Олега?",
+  "answer": 25
+ },
+ {
+  "id": "wordmath150",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Задача: В 3 коробках по 10 печений. Съели 10 печений. Сколько печений осталось?",
+  "answer": 20
+ },
+ {
+  "id": "wordmath151",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Задача: В 6 коробках по 9 печений. Съели 22 печенья. Сколько печений осталось?",
+  "answer": 32
+ },
+ {
+  "id": "wordmath152",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "There are 4 boxes with 12 cookies in each. 10 cookies were eaten. How many cookies are left?",
+  "answer": 38
+ },
+ {
+  "id": "wordmath153",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "В 6 коробках по 8 печений. Съели 32 печенья. Сколько печений осталось?",
+  "answer": 16
+ },
+ {
+  "id": "wordmath154",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Word problem: Kate bought 2 pies at 20 dollars each and paid with 1000 dollars. How much change did Kate get?",
+  "answer": 960
+ },
+ {
+  "id": "wordmath155",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 1,
+  "prompt": "Word problem: Kate bought 4 notebooks at 74 dollars each. How many dollars did Kate pay?",
+  "answer": 296
+ },
+ {
+  "id": "wordmath156",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 1,
+  "prompt": "Problème : Un train roule à 55 km/h. Quelle distance parcourt-il en 2 heures ?",
+  "answer": 110
+ },
+ {
+  "id": "wordmath157",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Aide-moi à résoudre : Il y a 8 boîtes de 6 biscuits. On a mangé 42 biscuits. Combien de biscuits reste-t-il ?",
+  "answer": 6
+ },
+ {
+  "id": "wordmath158",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 1,
+  "prompt": "Реши задачу: Дима купил 6 тетрадей по 50 руб. Сколько рублей Дима заплатил?",
+  "answer": 300
+ },
+ {
+  "id": "wordmath159",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 3,
+  "prompt": "Kate bought 3 pens at 17 dollars each and 5 notepads at 22 dollars each, and paid with 1000 dollars. How much change did Kate get?",
+  "answer": 839
+ },
+ {
+  "id": "wordmath160",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Help me solve this: A book has 178 pages. Jack reads 13 pages a day. How many pages are left after 5 days?",
+  "answer": 113
+ },
+ {
+  "id": "wordmath161",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 1,
+  "prompt": "Поезд едет со скоростью 40 км/ч. Какое расстояние он проедет за 6 часов?",
+  "answer": 240
+ },
+ {
+  "id": "wordmath162",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Реши задачу: Олег купил 4 пирожка по 74 руб. и заплатил купюрой в 1000 рублей. Сколько рублей сдачи получил Олег?",
+  "answer": 704
+ },
+ {
+  "id": "wordmath163",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 1,
+  "prompt": "Реши задачу: Аня купила 3 тетради по 59 руб. Сколько рублей Аня заплатила?",
+  "answer": 177
+ },
+ {
+  "id": "wordmath164",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Word problem: There are 3 boxes with 9 cookies in each. 11 cookies were eaten. How many cookies are left?",
+  "answer": 16
+ },
+ {
+  "id": "wordmath165",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Marie a 19 timbres et Pierre en a 4 fois plus. Combien de timbres ont-ils ensemble ?",
+  "answer": 95
+ },
+ {
+  "id": "wordmath166",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 1,
+  "prompt": "Задача: Дима купил 4 тетради по 38 руб. Сколько рублей Дима заплатил?",
+  "answer": 152
+ },
+ {
+  "id": "wordmath167",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 1,
+  "prompt": "Aide-moi à résoudre : Un train roule à 80 km/h. Quelle distance parcourt-il en 3 heures ?",
+  "answer": 240
+ },
+ {
+  "id": "wordmath168",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 3,
+  "prompt": "Дима купил 5 ручек по 21 руб. и 4 блокнота по 27 руб. Дима дал продавцу 1000 рублей. Сколько сдачи получил Дима?",
+  "answer": 787
+ },
+ {
+  "id": "wordmath169",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Anna had 36 stickers, gave 11 to a friend and then bought 15 more. How many stickers does Anna have now?",
+  "answer": 40
+ },
+ {
+  "id": "wordmath170",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Word problem: Kate has 6 stamps and Tom has 5 times as many. How many stamps do they have together?",
+  "answer": 36
+ },
+ {
+  "id": "wordmath171",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 3,
+  "prompt": "Problème : Pierre a acheté 4 stylos à 18 euros et 4 carnets à 26 euros, et a payé avec 300 euros. Combien de monnaie a reçu Pierre ?",
+  "answer": 124
+ },
+ {
+  "id": "wordmath172",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Help me solve this: A book has 123 pages. Jack reads 9 pages a day. How many pages are left after 4 days?",
+  "answer": 87
+ },
+ {
+  "id": "wordmath173",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Solve: Mary bought 6 pies at 15 dollars each and paid with 100 dollars. How much change did Mary get?",
+  "answer": 10
+ },
+ {
+  "id": "wordmath174",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 3,
+  "prompt": "Word problem: Peter bought 5 pens at 20 dollars each and 2 notepads at 31 dollars each, and paid with 300 dollars. How much change did Peter get?",
+  "answer": 138
+ },
+ {
+  "id": "wordmath175",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 3,
+  "prompt": "Реши задачу: Олег купил 4 ручки по 32 руб. и 4 блокнота по 29 руб. Олег дал продавцу 500 рублей. Сколько сдачи получил Олег?",
+  "answer": 256
+ },
+ {
+  "id": "wordmath176",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 1,
+  "prompt": "Катя купила 3 тетради по 40 руб. Сколько рублей Катя заплатила?",
+  "answer": 120
+ },
+ {
+  "id": "wordmath177",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Problème : Un livre a 204 pages. Louis lit 14 pages par jour. Combien de pages reste-t-il après 6 jours ?",
+  "answer": 120
+ },
+ {
+  "id": "wordmath178",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Solve: A book has 133 pages. Jack reads 17 pages a day. How many pages are left after 3 days?",
+  "answer": 82
+ },
+ {
+  "id": "wordmath179",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Маша на 9 лет старше, чем Аня. Возраст Ани — 31 год. Сколько лет им вместе?",
+  "answer": 71
+ },
+ {
+  "id": "wordmath180",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 3,
+  "prompt": "Aide-moi à résoudre : Louis a acheté 3 stylos à 26 euros et 2 carnets à 36 euros, et a payé avec 300 euros. Combien de monnaie a reçu Louis ?",
+  "answer": 150
+ },
+ {
+  "id": "wordmath181",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Задача: У Пети 18 марок, а у Ани в 2 раза больше. Сколько марок у них вместе?",
+  "answer": 54
+ },
+ {
+  "id": "wordmath182",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Реши задачу: У Маши 4 марки, а у Ани в 4 раза больше. Сколько марок у них вместе?",
+  "answer": 20
+ },
+ {
+  "id": "wordmath183",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Помоги решить: У Маши было 33 наклейки. Маша подарила другу 9 наклеек, а потом купила ещё 14. Сколько наклеек стало у Маши?",
+  "answer": 38
+ },
+ {
+  "id": "wordmath184",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Solve: Peter is 7 years older than Tom. Tom is 14. What is the sum of their ages?",
+  "answer": 35
+ },
+ {
+  "id": "wordmath185",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 1,
+  "prompt": "A train travels at 56 km/h. How far does it go in 4 hours?",
+  "answer": 224
+ },
+ {
+  "id": "wordmath186",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Помоги решить: Олег купил 5 пирожков по 64 руб. и заплатил купюрой в 1000 рублей. Сколько рублей сдачи получил Олег?",
+  "answer": 680
+ },
+ {
+  "id": "wordmath187",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 3,
+  "prompt": "Help me solve this: Kate bought 2 pens at 19 dollars each and 3 notepads at 40 dollars each, and paid with 1000 dollars. How much change did Kate get?",
+  "answer": 842
+ },
+ {
+  "id": "wordmath188",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Solve: There are 3 boxes with 11 cookies in each. 24 cookies were eaten. How many cookies are left?",
+  "answer": 9
+ },
+ {
+  "id": "wordmath189",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Solve: Anna has 14 stamps and Peter has 4 times as many. How many stamps do they have together?",
+  "answer": 70
+ },
+ {
+  "id": "wordmath190",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Катя на 3 года старше, чем Аня. Возраст Ани — 6 лет. Сколько лет им вместе?",
+  "answer": 15
+ },
+ {
+  "id": "wordmath191",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Задача: В 6 коробках по 8 печений. Съели 32 печенья. Сколько печений осталось?",
+  "answer": 16
+ },
+ {
+  "id": "wordmath192",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 1,
+  "prompt": "Word problem: 72 sweets were shared equally among 9 children. How many sweets did each child get?",
+  "answer": 8
+ },
+ {
+  "id": "wordmath193",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 1,
+  "prompt": "Solve: 140 sweets were shared equally among 7 children. How many sweets did each child get?",
+  "answer": 20
+ },
+ {
+  "id": "wordmath194",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Помоги решить: У Кати 3 марки, а у Пети в 3 раза больше. Сколько марок у них вместе?",
+  "answer": 12
+ },
+ {
+  "id": "wordmath195",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Anne avait 41 autocollants. Elle en a donné 6 à un ami, puis en a acheté 30. Combien d'autocollants a Anne maintenant ?",
+  "answer": 65
+ },
+ {
+  "id": "wordmath196",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 1,
+  "prompt": "Word problem: A train travels at 65 km/h. How far does it go in 6 hours?",
+  "answer": 390
+ },
+ {
+  "id": "wordmath197",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Aide-moi à résoudre : Il y a 7 boîtes de 11 biscuits. On a mangé 14 biscuits. Combien de biscuits reste-t-il ?",
+  "answer": 63
+ },
+ {
+  "id": "wordmath198",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Реши задачу: В 6 коробках по 10 печений. Съели 59 печений. Сколько печений осталось?",
+  "answer": 1
+ },
+ {
+  "id": "wordmath199",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Il y a 3 boîtes de 11 biscuits. On a mangé 14 biscuits. Combien de biscuits reste-t-il ?",
+  "answer": 19
+ },
+ {
+  "id": "wordmath200",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 1,
+  "prompt": "Реши задачу: Поезд едет со скоростью 69 км/ч. Какое расстояние он проедет за 2 часа?",
+  "answer": 138
+ },
+ {
+  "id": "wordmath201",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 3,
+  "prompt": "Résous : Louis a acheté 4 stylos à 16 euros et 2 carnets à 12 euros, et a payé avec 1000 euros. Combien de monnaie a reçu Louis ?",
+  "answer": 912
+ },
+ {
+  "id": "wordmath202",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "У Кати 3 марки, а у Димы в 4 раза больше. Сколько марок у них вместе?",
+  "answer": 15
+ },
+ {
+  "id": "wordmath203",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Реши задачу: У Пети 16 марок, а у Кати в 5 раз больше. Сколько марок у них вместе?",
+  "answer": 96
+ },
+ {
+  "id": "wordmath204",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Julie a 10 timbres et Paul en a 4 fois plus. Combien de timbres ont-ils ensemble ?",
+  "answer": 50
+ },
+ {
+  "id": "wordmath205",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Задача: У Олега 10 марок, а у Пети в 3 раза больше. Сколько марок у них вместе?",
+  "answer": 40
+ },
+ {
+  "id": "wordmath206",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Un livre a 307 pages. Paul lit 28 pages par jour. Combien de pages reste-t-il après 6 jours ?",
+  "answer": 139
+ },
+ {
+  "id": "wordmath207",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "В книге 176 страниц. Петя читает по 24 страницы в день. Сколько страниц останется прочитать через 2 дня?",
+  "answer": 128
+ },
+ {
+  "id": "wordmath208",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 3,
+  "prompt": "Помоги решить: Дима купил 3 ручки по 29 руб. и 3 блокнота по 16 руб. Дима дал продавцу 500 рублей. Сколько сдачи получил Дима?",
+  "answer": 365
+ },
+ {
+  "id": "wordmath209",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 1,
+  "prompt": "Реши задачу: Поезд едет со скоростью 56 км/ч. Какое расстояние он проедет за 4 часа?",
+  "answer": 224
+ },
+ {
+  "id": "wordmath210",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 1,
+  "prompt": "Un train roule à 64 km/h. Quelle distance parcourt-il en 3 heures ?",
+  "answer": 192
+ },
+ {
+  "id": "wordmath211",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Problème : Un livre a 115 pages. Marie lit 12 pages par jour. Combien de pages reste-t-il après 7 jours ?",
+  "answer": 31
+ },
+ {
+  "id": "wordmath212",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 1,
+  "prompt": "Aide-moi à résoudre : Un train roule à 67 km/h. Quelle distance parcourt-il en 6 heures ?",
+  "answer": 402
+ },
+ {
+  "id": "wordmath213",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 1,
+  "prompt": "Aide-moi à résoudre : On a partagé 42 bonbons également entre 6 enfants. Combien de bonbons chaque enfant a-t-il reçus ?",
+  "answer": 7
+ },
+ {
+  "id": "wordmath214",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 1,
+  "prompt": "Реши задачу: 192 конфеты разделили поровну между 8 детьми. Сколько конфет получил каждый?",
+  "answer": 24
+ },
+ {
+  "id": "wordmath215",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 3,
+  "prompt": "Help me solve this: Jack bought 4 pens at 37 dollars each and 5 notepads at 13 dollars each, and paid with 300 dollars. How much change did Jack get?",
+  "answer": 87
+ },
+ {
+  "id": "wordmath216",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Peter had 36 stickers, gave 3 to a friend and then bought 14 more. How many stickers does Peter have now?",
+  "answer": 47
+ },
+ {
+  "id": "wordmath217",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 1,
+  "prompt": "Реши задачу: Поезд едет со скоростью 88 км/ч. Какое расстояние он проедет за 4 часа?",
+  "answer": 352
+ },
+ {
+  "id": "wordmath218",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "There are 8 boxes with 10 cookies in each. 39 cookies were eaten. How many cookies are left?",
+  "answer": 41
+ },
+ {
+  "id": "wordmath219",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Помоги решить: У Ани 6 марок, а у Пети в 3 раза больше. Сколько марок у них вместе?",
+  "answer": 24
+ },
+ {
+  "id": "wordmath220",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Mary had 89 stickers, gave 12 to a friend and then bought 16 more. How many stickers does Mary have now?",
+  "answer": 93
+ },
+ {
+  "id": "wordmath221",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Résous : Julie a acheté 6 gâteaux à 55 euros et a payé avec 500 euros. Combien de monnaie Julie a-t-elle reçu ?",
+  "answer": 170
+ },
+ {
+  "id": "wordmath222",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Помоги решить: Петя на 4 года старше, чем Катя. Возраст Кати — 37 лет. Сколько лет им вместе?",
+  "answer": 78
+ },
+ {
+  "id": "wordmath223",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Реши задачу: В книге 261 страница. Маша читает по 20 страниц в день. Сколько страниц останется прочитать через 7 дней?",
+  "answer": 121
+ },
+ {
+  "id": "wordmath224",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Помоги решить: У Пети 20 марок, а у Димы в 2 раза больше. Сколько марок у них вместе?",
+  "answer": 60
+ },
+ {
+  "id": "wordmath225",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Реши задачу: В 8 коробках по 9 печений. Съели 68 печений. Сколько печений осталось?",
+  "answer": 4
+ },
+ {
+  "id": "wordmath226",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Задача: У Кати было 61 наклейка. Катя подарила другу 16 наклеек, а потом купила ещё 3. Сколько наклеек стало у Кати?",
+  "answer": 48
+ },
+ {
+  "id": "wordmath227",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Help me solve this: Peter has 20 stamps and Mary has 2 times as many. How many stamps do they have together?",
+  "answer": 60
+ },
+ {
+  "id": "wordmath228",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 1,
+  "prompt": "Помоги решить: Поезд едет со скоростью 9 км/ч. Какое расстояние он проедет за 2 часа?",
+  "answer": 18
+ },
+ {
+  "id": "wordmath229",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 1,
+  "prompt": "Anna bought 6 notebooks at 44 dollars each. How many dollars did Anna pay?",
+  "answer": 264
+ },
+ {
+  "id": "wordmath230",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Задача: У Олега 16 марок, а у Пети в 2 раза больше. Сколько марок у них вместе?",
+  "answer": 48
+ },
+ {
+  "id": "wordmath231",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Задача: Дима на 12 лет старше, чем Катя. Возраст Кати — 18 лет. Сколько лет им вместе?",
+  "answer": 48
+ },
+ {
+  "id": "wordmath232",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Help me solve this: Peter has 16 stamps and Anna has 5 times as many. How many stamps do they have together?",
+  "answer": 96
+ },
+ {
+  "id": "wordmath233",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 1,
+  "prompt": "Résous : On a partagé 51 bonbons également entre 3 enfants. Combien de bonbons chaque enfant a-t-il reçus ?",
+  "answer": 17
+ },
+ {
+  "id": "wordmath234",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "В книге 168 страниц. Петя читает по 11 страниц в день. Сколько страниц останется прочитать через 2 дня?",
+  "answer": 146
+ },
+ {
+  "id": "wordmath235",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 1,
+  "prompt": "Word problem: A train travels at 61 km/h. How far does it go in 4 hours?",
+  "answer": 244
+ },
+ {
+  "id": "wordmath236",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Задача: Катя на 8 лет старше, чем Петя. Возраст Пети — 5 лет. Сколько лет им вместе?",
+  "answer": 18
+ },
+ {
+  "id": "wordmath237",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 1,
+  "prompt": "A train travels at 66 km/h. How far does it go in 6 hours?",
+  "answer": 396
+ },
+ {
+  "id": "wordmath238",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 3,
+  "prompt": "Marie a acheté 3 stylos à 17 euros et 5 carnets à 29 euros, et a payé avec 500 euros. Combien de monnaie a reçu Marie ?",
+  "answer": 304
+ },
+ {
+  "id": "wordmath239",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 1,
+  "prompt": "Help me solve this: A train travels at 21 km/h. How far does it go in 2 hours?",
+  "answer": 42
+ },
+ {
+  "id": "wordmath240",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Aide-moi à résoudre : Julie a acheté 3 gâteaux à 38 euros et a payé avec 200 euros. Combien de monnaie Julie a-t-elle reçu ?",
+  "answer": 86
+ },
+ {
+  "id": "wordmath241",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Solve: Mary bought 4 pies at 25 dollars each and paid with 500 dollars. How much change did Mary get?",
+  "answer": 400
+ },
+ {
+  "id": "wordmath242",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Résous : Un livre a 200 pages. Anne lit 13 pages par jour. Combien de pages reste-t-il après 4 jours ?",
+  "answer": 148
+ },
+ {
+  "id": "wordmath243",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 1,
+  "prompt": "Un train roule à 67 km/h. Quelle distance parcourt-il en 4 heures ?",
+  "answer": 268
+ },
+ {
+  "id": "wordmath244",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 1,
+  "prompt": "A train travels at 27 km/h. How far does it go in 7 hours?",
+  "answer": 189
+ },
+ {
+  "id": "wordmath245",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 3,
+  "prompt": "Help me solve this: Anna bought 4 pens at 34 dollars each and 3 notepads at 12 dollars each, and paid with 300 dollars. How much change did Anna get?",
+  "answer": 128
+ },
+ {
+  "id": "wordmath246",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Реши задачу: Дима на 12 лет старше, чем Олег. Возраст Олега — 34 года. Сколько лет им вместе?",
+  "answer": 80
+ },
+ {
+  "id": "wordmath247",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Solve: There are 7 boxes with 11 cookies in each. 67 cookies were eaten. How many cookies are left?",
+  "answer": 10
+ },
+ {
+  "id": "wordmath248",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Résous : Pierre a acheté 2 gâteaux à 51 euros et a payé avec 200 euros. Combien de monnaie Pierre a-t-il reçu ?",
+  "answer": 98
+ },
+ {
+  "id": "wordmath249",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 1,
+  "prompt": "Помоги решить: Поезд едет со скоростью 80 км/ч. Какое расстояние он проедет за 3 часа?",
+  "answer": 240
+ },
+ {
+  "id": "wordmath250",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 3,
+  "prompt": "Word problem: Jack bought 5 pens at 38 dollars each and 4 notepads at 23 dollars each, and paid with 500 dollars. How much change did Jack get?",
+  "answer": 218
+ },
+ {
+  "id": "wordmath251",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 1,
+  "prompt": "Peter bought 7 notebooks at 68 dollars each. How many dollars did Peter pay?",
+  "answer": 476
+ },
+ {
+  "id": "wordmath252",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Word problem: Jack bought 4 pies at 47 dollars each and paid with 200 dollars. How much change did Jack get?",
+  "answer": 12
+ },
+ {
+  "id": "wordmath253",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 1,
+  "prompt": "On a partagé 16 bonbons également entre 4 enfants. Combien de bonbons chaque enfant a-t-il reçus ?",
+  "answer": 4
+ },
+ {
+  "id": "wordmath254",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 3,
+  "prompt": "Help me solve this: Jack bought 2 pens at 30 dollars each and 4 notepads at 24 dollars each, and paid with 1000 dollars. How much change did Jack get?",
+  "answer": 844
+ },
+ {
+  "id": "wordmath255",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Résous : Julie a 5 ans de plus que Anne. Anne a 5 ans. Quelle est la somme de leurs âges ?",
+  "answer": 15
+ },
+ {
+  "id": "wordmath256",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 1,
+  "prompt": "Задача: Катя купила 8 тетрадей по 37 руб. Сколько рублей Катя заплатила?",
+  "answer": 296
+ },
+ {
+  "id": "wordmath257",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "В книге 202 страницы. Маша читает по 27 страниц в день. Сколько страниц останется прочитать через 5 дней?",
+  "answer": 67
+ },
+ {
+  "id": "wordmath258",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 3,
+  "prompt": "Aide-moi à résoudre : Anne a acheté 4 stylos à 18 euros et 3 carnets à 12 euros, et a payé avec 500 euros. Combien de monnaie a reçu Anne ?",
+  "answer": 392
+ },
+ {
+  "id": "wordmath259",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Aide-moi à résoudre : Anne a 12 timbres et Julie en a 5 fois plus. Combien de timbres ont-ils ensemble ?",
+  "answer": 72
+ },
+ {
+  "id": "wordmath260",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 1,
+  "prompt": "Aide-moi à résoudre : Un train roule à 20 km/h. Quelle distance parcourt-il en 4 heures ?",
+  "answer": 80
+ },
+ {
+  "id": "wordmath261",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Résous : Un livre a 93 pages. Pierre lit 15 pages par jour. Combien de pages reste-t-il après 4 jours ?",
+  "answer": 33
+ },
+ {
+  "id": "wordmath262",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Solve: A book has 188 pages. Jack reads 24 pages a day. How many pages are left after 4 days?",
+  "answer": 92
+ },
+ {
+  "id": "wordmath263",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Résous : Paul a 15 timbres et Anne en a 3 fois plus. Combien de timbres ont-ils ensemble ?",
+  "answer": 60
+ },
+ {
+  "id": "wordmath264",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 1,
+  "prompt": "Help me solve this: 176 sweets were shared equally among 8 children. How many sweets did each child get?",
+  "answer": 22
+ },
+ {
+  "id": "wordmath265",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Реши задачу: У Маши было 49 наклеек. Маша подарила другу 6 наклеек, а потом купила ещё 22. Сколько наклеек стало у Маши?",
+  "answer": 65
+ },
+ {
+  "id": "wordmath266",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Aide-moi à résoudre : Il y a 7 boîtes de 9 biscuits. On a mangé 25 biscuits. Combien de biscuits reste-t-il ?",
+  "answer": 38
+ },
+ {
+  "id": "wordmath267",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 1,
+  "prompt": "Помоги решить: 56 конфет разделили поровну между 8 детьми. Сколько конфет получил каждый?",
+  "answer": 7
+ },
+ {
+  "id": "wordmath268",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 3,
+  "prompt": "Aide-moi à résoudre : Anne a acheté 4 stylos à 26 euros et 3 carnets à 37 euros, et a payé avec 300 euros. Combien de monnaie a reçu Anne ?",
+  "answer": 85
+ },
+ {
+  "id": "wordmath269",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Il y a 7 boîtes de 8 biscuits. On a mangé 18 biscuits. Combien de biscuits reste-t-il ?",
+  "answer": 38
+ },
+ {
+  "id": "wordmath270",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 3,
+  "prompt": "Word problem: Peter bought 3 pens at 22 dollars each and 3 notepads at 37 dollars each, and paid with 1000 dollars. How much change did Peter get?",
+  "answer": 823
+ },
+ {
+  "id": "wordmath271",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Задача: В 6 коробках по 11 печений. Съели 15 печений. Сколько печений осталось?",
+  "answer": 51
+ },
+ {
+  "id": "wordmath272",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 3,
+  "prompt": "Задача: Аня купила 4 ручки по 29 руб. и 5 блокнотов по 31 руб. Аня дала продавцу 300 рублей. Сколько сдачи получила Аня?",
+  "answer": 29
+ },
+ {
+  "id": "wordmath273",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Задача: В 4 коробках по 6 печений. Съели 18 печений. Сколько печений осталось?",
+  "answer": 6
+ },
+ {
+  "id": "wordmath274",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Problème : Louis avait 54 autocollants. Il en a donné 15 à un ami, puis en a acheté 26. Combien d'autocollants a Louis maintenant ?",
+  "answer": 65
+ },
+ {
+  "id": "wordmath275",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Solve: Jack had 82 stickers, gave 14 to a friend and then bought 15 more. How many stickers does Jack have now?",
+  "answer": 83
+ },
+ {
+  "id": "wordmath276",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 1,
+  "prompt": "Aide-moi à résoudre : On a partagé 84 bonbons également entre 7 enfants. Combien de bonbons chaque enfant a-t-il reçus ?",
+  "answer": 12
+ },
+ {
+  "id": "wordmath277",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Aide-moi à résoudre : Julie a 8 ans de plus que Louis. Louis a 26 ans. Quelle est la somme de leurs âges ?",
+  "answer": 60
+ },
+ {
+  "id": "wordmath278",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 2,
+  "prompt": "Il y a 5 boîtes de 12 biscuits. On a mangé 15 biscuits. Combien de biscuits reste-t-il ?",
+  "answer": 45
+ },
+ {
+  "id": "wordmath279",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 1,
+  "prompt": "Louis a acheté 9 cahiers à 47 euros chacun. Combien d'euros Louis a-t-il payé ?",
+  "answer": 423
+ },
+ {
+  "id": "wordmath280",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 1,
+  "prompt": "Solve: A train travels at 17 km/h. How far does it go in 6 hours?",
+  "answer": 102
+ },
+ {
+  "id": "wordmath281",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Задача: В книге 200 страниц. Аня читает по 25 страниц в день. Сколько страниц останется прочитать через 2 дня?",
+  "answer": 150
+ },
+ {
+  "id": "wordmath282",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": false,
+  "steps": 2,
+  "prompt": "Help me solve this: A book has 225 pages. Peter reads 13 pages a day. How many pages are left after 7 days?",
+  "answer": 134
+ },
+ {
+  "id": "wordmath283",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 1,
+  "prompt": "Aide-moi à résoudre : Paul a acheté 9 cahiers à 54 euros chacun. Combien d'euros Paul a-t-il payé ?",
+  "answer": 486
+ },
+ {
+  "id": "wordmath284",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 1,
+  "prompt": "On a partagé 69 bonbons également entre 3 enfants. Combien de bonbons chaque enfant a-t-il reçus ?",
+  "answer": 23
+ },
+ {
+  "id": "wordmath285",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Problème : Un livre a 203 pages. Paul lit 23 pages par jour. Combien de pages reste-t-il après 4 jours ?",
+  "answer": 111
+ },
+ {
+  "id": "wordmath286",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Задача: Катя на 12 лет старше, чем Аня. Возраст Ани — 40 лет. Сколько лет им вместе?",
+  "answer": 92
+ },
+ {
+  "id": "wordmath287",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 1,
+  "prompt": "Реши задачу: Поезд едет со скоростью 63 км/ч. Какое расстояние он проедет за 5 часов?",
+  "answer": 315
+ },
+ {
+  "id": "wordmath288",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 1,
+  "prompt": "Реши задачу: 84 конфеты разделили поровну между 4 детьми. Сколько конфет получил каждый?",
+  "answer": 21
+ },
+ {
+  "id": "wordmath289",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 1,
+  "prompt": "Help me solve this: Tom bought 4 notebooks at 54 dollars each. How many dollars did Tom pay?",
+  "answer": 216
+ },
+ {
+  "id": "wordmath290",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 2,
+  "prompt": "Помоги решить: В 8 коробках по 10 печений. Съели 43 печенья. Сколько печений осталось?",
+  "answer": 37
+ },
+ {
+  "id": "wordmath291",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 2,
+  "prompt": "Help me solve this: A book has 147 pages. Anna reads 22 pages a day. How many pages are left after 5 days?",
+  "answer": 37
+ },
+ {
+  "id": "wordmath292",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": false,
+  "steps": 1,
+  "prompt": "Résous : On a partagé 68 bonbons également entre 4 enfants. Combien de bonbons chaque enfant a-t-il reçus ?",
+  "answer": 17
+ },
+ {
+  "id": "wordmath293",
+  "bench": "wordmath",
+  "lang": "en",
+  "think": true,
+  "steps": 1,
+  "prompt": "A train travels at 4 km/h. How far does it go in 5 hours?",
+  "answer": 20
+ },
+ {
+  "id": "wordmath294",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 3,
+  "prompt": "Задача: Маша купила 5 ручек по 23 руб. и 5 блокнотов по 35 руб. Маша дала продавцу 1000 рублей. Сколько сдачи получила Маша?",
+  "answer": 710
+ },
+ {
+  "id": "wordmath295",
+  "bench": "wordmath",
+  "lang": "fr",
+  "think": true,
+  "steps": 2,
+  "prompt": "Marie a 6 timbres et Louis en a 2 fois plus. Combien de timbres ont-ils ensemble ?",
+  "answer": 18
+ },
+ {
+  "id": "wordmath296",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 1,
+  "prompt": "Задача: Поезд едет со скоростью 90 км/ч. Какое расстояние он проедет за 6 часов?",
+  "answer": 540
+ },
+ {
+  "id": "wordmath297",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Задача: Олег купил 6 пирожков по 72 руб. и заплатил купюрой в 500 рублей. Сколько рублей сдачи получил Олег?",
+  "answer": 68
+ },
+ {
+  "id": "wordmath298",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": false,
+  "steps": 3,
+  "prompt": "Задача: Олег купил 3 ручки по 40 руб. и 4 блокнота по 22 руб. Олег дал продавцу 300 рублей. Сколько сдачи получил Олег?",
+  "answer": 92
+ },
+ {
+  "id": "wordmath299",
+  "bench": "wordmath",
+  "lang": "ru",
+  "think": true,
+  "steps": 2,
+  "prompt": "Реши задачу: В 5 коробках по 12 печений. Съели 29 печений. Сколько печений осталось?",
+  "answer": 31
+ }
+]

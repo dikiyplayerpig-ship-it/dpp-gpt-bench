@@ -1,0 +1,6 @@
+openrouter_key.txt
+__pycache__/
+*.pth
+*.gguf
+*.bin
+bench_suite/res_*.json

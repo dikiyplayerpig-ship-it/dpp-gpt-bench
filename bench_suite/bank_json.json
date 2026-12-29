@@ -1,0 +1,3116 @@
+[
+ {
+  "id": "json0",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши JSON с полем numbers (список чисел 49, 45, 25, 6, 31) и полем sum — их сумма. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     49,
+     45,
+     25,
+     6,
+     31
+    ],
+    "sum": 156
+   }
+  }
+ },
+ {
+  "id": "json1",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Вера, 22 лет, город Самара. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Вера",
+    "age": 22,
+    "city": "Самара"
+   }
+  }
+ },
+ {
+  "id": "json2",
+  "bench": "json",
+  "lang": "en",
+  "think": false,
+  "prompt": "Make a JSON array of objects with fields country and capital for: France, China, Germany. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 3,
+   "values": {
+    "France": "Paris",
+    "China": "Beijing",
+    "Germany": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "json3",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Louis, 7 ans, ville Nice. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Louis",
+    "age": 7,
+    "city": "Nice"
+   }
+  }
+ },
+ {
+  "id": "json4",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un JSON avec un champ numbers (la liste 41, 33, 12, 49, 18) et un champ sum avec leur somme. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     41,
+     33,
+     12,
+     49,
+     18
+    ],
+    "sum": 153
+   }
+  }
+ },
+ {
+  "id": "json5",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Make a JSON array of objects with fields country and capital for: Japan, Russia, Canada, Spain, Germany. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 5,
+   "values": {
+    "Japan": "Tokyo",
+    "Russia": "Moscow",
+    "Canada": "Ottawa",
+    "Spain": "Madrid",
+    "Germany": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "json6",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Fais un tableau JSON d'objets avec les champs country et capital pour : Pologne, Espagne, Canada, France, Chine. Uniquement le JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 5,
+   "values": {
+    "Pologne": "Varsovie",
+    "Espagne": "Madrid",
+    "Canada": "Ottawa",
+    "France": "Paris",
+    "Chine": "Pékin"
+   }
+  }
+ },
+ {
+  "id": "json7",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Канада, Франция, Япония, Испания, Польша. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 5,
+   "values": {
+    "Канада": "Оттава",
+    "Франция": "Париж",
+    "Япония": "Токио",
+    "Испания": "Мадрид",
+    "Польша": "Варшава"
+   }
+  }
+ },
+ {
+  "id": "json8",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Франция, Япония, Польша, Китай. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 4,
+   "values": {
+    "Франция": "Париж",
+    "Япония": "Токио",
+    "Польша": "Варшава",
+    "Китай": "Пекин"
+   }
+  }
+ },
+ {
+  "id": "json9",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a JSON with fields name, age and city for: Jack, 33 years old, from Boston. JSON only.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Jack",
+    "age": 33,
+    "city": "Boston"
+   }
+  }
+ },
+ {
+  "id": "json10",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Paul, 76 ans, ville Lille. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Paul",
+    "age": 76,
+    "city": "Lille"
+   }
+  }
+ },
+ {
+  "id": "json11",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Италия, Япония. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 2,
+   "values": {
+    "Италия": "Рим",
+    "Япония": "Токио"
+   }
+  }
+ },
+ {
+  "id": "json12",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Петя, 26 лет, город Москва. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Петя",
+    "age": 26,
+    "city": "Москва"
+   }
+  }
+ },
+ {
+  "id": "json13",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Германия, Франция, Италия, Китай, Япония. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 5,
+   "values": {
+    "Германия": "Берлин",
+    "Франция": "Париж",
+    "Италия": "Рим",
+    "Китай": "Пекин",
+    "Япония": "Токио"
+   }
+  }
+ },
+ {
+  "id": "json14",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Fais un tableau JSON d'objets avec les champs country et capital pour : Russie, Italie, Égypte, France, Allemagne. Uniquement le JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 5,
+   "values": {
+    "Russie": "Moscou",
+    "Italie": "Rome",
+    "Égypte": "Le Caire",
+    "France": "Paris",
+    "Allemagne": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "json15",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Fais un tableau JSON d'objets avec les champs country et capital pour : France, Italie, Allemagne. Uniquement le JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 3,
+   "values": {
+    "France": "Paris",
+    "Italie": "Rome",
+    "Allemagne": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "json16",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Олег, 21 лет, город Самара. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Олег",
+    "age": 21,
+    "city": "Самара"
+   }
+  }
+ },
+ {
+  "id": "json17",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un JSON avec un champ numbers (la liste 33, 23, 39) et un champ sum avec leur somme. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     33,
+     23,
+     39
+    ],
+    "sum": 95
+   }
+  }
+ },
+ {
+  "id": "json18",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Louis, 57 ans, ville Lyon. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Louis",
+    "age": 57,
+    "city": "Lyon"
+   }
+  }
+ },
+ {
+  "id": "json19",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Польша, Испания. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 2,
+   "values": {
+    "Польша": "Варшава",
+    "Испания": "Мадрид"
+   }
+  }
+ },
+ {
+  "id": "json20",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Саша, 33 лет, город Москва. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Саша",
+    "age": 33,
+    "city": "Москва"
+   }
+  }
+ },
+ {
+  "id": "json21",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Польша, Египет, Франция, Германия. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 4,
+   "values": {
+    "Польша": "Варшава",
+    "Египет": "Каир",
+    "Франция": "Париж",
+    "Германия": "Берлин"
+   }
+  }
+ },
+ {
+  "id": "json22",
+  "bench": "json",
+  "lang": "en",
+  "think": false,
+  "prompt": "Make a JSON array of objects with fields country and capital for: Spain, Canada, Germany, Russia. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 4,
+   "values": {
+    "Spain": "Madrid",
+    "Canada": "Ottawa",
+    "Germany": "Berlin",
+    "Russia": "Moscow"
+   }
+  }
+ },
+ {
+  "id": "json23",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un JSON avec un champ numbers (la liste 33, 28, 41) et un champ sum avec leur somme. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     33,
+     28,
+     41
+    ],
+    "sum": 102
+   }
+  }
+ },
+ {
+  "id": "json24",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Fais un tableau JSON d'objets avec les champs country et capital pour : Russie, Canada. Uniquement le JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 2,
+   "values": {
+    "Russie": "Moscou",
+    "Canada": "Ottawa"
+   }
+  }
+ },
+ {
+  "id": "json25",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Игорь, 52 лет, город Самара. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Игорь",
+    "age": 52,
+    "city": "Самара"
+   }
+  }
+ },
+ {
+  "id": "json26",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Hugo, 44 ans, ville Lyon. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Hugo",
+    "age": 44,
+    "city": "Lyon"
+   }
+  }
+ },
+ {
+  "id": "json27",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Fais un tableau JSON d'objets avec les champs country et capital pour : Égypte, Russie, Japon. Uniquement le JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 3,
+   "values": {
+    "Égypte": "Le Caire",
+    "Russie": "Moscou",
+    "Japon": "Tokyo"
+   }
+  }
+ },
+ {
+  "id": "json28",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Испания, Египет, Германия, Франция. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 4,
+   "values": {
+    "Испания": "Мадрид",
+    "Египет": "Каир",
+    "Германия": "Берлин",
+    "Франция": "Париж"
+   }
+  }
+ },
+ {
+  "id": "json29",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Make a JSON array of objects with fields country and capital for: China, France. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 2,
+   "values": {
+    "China": "Beijing",
+    "France": "Paris"
+   }
+  }
+ },
+ {
+  "id": "json30",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Fais un tableau JSON d'objets avec les champs country et capital pour : Chine, Espagne, Russie, Italie. Uniquement le JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 4,
+   "values": {
+    "Chine": "Pékin",
+    "Espagne": "Madrid",
+    "Russie": "Moscou",
+    "Italie": "Rome"
+   }
+  }
+ },
+ {
+  "id": "json31",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Paul, 33 ans, ville Nice. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Paul",
+    "age": 33,
+    "city": "Nice"
+   }
+  }
+ },
+ {
+  "id": "json32",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Fais un tableau JSON d'objets avec les champs country et capital pour : Canada, Allemagne, Japon, Pologne. Uniquement le JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 4,
+   "values": {
+    "Canada": "Ottawa",
+    "Allemagne": "Berlin",
+    "Japon": "Tokyo",
+    "Pologne": "Varsovie"
+   }
+  }
+ },
+ {
+  "id": "json33",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Fais un tableau JSON d'objets avec les champs country et capital pour : Italie, Japon, Égypte. Uniquement le JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 3,
+   "values": {
+    "Italie": "Rome",
+    "Japon": "Tokyo",
+    "Égypte": "Le Caire"
+   }
+  }
+ },
+ {
+  "id": "json34",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Саша, 11 лет, город Москва. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Саша",
+    "age": 11,
+    "city": "Москва"
+   }
+  }
+ },
+ {
+  "id": "json35",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un JSON avec un champ numbers (la liste 34, 8, 10, 39, 47) et un champ sum avec leur somme. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     34,
+     8,
+     10,
+     39,
+     47
+    ],
+    "sum": 138
+   }
+  }
+ },
+ {
+  "id": "json36",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Pierre, 48 ans, ville Lille. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Pierre",
+    "age": 48,
+    "city": "Lille"
+   }
+  }
+ },
+ {
+  "id": "json37",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a JSON with fields name, age and city for: Sam, 53 years old, from Leeds. JSON only.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Sam",
+    "age": 53,
+    "city": "Leeds"
+   }
+  }
+ },
+ {
+  "id": "json38",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Россия, Италия. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 2,
+   "values": {
+    "Россия": "Москва",
+    "Италия": "Рим"
+   }
+  }
+ },
+ {
+  "id": "json39",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Катя, 72 лет, город Москва. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Катя",
+    "age": 72,
+    "city": "Москва"
+   }
+  }
+ },
+ {
+  "id": "json40",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Польша, Египет. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 2,
+   "values": {
+    "Польша": "Варшава",
+    "Египет": "Каир"
+   }
+  }
+ },
+ {
+  "id": "json41",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Emma, 31 ans, ville Lille. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Emma",
+    "age": 31,
+    "city": "Lille"
+   }
+  }
+ },
+ {
+  "id": "json42",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Германия, Италия, Польша. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 3,
+   "values": {
+    "Германия": "Берлин",
+    "Италия": "Рим",
+    "Польша": "Варшава"
+   }
+  }
+ },
+ {
+  "id": "json43",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a JSON with fields name, age and city for: Peter, 36 years old, from London. JSON only.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Peter",
+    "age": 36,
+    "city": "London"
+   }
+  }
+ },
+ {
+  "id": "json44",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Fais un tableau JSON d'objets avec les champs country et capital pour : Russie, Italie, Espagne, Égypte, France. Uniquement le JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 5,
+   "values": {
+    "Russie": "Moscou",
+    "Italie": "Rome",
+    "Espagne": "Madrid",
+    "Égypte": "Le Caire",
+    "France": "Paris"
+   }
+  }
+ },
+ {
+  "id": "json45",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Лена, 60 лет, город Самара. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Лена",
+    "age": 60,
+    "city": "Самара"
+   }
+  }
+ },
+ {
+  "id": "json46",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Маша, 45 лет, город Самара. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Маша",
+    "age": 45,
+    "city": "Самара"
+   }
+  }
+ },
+ {
+  "id": "json47",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a JSON with fields name, age and city for: Emma, 66 years old, from London. JSON only.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Emma",
+    "age": 66,
+    "city": "London"
+   }
+  }
+ },
+ {
+  "id": "json48",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Дима, 16 лет, город Москва. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Дима",
+    "age": 16,
+    "city": "Москва"
+   }
+  }
+ },
+ {
+  "id": "json49",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Россия, Германия. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 2,
+   "values": {
+    "Россия": "Москва",
+    "Германия": "Берлин"
+   }
+  }
+ },
+ {
+  "id": "json50",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un JSON avec un champ numbers (la liste 22, 2, 23) et un champ sum avec leur somme. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     22,
+     2,
+     23
+    ],
+    "sum": 47
+   }
+  }
+ },
+ {
+  "id": "json51",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши JSON с полем numbers (список чисел 5, 37, 45, 8) и полем sum — их сумма. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     5,
+     37,
+     45,
+     8
+    ],
+    "sum": 95
+   }
+  }
+ },
+ {
+  "id": "json52",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Дима, 45 лет, город Москва. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Дима",
+    "age": 45,
+    "city": "Москва"
+   }
+  }
+ },
+ {
+  "id": "json53",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши JSON с полем numbers (список чисел 12, 44, 27, 41) и полем sum — их сумма. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     12,
+     44,
+     27,
+     41
+    ],
+    "sum": 124
+   }
+  }
+ },
+ {
+  "id": "json54",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Fais un tableau JSON d'objets avec les champs country et capital pour : Égypte, France. Uniquement le JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 2,
+   "values": {
+    "Égypte": "Le Caire",
+    "France": "Paris"
+   }
+  }
+ },
+ {
+  "id": "json55",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a JSON with fields name, age and city for: Emma, 24 years old, from Leeds. JSON only.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Emma",
+    "age": 24,
+    "city": "Leeds"
+   }
+  }
+ },
+ {
+  "id": "json56",
+  "bench": "json",
+  "lang": "en",
+  "think": false,
+  "prompt": "Make a JSON array of objects with fields country and capital for: Spain, Italy, Russia. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 3,
+   "values": {
+    "Spain": "Madrid",
+    "Italy": "Rome",
+    "Russia": "Moscow"
+   }
+  }
+ },
+ {
+  "id": "json57",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Make a JSON array of objects with fields country and capital for: Canada, France, China. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 3,
+   "values": {
+    "Canada": "Ottawa",
+    "France": "Paris",
+    "China": "Beijing"
+   }
+  }
+ },
+ {
+  "id": "json58",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Германия, Италия, Япония. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 3,
+   "values": {
+    "Германия": "Берлин",
+    "Италия": "Рим",
+    "Япония": "Токио"
+   }
+  }
+ },
+ {
+  "id": "json59",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a JSON with fields name, age and city for: Mike, 21 years old, from Leeds. JSON only.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Mike",
+    "age": 21,
+    "city": "Leeds"
+   }
+  }
+ },
+ {
+  "id": "json60",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Anne, 53 ans, ville Lille. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Anne",
+    "age": 53,
+    "city": "Lille"
+   }
+  }
+ },
+ {
+  "id": "json61",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Make a JSON array of objects with fields country and capital for: Egypt, Japan, Canada. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 3,
+   "values": {
+    "Egypt": "Cairo",
+    "Japan": "Tokyo",
+    "Canada": "Ottawa"
+   }
+  }
+ },
+ {
+  "id": "json62",
+  "bench": "json",
+  "lang": "en",
+  "think": false,
+  "prompt": "Make a JSON array of objects with fields country and capital for: Italy, Germany. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 2,
+   "values": {
+    "Italy": "Rome",
+    "Germany": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "json63",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Вера, 34 лет, город Казань. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Вера",
+    "age": 34,
+    "city": "Казань"
+   }
+  }
+ },
+ {
+  "id": "json64",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un JSON avec un champ numbers (la liste 23, 31, 48, 17, 18) et un champ sum avec leur somme. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     23,
+     31,
+     48,
+     17,
+     18
+    ],
+    "sum": 137
+   }
+  }
+ },
+ {
+  "id": "json65",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Россия, Испания, Канада, Франция, Китай. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 5,
+   "values": {
+    "Россия": "Москва",
+    "Испания": "Мадрид",
+    "Канада": "Оттава",
+    "Франция": "Париж",
+    "Китай": "Пекин"
+   }
+  }
+ },
+ {
+  "id": "json66",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Fais un tableau JSON d'objets avec les champs country et capital pour : France, Japon, Espagne, Allemagne. Uniquement le JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 4,
+   "values": {
+    "France": "Paris",
+    "Japon": "Tokyo",
+    "Espagne": "Madrid",
+    "Allemagne": "Berlin"
+   }
+  }
+ },
+ {
+  "id": "json67",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Marie, 17 ans, ville Nice. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Marie",
+    "age": 17,
+    "city": "Nice"
+   }
+  }
+ },
+ {
+  "id": "json68",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Emma, 58 ans, ville Lyon. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Emma",
+    "age": 58,
+    "city": "Lyon"
+   }
+  }
+ },
+ {
+  "id": "json69",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Emma, 18 ans, ville Lille. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Emma",
+    "age": 18,
+    "city": "Lille"
+   }
+  }
+ },
+ {
+  "id": "json70",
+  "bench": "json",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a JSON with fields name, age and city for: Mary, 75 years old, from Leeds. JSON only.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Mary",
+    "age": 75,
+    "city": "Leeds"
+   }
+  }
+ },
+ {
+  "id": "json71",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Fais un tableau JSON d'objets avec les champs country et capital pour : Allemagne, Chine. Uniquement le JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 2,
+   "values": {
+    "Allemagne": "Berlin",
+    "Chine": "Pékin"
+   }
+  }
+ },
+ {
+  "id": "json72",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Fais un tableau JSON d'objets avec les champs country et capital pour : France, Japon. Uniquement le JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 2,
+   "values": {
+    "France": "Paris",
+    "Japon": "Tokyo"
+   }
+  }
+ },
+ {
+  "id": "json73",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a JSON with a field numbers (the list 14, 4, 12) and a field sum with their total. JSON only.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     14,
+     4,
+     12
+    ],
+    "sum": 30
+   }
+  }
+ },
+ {
+  "id": "json74",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Китай, Италия, Польша. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 3,
+   "values": {
+    "Китай": "Пекин",
+    "Италия": "Рим",
+    "Польша": "Варшава"
+   }
+  }
+ },
+ {
+  "id": "json75",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Pierre, 23 ans, ville Nice. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Pierre",
+    "age": 23,
+    "city": "Nice"
+   }
+  }
+ },
+ {
+  "id": "json76",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Pierre, 57 ans, ville Nice. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Pierre",
+    "age": 57,
+    "city": "Nice"
+   }
+  }
+ },
+ {
+  "id": "json77",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши JSON с полем numbers (список чисел 18, 9, 28, 4, 19) и полем sum — их сумма. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     18,
+     9,
+     28,
+     4,
+     19
+    ],
+    "sum": 78
+   }
+  }
+ },
+ {
+  "id": "json78",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Вера, 39 лет, город Москва. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Вера",
+    "age": 39,
+    "city": "Москва"
+   }
+  }
+ },
+ {
+  "id": "json79",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Make a JSON array of objects with fields country and capital for: China, Spain, Egypt. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 3,
+   "values": {
+    "China": "Beijing",
+    "Spain": "Madrid",
+    "Egypt": "Cairo"
+   }
+  }
+ },
+ {
+  "id": "json80",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Emma, 67 ans, ville Lille. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Emma",
+    "age": 67,
+    "city": "Lille"
+   }
+  }
+ },
+ {
+  "id": "json81",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши JSON с полем numbers (список чисел 38, 5, 41, 3, 31, 11) и полем sum — их сумма. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     38,
+     5,
+     41,
+     3,
+     31,
+     11
+    ],
+    "sum": 129
+   }
+  }
+ },
+ {
+  "id": "json82",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши JSON с полем numbers (список чисел 7, 14, 43) и полем sum — их сумма. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     7,
+     14,
+     43
+    ],
+    "sum": 64
+   }
+  }
+ },
+ {
+  "id": "json83",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Китай, Германия, Канада, Польша, Италия. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 5,
+   "values": {
+    "Китай": "Пекин",
+    "Германия": "Берлин",
+    "Канада": "Оттава",
+    "Польша": "Варшава",
+    "Италия": "Рим"
+   }
+  }
+ },
+ {
+  "id": "json84",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Anne, 21 ans, ville Lille. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Anne",
+    "age": 21,
+    "city": "Lille"
+   }
+  }
+ },
+ {
+  "id": "json85",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Россия, Польша. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 2,
+   "values": {
+    "Россия": "Москва",
+    "Польша": "Варшава"
+   }
+  }
+ },
+ {
+  "id": "json86",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Дима, 59 лет, город Самара. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Дима",
+    "age": 59,
+    "city": "Самара"
+   }
+  }
+ },
+ {
+  "id": "json87",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Léa, 20 ans, ville Lyon. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Léa",
+    "age": 20,
+    "city": "Lyon"
+   }
+  }
+ },
+ {
+  "id": "json88",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Fais un tableau JSON d'objets avec les champs country et capital pour : Espagne, Pologne, Chine. Uniquement le JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 3,
+   "values": {
+    "Espagne": "Madrid",
+    "Pologne": "Varsovie",
+    "Chine": "Pékin"
+   }
+  }
+ },
+ {
+  "id": "json89",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Египет, Германия, Китай. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 3,
+   "values": {
+    "Египет": "Каир",
+    "Германия": "Берлин",
+    "Китай": "Пекин"
+   }
+  }
+ },
+ {
+  "id": "json90",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Франция, Германия, Канада. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 3,
+   "values": {
+    "Франция": "Париж",
+    "Германия": "Берлин",
+    "Канада": "Оттава"
+   }
+  }
+ },
+ {
+  "id": "json91",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши JSON с полем numbers (список чисел 30, 25, 17, 37) и полем sum — их сумма. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     30,
+     25,
+     17,
+     37
+    ],
+    "sum": 109
+   }
+  }
+ },
+ {
+  "id": "json92",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un JSON avec un champ numbers (la liste 20, 29, 30) et un champ sum avec leur somme. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     20,
+     29,
+     30
+    ],
+    "sum": 79
+   }
+  }
+ },
+ {
+  "id": "json93",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a JSON with a field numbers (the list 25, 2, 43, 7, 20) and a field sum with their total. JSON only.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     25,
+     2,
+     43,
+     7,
+     20
+    ],
+    "sum": 97
+   }
+  }
+ },
+ {
+  "id": "json94",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Япония, Египет, Канада, Россия, Польша. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 5,
+   "values": {
+    "Япония": "Токио",
+    "Египет": "Каир",
+    "Канада": "Оттава",
+    "Россия": "Москва",
+    "Польша": "Варшава"
+   }
+  }
+ },
+ {
+  "id": "json95",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Лена, 36 лет, город Самара. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Лена",
+    "age": 36,
+    "city": "Самара"
+   }
+  }
+ },
+ {
+  "id": "json96",
+  "bench": "json",
+  "lang": "en",
+  "think": false,
+  "prompt": "Make a JSON array of objects with fields country and capital for: Canada, Russia, Spain. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 3,
+   "values": {
+    "Canada": "Ottawa",
+    "Russia": "Moscow",
+    "Spain": "Madrid"
+   }
+  }
+ },
+ {
+  "id": "json97",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Make a JSON array of objects with fields country and capital for: Russia, Japan, France, Canada. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 4,
+   "values": {
+    "Russia": "Moscow",
+    "Japan": "Tokyo",
+    "France": "Paris",
+    "Canada": "Ottawa"
+   }
+  }
+ },
+ {
+  "id": "json98",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Испания, Польша. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 2,
+   "values": {
+    "Испания": "Мадрид",
+    "Польша": "Варшава"
+   }
+  }
+ },
+ {
+  "id": "json99",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Julie, 47 ans, ville Lyon. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Julie",
+    "age": 47,
+    "city": "Lyon"
+   }
+  }
+ },
+ {
+  "id": "json100",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Fais un tableau JSON d'objets avec les champs country et capital pour : Espagne, Russie, Canada, Chine, Italie. Uniquement le JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 5,
+   "values": {
+    "Espagne": "Madrid",
+    "Russie": "Moscou",
+    "Canada": "Ottawa",
+    "Chine": "Pékin",
+    "Italie": "Rome"
+   }
+  }
+ },
+ {
+  "id": "json101",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Дима, 37 лет, город Казань. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Дима",
+    "age": 37,
+    "city": "Казань"
+   }
+  }
+ },
+ {
+  "id": "json102",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un JSON avec un champ numbers (la liste 1, 35, 9, 23) et un champ sum avec leur somme. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     1,
+     35,
+     9,
+     23
+    ],
+    "sum": 68
+   }
+  }
+ },
+ {
+  "id": "json103",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Make a JSON array of objects with fields country and capital for: Egypt, Italy, Canada, Germany, Russia. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 5,
+   "values": {
+    "Egypt": "Cairo",
+    "Italy": "Rome",
+    "Canada": "Ottawa",
+    "Germany": "Berlin",
+    "Russia": "Moscow"
+   }
+  }
+ },
+ {
+  "id": "json104",
+  "bench": "json",
+  "lang": "en",
+  "think": false,
+  "prompt": "Make a JSON array of objects with fields country and capital for: Russia, Japan, Poland, France. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 4,
+   "values": {
+    "Russia": "Moscow",
+    "Japan": "Tokyo",
+    "Poland": "Warsaw",
+    "France": "Paris"
+   }
+  }
+ },
+ {
+  "id": "json105",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Make a JSON array of objects with fields country and capital for: Russia, Japan, France, Egypt, Spain. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 5,
+   "values": {
+    "Russia": "Moscow",
+    "Japan": "Tokyo",
+    "France": "Paris",
+    "Egypt": "Cairo",
+    "Spain": "Madrid"
+   }
+  }
+ },
+ {
+  "id": "json106",
+  "bench": "json",
+  "lang": "en",
+  "think": false,
+  "prompt": "Make a JSON array of objects with fields country and capital for: Italy, Germany, Poland. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 3,
+   "values": {
+    "Italy": "Rome",
+    "Germany": "Berlin",
+    "Poland": "Warsaw"
+   }
+  }
+ },
+ {
+  "id": "json107",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Make a JSON array of objects with fields country and capital for: Canada, China, France. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 3,
+   "values": {
+    "Canada": "Ottawa",
+    "China": "Beijing",
+    "France": "Paris"
+   }
+  }
+ },
+ {
+  "id": "json108",
+  "bench": "json",
+  "lang": "en",
+  "think": false,
+  "prompt": "Make a JSON array of objects with fields country and capital for: Italy, Japan. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 2,
+   "values": {
+    "Italy": "Rome",
+    "Japan": "Tokyo"
+   }
+  }
+ },
+ {
+  "id": "json109",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Make a JSON array of objects with fields country and capital for: France, Russia. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 2,
+   "values": {
+    "France": "Paris",
+    "Russia": "Moscow"
+   }
+  }
+ },
+ {
+  "id": "json110",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Pierre, 52 ans, ville Nice. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Pierre",
+    "age": 52,
+    "city": "Nice"
+   }
+  }
+ },
+ {
+  "id": "json111",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Tom, 17 ans, ville Nice. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Tom",
+    "age": 17,
+    "city": "Nice"
+   }
+  }
+ },
+ {
+  "id": "json112",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Игорь, 45 лет, город Самара. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Игорь",
+    "age": 45,
+    "city": "Самара"
+   }
+  }
+ },
+ {
+  "id": "json113",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Paul, 26 ans, ville Lille. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Paul",
+    "age": 26,
+    "city": "Lille"
+   }
+  }
+ },
+ {
+  "id": "json114",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Египет, Япония. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 2,
+   "values": {
+    "Египет": "Каир",
+    "Япония": "Токио"
+   }
+  }
+ },
+ {
+  "id": "json115",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un JSON avec un champ numbers (la liste 9, 42, 46) et un champ sum avec leur somme. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     9,
+     42,
+     46
+    ],
+    "sum": 97
+   }
+  }
+ },
+ {
+  "id": "json116",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Paul, 30 ans, ville Lyon. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Paul",
+    "age": 30,
+    "city": "Lyon"
+   }
+  }
+ },
+ {
+  "id": "json117",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Hugo, 52 ans, ville Lyon. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Hugo",
+    "age": 52,
+    "city": "Lyon"
+   }
+  }
+ },
+ {
+  "id": "json118",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Саша, 61 лет, город Самара. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Саша",
+    "age": 61,
+    "city": "Самара"
+   }
+  }
+ },
+ {
+  "id": "json119",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Make a JSON array of objects with fields country and capital for: Canada, Poland, Spain, France, Russia. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 5,
+   "values": {
+    "Canada": "Ottawa",
+    "Poland": "Warsaw",
+    "Spain": "Madrid",
+    "France": "Paris",
+    "Russia": "Moscow"
+   }
+  }
+ },
+ {
+  "id": "json120",
+  "bench": "json",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a JSON with fields name, age and city for: Kate, 66 years old, from London. JSON only.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Kate",
+    "age": 66,
+    "city": "London"
+   }
+  }
+ },
+ {
+  "id": "json121",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a JSON with fields name, age and city for: Tom, 20 years old, from Boston. JSON only.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Tom",
+    "age": 20,
+    "city": "Boston"
+   }
+  }
+ },
+ {
+  "id": "json122",
+  "bench": "json",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a JSON with fields name, age and city for: Mike, 44 years old, from Boston. JSON only.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Mike",
+    "age": 44,
+    "city": "Boston"
+   }
+  }
+ },
+ {
+  "id": "json123",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Маша, 11 лет, город Самара. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Маша",
+    "age": 11,
+    "city": "Самара"
+   }
+  }
+ },
+ {
+  "id": "json124",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши JSON с полем numbers (список чисел 2, 8, 1, 11) и полем sum — их сумма. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     2,
+     8,
+     1,
+     11
+    ],
+    "sum": 22
+   }
+  }
+ },
+ {
+  "id": "json125",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un JSON avec un champ numbers (la liste 10, 39, 13) et un champ sum avec leur somme. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     10,
+     39,
+     13
+    ],
+    "sum": 62
+   }
+  }
+ },
+ {
+  "id": "json126",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Лена, 24 лет, город Казань. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Лена",
+    "age": 24,
+    "city": "Казань"
+   }
+  }
+ },
+ {
+  "id": "json127",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Write a JSON with fields name, age and city for: Mary, 39 years old, from Leeds. JSON only.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Mary",
+    "age": 39,
+    "city": "Leeds"
+   }
+  }
+ },
+ {
+  "id": "json128",
+  "bench": "json",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a JSON with a field numbers (the list 9, 22, 21, 33) and a field sum with their total. JSON only.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     9,
+     22,
+     21,
+     33
+    ],
+    "sum": 85
+   }
+  }
+ },
+ {
+  "id": "json129",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Fais un tableau JSON d'objets avec les champs country et capital pour : Égypte, Chine. Uniquement le JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 2,
+   "values": {
+    "Égypte": "Le Caire",
+    "Chine": "Pékin"
+   }
+  }
+ },
+ {
+  "id": "json130",
+  "bench": "json",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a JSON with fields name, age and city for: Tom, 74 years old, from Leeds. JSON only.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Tom",
+    "age": 74,
+    "city": "Leeds"
+   }
+  }
+ },
+ {
+  "id": "json131",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши JSON с полем numbers (список чисел 33, 31, 8, 49) и полем sum — их сумма. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     33,
+     31,
+     8,
+     49
+    ],
+    "sum": 121
+   }
+  }
+ },
+ {
+  "id": "json132",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un JSON avec un champ numbers (la liste 12, 32, 24, 26) et un champ sum avec leur somme. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     12,
+     32,
+     24,
+     26
+    ],
+    "sum": 94
+   }
+  }
+ },
+ {
+  "id": "json133",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Fais un tableau JSON d'objets avec les champs country et capital pour : Canada, France, Égypte, Russie, Italie. Uniquement le JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 5,
+   "values": {
+    "Canada": "Ottawa",
+    "France": "Paris",
+    "Égypte": "Le Caire",
+    "Russie": "Moscou",
+    "Italie": "Rome"
+   }
+  }
+ },
+ {
+  "id": "json134",
+  "bench": "json",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a JSON with fields name, age and city for: Peter, 61 years old, from London. JSON only.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Peter",
+    "age": 61,
+    "city": "London"
+   }
+  }
+ },
+ {
+  "id": "json135",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Россия, Китай, Италия. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 3,
+   "values": {
+    "Россия": "Москва",
+    "Китай": "Пекин",
+    "Италия": "Рим"
+   }
+  }
+ },
+ {
+  "id": "json136",
+  "bench": "json",
+  "lang": "en",
+  "think": false,
+  "prompt": "Make a JSON array of objects with fields country and capital for: France, Germany, Japan, Canada. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 4,
+   "values": {
+    "France": "Paris",
+    "Germany": "Berlin",
+    "Japan": "Tokyo",
+    "Canada": "Ottawa"
+   }
+  }
+ },
+ {
+  "id": "json137",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши JSON с полем numbers (список чисел 18, 17, 41, 25, 9, 30) и полем sum — их сумма. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     18,
+     17,
+     41,
+     25,
+     9,
+     30
+    ],
+    "sum": 140
+   }
+  }
+ },
+ {
+  "id": "json138",
+  "bench": "json",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a JSON with fields name, age and city for: Anna, 72 years old, from Leeds. JSON only.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Anna",
+    "age": 72,
+    "city": "Leeds"
+   }
+  }
+ },
+ {
+  "id": "json139",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши JSON с полем numbers (список чисел 47, 48, 24, 46) и полем sum — их сумма. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     47,
+     48,
+     24,
+     46
+    ],
+    "sum": 165
+   }
+  }
+ },
+ {
+  "id": "json140",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Anne, 43 ans, ville Nice. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Anne",
+    "age": 43,
+    "city": "Nice"
+   }
+  }
+ },
+ {
+  "id": "json141",
+  "bench": "json",
+  "lang": "en",
+  "think": true,
+  "prompt": "Make a JSON array of objects with fields country and capital for: Spain, Egypt, Japan. JSON only.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 3,
+   "values": {
+    "Spain": "Madrid",
+    "Egypt": "Cairo",
+    "Japan": "Tokyo"
+   }
+  }
+ },
+ {
+  "id": "json142",
+  "bench": "json",
+  "lang": "en",
+  "think": false,
+  "prompt": "Write a JSON with fields name, age and city for: Peter, 47 years old, from London. JSON only.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Peter",
+    "age": 47,
+    "city": "London"
+   }
+  }
+ },
+ {
+  "id": "json143",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши JSON с полем numbers (список чисел 26, 49, 16, 32, 25) и полем sum — их сумма. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     26,
+     49,
+     16,
+     32,
+     25
+    ],
+    "sum": 148
+   }
+  }
+ },
+ {
+  "id": "json144",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Напиши JSON с полями name, age и city для человека: Саша, 40 лет, город Самара. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Саша",
+    "age": 40,
+    "city": "Самара"
+   }
+  }
+ },
+ {
+  "id": "json145",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un JSON avec les champs name, age et city pour : Léa, 21 ans, ville Lille. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "name",
+    "age",
+    "city"
+   ],
+   "values": {
+    "name": "Léa",
+    "age": 21,
+    "city": "Lille"
+   }
+  }
+ },
+ {
+  "id": "json146",
+  "bench": "json",
+  "lang": "fr",
+  "think": false,
+  "prompt": "Fais un tableau JSON d'objets avec les champs country et capital pour : Espagne, Japon, Chine, Allemagne, Italie. Uniquement le JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 5,
+   "values": {
+    "Espagne": "Madrid",
+    "Japon": "Tokyo",
+    "Chine": "Pékin",
+    "Allemagne": "Berlin",
+    "Italie": "Rome"
+   }
+  }
+ },
+ {
+  "id": "json147",
+  "bench": "json",
+  "lang": "ru",
+  "think": true,
+  "prompt": "Напиши JSON с полем numbers (список чисел 13, 38, 8, 37, 36) и полем sum — их сумма. Только JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     13,
+     38,
+     8,
+     37,
+     36
+    ],
+    "sum": 132
+   }
+  }
+ },
+ {
+  "id": "json148",
+  "bench": "json",
+  "lang": "ru",
+  "think": false,
+  "prompt": "Сделай JSON-массив объектов с полями country и capital для стран: Египет, Канада, Германия, Япония. Только JSON.",
+  "exp": {
+   "type": "list",
+   "keys": [
+    "country",
+    "capital"
+   ],
+   "n": 4,
+   "values": {
+    "Египет": "Каир",
+    "Канада": "Оттава",
+    "Германия": "Берлин",
+    "Япония": "Токио"
+   }
+  }
+ },
+ {
+  "id": "json149",
+  "bench": "json",
+  "lang": "fr",
+  "think": true,
+  "prompt": "Écris un JSON avec un champ numbers (la liste 22, 28, 27, 16, 21, 20) et un champ sum avec leur somme. Uniquement le JSON.",
+  "exp": {
+   "type": "object",
+   "keys": [
+    "numbers",
+    "sum"
+   ],
+   "values": {
+    "numbers": [
+     22,
+     28,
+     27,
+     16,
+     21,
+     20
+    ],
+    "sum": 134
+   }
+  }
+ }
+]
